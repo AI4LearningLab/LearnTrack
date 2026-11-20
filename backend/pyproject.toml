@@ -1,0 +1,31 @@
+[project]
+name = "learntrack-backend"
+version = "0.1.0"
+description = "LearnTrack research backend: evidence-gated learner modelling for DSA tutoring (research prototype)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.166",
+    "uvicorn>=0.56",
+    "pydantic>=2.14",
+    "pydantic-settings>=2.16",
+    "sqlalchemy>=2.1",
+    "psycopg[binary]>=3.3",
+    "alembic>=1.20",
+    "neo4j>=6.4",
+    "google-genai>=3.8",
+    "openai>=3.66",
+    "anthropic>=2.18",
+    "httpx>=0.29",
+    "cryptography>=51.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.2", "numpy==2.5.5", "scipy==1.18.1", "scikit-learn==1.9.1"]  # numpy/scipy/sklearn: independent cross-checks in tests only
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "postgres: needs a reachable PostgreSQL (LT_TEST_DATABASE_URL)",
+    "neo4j: needs a reachable Neo4j (LT_TEST_NEO4J_URI)",
+    "live: calls a real paid provider API; never run without explicit opt-in (LT_LIVE_SMOKE=1)",
+]
