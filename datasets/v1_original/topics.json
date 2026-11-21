@@ -1,0 +1,47 @@
+[
+  {
+    "id": "FOUNDATIONS",
+    "domain_id": "DSA",
+    "name": "Foundations"
+  },
+  {
+    "id": "ARRAYS",
+    "domain_id": "DSA",
+    "name": "Arrays"
+  },
+  {
+    "id": "ANALYSIS",
+    "domain_id": "DSA",
+    "name": "Analysis"
+  },
+  {
+    "id": "LINKED_LISTS",
+    "domain_id": "DSA",
+    "name": "Linked Lists"
+  },
+  {
+    "id": "STACKS",
+    "domain_id": "DSA",
+    "name": "Stacks"
+  },
+  {
+    "id": "QUEUES",
+    "domain_id": "DSA",
+    "name": "Queues"
+  },
+  {
+    "id": "SEARCHING",
+    "domain_id": "DSA",
+    "name": "Searching"
+  },
+  {
+    "id": "SORTING",
+    "domain_id": "DSA",
+    "name": "Sorting"
+  },
+  {
+    "id": "TREES",
+    "domain_id": "DSA",
+    "name": "Trees"
+  }
+]

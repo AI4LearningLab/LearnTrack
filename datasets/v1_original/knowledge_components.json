@@ -1,0 +1,282 @@
+[
+  {
+    "id": "P01",
+    "domain_id": "DSA",
+    "topic_id": "FOUNDATIONS",
+    "name": "Control flow",
+    "learning_objective": "Trace branch selection and loop condition re-evaluation",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "P02",
+    "domain_id": "DSA",
+    "topic_id": "FOUNDATIONS",
+    "name": "Array indexing",
+    "learning_objective": "Determine valid zero-based indices, including empty arrays",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "P03",
+    "domain_id": "DSA",
+    "topic_id": "FOUNDATIONS",
+    "name": "References",
+    "learning_objective": "Distinguish changing a reference variable from updating a field",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "P04",
+    "domain_id": "DSA",
+    "topic_id": "FOUNDATIONS",
+    "name": "Recursion",
+    "learning_objective": "Trace base cases and progress toward termination",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D01",
+    "domain_id": "DSA",
+    "topic_id": "ARRAYS",
+    "name": "Arrays",
+    "learning_objective": "Explain access by position in a conventional array",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D02",
+    "domain_id": "DSA",
+    "topic_id": "ARRAYS",
+    "name": "Array traversal",
+    "learning_objective": "Trace visits to all valid positions in a zero-based array",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D03",
+    "domain_id": "DSA",
+    "topic_id": "ARRAYS",
+    "name": "Sorted order",
+    "learning_objective": "Recognize nondecreasing order and compare ordered keys",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D04",
+    "domain_id": "DSA",
+    "topic_id": "ANALYSIS",
+    "name": "Big-O reasoning",
+    "learning_objective": "Analyze simple loops and sequential work using asymptotic upper bounds",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D05",
+    "domain_id": "DSA",
+    "topic_id": "LINKED_LISTS",
+    "name": "Linked-list structure",
+    "learning_objective": "Explain nodes and references independently of memory adjacency",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D06",
+    "domain_id": "DSA",
+    "topic_id": "LINKED_LISTS",
+    "name": "Linked-list operations",
+    "learning_objective": "Trace traversal, insertion and deletion in a singly linked list",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D07",
+    "domain_id": "DSA",
+    "topic_id": "STACKS",
+    "name": "Stack behavior",
+    "learning_objective": "Trace push and pop on an abstract LIFO stack",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D08",
+    "domain_id": "DSA",
+    "topic_id": "QUEUES",
+    "name": "Queue behavior",
+    "learning_objective": "Trace enqueue and dequeue on an abstract FIFO queue",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D09",
+    "domain_id": "DSA",
+    "topic_id": "SEARCHING",
+    "name": "Linear search",
+    "learning_objective": "Trace sequential search on unsorted arrays",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D10",
+    "domain_id": "DSA",
+    "topic_id": "SEARCHING",
+    "name": "Binary search reasoning",
+    "learning_objective": "Explain why sorted order permits safe interval elimination",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D11",
+    "domain_id": "DSA",
+    "topic_id": "SEARCHING",
+    "name": "Iterative binary search implementation",
+    "learning_objective": "Trace midpoint, interval updates and termination with inclusive bounds",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D12",
+    "domain_id": "DSA",
+    "topic_id": "SORTING",
+    "name": "Insertion sort",
+    "learning_objective": "Trace insertion into the sorted prefix of an array",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D13",
+    "domain_id": "DSA",
+    "topic_id": "TREES",
+    "name": "Binary-tree structure",
+    "learning_objective": "Identify root, children, leaves and subtrees",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D14",
+    "domain_id": "DSA",
+    "topic_id": "TREES",
+    "name": "Recursive tree traversal",
+    "learning_objective": "Trace preorder, inorder and postorder",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D15",
+    "domain_id": "DSA",
+    "topic_id": "TREES",
+    "name": "BST invariant",
+    "learning_objective": "Check all ancestor bounds for a BST with distinct keys",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  },
+  {
+    "id": "D16",
+    "domain_id": "DSA",
+    "topic_id": "TREES",
+    "name": "BST search",
+    "learning_objective": "Trace search using key comparisons; relate work to tree height",
+    "source_urls": [
+      "https://csed.acm.org/algorithms-and-complexity/",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ],
+    "review_status": "PENDING",
+    "graph_version": 1
+  }
+]

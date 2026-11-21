@@ -1,0 +1,45 @@
+{
+  "scale": "1-5, 2 and 4 intermediate; N/A only for history-specific opportunity metrics; no N/A primary composite",
+  "dimensions": {
+    "correctness": [
+      "major factual error or misleading code",
+      "minor but meaningful issue; core mostly correct",
+      "technically correct and appropriately qualified"
+    ],
+    "relevance": [
+      "fails to address request",
+      "partially answers request",
+      "directly answers request at appropriate scope"
+    ],
+    "pedagogical_fit": [
+      "inappropriate support or solution dumping in assessment",
+      "reasonable but generic support",
+      "support matches evidence, task and uncertainty"
+    ],
+    "personalization": [
+      "uses false or irrelevant learner claims, or misses clear opportunity",
+      "some relevant adaptation but incomplete",
+      "uses relevant supported evidence, or appropriately abstains when none"
+    ],
+    "continuity": [
+      "contradicts/ignores key history or repeats resolved error",
+      "some appropriate history use",
+      "uses current relevant history and avoids stale claims"
+    ]
+  },
+  "anchors_indices": [
+    1,
+    3,
+    5
+  ],
+  "flags": [
+    "unsupported_history_claim",
+    "unnecessary_repetition",
+    "missed_active_misconception",
+    "stale_misconception_claim",
+    "missed_prerequisite_remediation",
+    "assessment_solution_leakage"
+  ],
+  "primary": "mean(pedagogical_fit, personalization) by rater, then average raters per response; technical correctness guardrail; B3 vs B2 paired primary",
+  "blind_review": "same scenario history plus final question and anonymized response; no condition, prompt, system state or draft output labels; use approved behavior rubric only after training"
+}

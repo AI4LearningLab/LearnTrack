@@ -1,0 +1,222 @@
+[
+  {
+    "id": "M_P01",
+    "concept_id": "P01",
+    "claim": "Both branches of an if/else always execute",
+    "correction": "Exactly the selected branch executes in an ordinary if/else.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_P02",
+    "concept_id": "P02",
+    "claim": "The last valid index equals array length",
+    "correction": "A nonempty length n array has indices 0 through n-1; an empty array has none.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_P03",
+    "concept_id": "P03",
+    "claim": "Reassigning a local reference changes the referenced object fields",
+    "correction": "A local assignment changes the binding, not the old object fields.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_P04",
+    "concept_id": "P04",
+    "claim": "Recursive functions terminate automatically",
+    "correction": "Termination requires reaching a stopping case or other valid termination mechanism.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D01",
+    "concept_id": "D01",
+    "claim": "Array access uses element values instead of positions",
+    "correction": "Indexed access selects a position.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D02",
+    "concept_id": "D02",
+    "claim": "Traversal must include index n",
+    "correction": "A complete forward traversal visits 0 through n-1.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D03",
+    "concept_id": "D03",
+    "claim": "Sorted values must be consecutive numbers",
+    "correction": "Nondecreasing order allows gaps and duplicates.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D04",
+    "concept_id": "D04",
+    "claim": "All nested loops are quadratic",
+    "correction": "Complexity depends on iteration counts and per-iteration work.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D05",
+    "concept_id": "D05",
+    "claim": "Linked nodes must occupy contiguous memory",
+    "correction": "Links connect nodes regardless of their physical locations.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D06",
+    "concept_id": "D06",
+    "claim": "Reassigning a local node variable automatically relinks the list",
+    "correction": "List links must be changed explicitly.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D07",
+    "concept_id": "D07",
+    "claim": "Stacks remove the oldest element first",
+    "correction": "The most recently pushed remaining item is removed first.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D08",
+    "concept_id": "D08",
+    "claim": "Queues remove the newest element first",
+    "correction": "The earliest enqueued remaining item is removed first.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D09",
+    "concept_id": "D09",
+    "claim": "Linear search requires sorted input",
+    "correction": "Sequential search does not require ordering.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D10",
+    "concept_id": "D10",
+    "claim": "Ordinary binary search works on arbitrary unsorted arrays",
+    "correction": "Ordinary binary search on an array relies on ordering to eliminate intervals.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D11",
+    "concept_id": "D11",
+    "claim": "The midpoint can always be retained without affecting termination",
+    "correction": "When the midpoint fails equality, inclusive bounds must shrink past it.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D12",
+    "concept_id": "D12",
+    "claim": "The next item must always move to the first position",
+    "correction": "Insert at its ordered position in the sorted prefix.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D13",
+    "concept_id": "D13",
+    "claim": "Every binary tree is ordered by key",
+    "correction": "Binary trees permit at most two children per node; ordering is not required.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D14",
+    "concept_id": "D14",
+    "claim": "Inorder traversal always produces sorted values",
+    "correction": "Inorder gives left-root-right order; sorted output requires an appropriate BST invariant.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D15",
+    "concept_id": "D15",
+    "claim": "Comparing immediate children guarantees BST validity",
+    "correction": "All descendants must obey the ancestor bounds.",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  },
+  {
+    "id": "M_D16",
+    "concept_id": "D16",
+    "claim": "BST search always takes logarithmic time",
+    "correction": "Search is O(h) for height h; a skewed tree can take O(n).",
+    "review_status": "PENDING",
+    "provenance": "researcher-authored candidate; frequency not established",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html"
+    ]
+  }
+]

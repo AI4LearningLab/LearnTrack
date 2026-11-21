@@ -1,0 +1,218 @@
+[
+  {
+    "source": "D01",
+    "target": "P02",
+    "type": "PREREQUISITE_OF",
+    "scope": "ZERO_BASED_ARRAY",
+    "reason": "Indexing requires the notion of an indexed array.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "P01",
+    "target": "P04",
+    "type": "PREREQUISITE_OF",
+    "scope": "CONDITIONAL_RECURSIVE_TRACE",
+    "reason": "Tracing conditional base cases requires branch reasoning.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "P02",
+    "target": "D02",
+    "type": "PREREQUISITE_OF",
+    "scope": "ARRAY_TRAVERSAL",
+    "reason": "Traversal uses valid indices.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "P01",
+    "target": "D02",
+    "type": "PREREQUISITE_OF",
+    "scope": "LOOP_BASED_TRAVERSAL",
+    "reason": "Loop-based traversal requires control flow.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "P03",
+    "target": "D05",
+    "type": "PREREQUISITE_OF",
+    "scope": "REFERENCE_BASED_LIST",
+    "reason": "Node links refer to other nodes.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "D05",
+    "target": "D06",
+    "type": "PREREQUISITE_OF",
+    "scope": "SINGLY_LINKED_LIST",
+    "reason": "Operations change or follow node links.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "D02",
+    "target": "D09",
+    "type": "PREREQUISITE_OF",
+    "scope": "ARRAY_LINEAR_SEARCH",
+    "reason": "Sequential array search traverses indices.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "D03",
+    "target": "D10",
+    "type": "PREREQUISITE_OF",
+    "scope": "SORTED_ARRAY_SEARCH",
+    "reason": "Ordering permits safe elimination.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "D10",
+    "target": "D11",
+    "type": "PREREQUISITE_OF",
+    "scope": "ITERATIVE_ARRAY_IMPLEMENTATION",
+    "reason": "Boundary updates implement interval elimination.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "P02",
+    "target": "D11",
+    "type": "PREREQUISITE_OF",
+    "scope": "ITERATIVE_ARRAY_IMPLEMENTATION",
+    "reason": "Midpoints and bounds must be valid indices.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "P01",
+    "target": "D11",
+    "type": "PREREQUISITE_OF",
+    "scope": "ITERATIVE_ARRAY_IMPLEMENTATION",
+    "reason": "Loop and branch logic control progress.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "D02",
+    "target": "D12",
+    "type": "PREREQUISITE_OF",
+    "scope": "ARRAY_INSERTION_SORT",
+    "reason": "The algorithm scans and shifts array elements.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "D03",
+    "target": "D12",
+    "type": "PREREQUISITE_OF",
+    "scope": "ARRAY_INSERTION_SORT",
+    "reason": "Insertion preserves sorted order.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "D13",
+    "target": "D14",
+    "type": "PREREQUISITE_OF",
+    "scope": "RECURSIVE_TREE_TRAVERSAL",
+    "reason": "Traversal follows tree structure.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "P04",
+    "target": "D14",
+    "type": "PREREQUISITE_OF",
+    "scope": "RECURSIVE_TREE_TRAVERSAL",
+    "reason": "Recursive implementation uses base cases and subcalls.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "D13",
+    "target": "D15",
+    "type": "PREREQUISITE_OF",
+    "scope": "DISTINCT_KEY_BST",
+    "reason": "A BST is a binary tree.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "D03",
+    "target": "D15",
+    "type": "PREREQUISITE_OF",
+    "scope": "DISTINCT_KEY_BST",
+    "reason": "Ancestor bounds use ordered comparisons.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  },
+  {
+    "source": "D15",
+    "target": "D16",
+    "type": "PREREQUISITE_OF",
+    "scope": "BST_SEARCH",
+    "reason": "Key comparisons rely on BST ordering.",
+    "source_urls": [
+      "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2026/F26/html/index.html",
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    ],
+    "review_status": "PENDING"
+  }
+]
