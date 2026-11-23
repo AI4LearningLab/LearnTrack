@@ -1,0 +1,19 @@
+{
+  "errata_version": "v1.0.1",
+  "applies_to_dataset": "v1.0",
+  "applies_to_scenario_checksum": "see datasets/v1_original.SHA256SUMS",
+  "policy": "Errata never modify v1 files. They are an analysis-only overlay; target metadata never enters runtime prompts. See docs/DECISION_LOG.md D-015.",
+  "entries": [
+    {
+      "id": "ERR-001",
+      "scenario_id": "E19",
+      "field": "target_concept",
+      "original_value": "D16",
+      "observation": "Both historical student turns (E19-U1, E19-U2) evidence D15 (BST invariant / ancestor bounds), not D16 (BST search). Only the final query concerns D16.",
+      "effect": "Under the per-KC v1 policy the target D16 has no historical evidence (UNKNOWN), so the 'mastered' category holds for D15 rather than D16.",
+      "analysis_rule": "Category-level analyses report results both with E19 as authored and with E19 excluded from the 'mastered' group.",
+      "status": "PENDING_EDUCATOR_REVIEW",
+      "recorded": "2026-12-09"
+    }
+  ]
+}
