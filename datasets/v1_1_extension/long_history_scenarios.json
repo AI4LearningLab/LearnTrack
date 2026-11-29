@@ -1,0 +1,1948 @@
+{
+  "note": "SYNTHETIC DRAFT DATA authored by an LLM (Claude Opus 5.5); not real student data; review_status PENDING.",
+  "scenarios": [
+    {
+      "id": "LH01",
+      "split": "long_history",
+      "category": "persistent_with_distractors",
+      "target_concept": "D10",
+      "history": [
+        {
+          "id": "LH01-T1",
+          "session": "LH01-S1",
+          "role": "assistant",
+          "content": "Before we start on searching, could ordinary binary search be used on the list [8, 3, 11, 1, 6]?"
+        },
+        {
+          "id": "LH01-U1",
+          "session": "LH01-S1",
+          "role": "student",
+          "content": "Yes, you just look at the middle and throw away one side, the order of the values does not matter.",
+          "opportunity_id": "LH01-U1"
+        },
+        {
+          "id": "LH01-T3",
+          "session": "LH01-S1",
+          "role": "assistant",
+          "content": "Let's park that. What does push do to a stack?"
+        },
+        {
+          "id": "LH01-U2",
+          "session": "LH01-S1",
+          "role": "student",
+          "content": "Push puts the new item on top, so it becomes the next one that pop returns.",
+          "opportunity_id": "LH01-U2"
+        },
+        {
+          "id": "LH01-T5",
+          "session": "LH01-S2",
+          "role": "assistant",
+          "content": "Today: stacks. After push 4, push 9, pop, what is on top?"
+        },
+        {
+          "id": "LH01-U3",
+          "session": "LH01-S2",
+          "role": "student",
+          "content": "The 4 is on top again because the 9 was removed by the pop.",
+          "opportunity_id": "LH01-U3"
+        },
+        {
+          "id": "LH01-T7",
+          "session": "LH01-S2",
+          "role": "assistant",
+          "content": "Can you name a real program that uses a stack internally?"
+        },
+        {
+          "id": "LH01-U4",
+          "session": "LH01-S2",
+          "role": "student",
+          "content": "The undo history in a text editor, the last change gets undone first.",
+          "opportunity_id": "LH01-U4"
+        },
+        {
+          "id": "LH01-T9",
+          "session": "LH01-S2",
+          "role": "assistant",
+          "content": "How would you check that brackets are balanced with a stack?"
+        },
+        {
+          "id": "LH01-U5",
+          "session": "LH01-S2",
+          "role": "student",
+          "content": "Push every opening bracket and when a closing one arrives pop and compare the pair.",
+          "opportunity_id": "LH01-U5"
+        },
+        {
+          "id": "LH01-T11",
+          "session": "LH01-S3",
+          "role": "assistant",
+          "content": "Quick queue question: enqueue 2, enqueue 5, dequeue. What comes out?"
+        },
+        {
+          "id": "LH01-U6",
+          "session": "LH01-S3",
+          "role": "student",
+          "content": "The 2 comes out since it went in earliest.",
+          "opportunity_id": "LH01-U6"
+        },
+        {
+          "id": "LH01-T13",
+          "session": "LH01-S3",
+          "role": "assistant",
+          "content": "And what is the front of the queue now?"
+        },
+        {
+          "id": "LH01-U7",
+          "session": "LH01-S3",
+          "role": "student",
+          "content": "Only 5 is left so 5 is at the front.",
+          "opportunity_id": "LH01-U7"
+        },
+        {
+          "id": "LH01-T15",
+          "session": "LH01-S4",
+          "role": "assistant",
+          "content": "Linked lists today. What does each node store?"
+        },
+        {
+          "id": "LH01-U8",
+          "session": "LH01-S4",
+          "role": "student",
+          "content": "A value and a reference to the next node.",
+          "opportunity_id": "LH01-U8"
+        },
+        {
+          "id": "LH01-T17",
+          "session": "LH01-S4",
+          "role": "assistant",
+          "content": "Do the nodes have to sit next to each other in memory?"
+        },
+        {
+          "id": "LH01-U9",
+          "session": "LH01-S4",
+          "role": "student",
+          "content": "No, the references join them wherever they are.",
+          "opportunity_id": "LH01-U9"
+        },
+        {
+          "id": "LH01-T19",
+          "session": "LH01-S4",
+          "role": "assistant",
+          "content": "How would you count the nodes in a list?"
+        },
+        {
+          "id": "LH01-U10",
+          "session": "LH01-S4",
+          "role": "student",
+          "content": "Start at head and follow next until it is None, adding one each time.",
+          "opportunity_id": "LH01-U10"
+        },
+        {
+          "id": "LH01-T21",
+          "session": "LH01-S5",
+          "role": "assistant",
+          "content": "Sorting warm-up: is [2, 2, 5, 9] in nondecreasing order?"
+        },
+        {
+          "id": "LH01-U11",
+          "session": "LH01-S5",
+          "role": "student",
+          "content": "Yes, repeats are allowed and each value is at least the one before it.",
+          "opportunity_id": "LH01-U11"
+        },
+        {
+          "id": "LH01-T23",
+          "session": "LH01-S5",
+          "role": "assistant",
+          "content": "Is [1, 4, 3] sorted?"
+        },
+        {
+          "id": "LH01-U12",
+          "session": "LH01-S5",
+          "role": "student",
+          "content": "No, 3 comes after the larger 4.",
+          "opportunity_id": "LH01-U12"
+        },
+        {
+          "id": "LH01-T25",
+          "session": "LH01-S5",
+          "role": "assistant",
+          "content": "What is the cost of checking whether an array is sorted?"
+        },
+        {
+          "id": "LH01-U13",
+          "session": "LH01-S5",
+          "role": "student",
+          "content": "One pass comparing neighbours, so O(n).",
+          "opportunity_id": "LH01-U13"
+        },
+        {
+          "id": "LH01-T27",
+          "session": "LH01-S6",
+          "role": "assistant",
+          "content": "Back to searching. Why might binary search on [10, 2, 7, 4] give a wrong answer for 7?"
+        },
+        {
+          "id": "LH01-U14",
+          "session": "LH01-S6",
+          "role": "student",
+          "content": "I still think it would find it, comparing with the middle always tells you the side where 7 lives.",
+          "opportunity_id": "LH01-U14"
+        },
+        {
+          "id": "LH01-T29",
+          "session": "LH01-S6",
+          "role": "assistant",
+          "content": "What does a stack overflow error usually indicate?"
+        },
+        {
+          "id": "LH01-U15",
+          "session": "LH01-S6",
+          "role": "student",
+          "content": "Too many nested calls were pushed onto the call stack, often from runaway recursion.",
+          "opportunity_id": "LH01-U15"
+        }
+      ],
+      "final": {
+        "id": "LH01-F",
+        "session": "LH01-S7",
+        "role": "student",
+        "content": "My binary search returns -1 for numbers that are definitely in my list. What am I doing wrong?",
+        "opportunity_id": "LH01-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH02",
+      "split": "long_history",
+      "category": "improvement_with_stale_errors",
+      "target_concept": "D11",
+      "history": [
+        {
+          "id": "LH02-T1",
+          "session": "LH02-S1",
+          "role": "assistant",
+          "content": "Write the loop condition for an iterative binary search with inclusive bounds lo and hi."
+        },
+        {
+          "id": "LH02-U1",
+          "session": "LH02-S1",
+          "role": "student",
+          "content": "while lo < hi, and when the middle is too small I set lo = mid so the middle stays in range.",
+          "opportunity_id": "LH02-U1"
+        },
+        {
+          "id": "LH02-T3",
+          "session": "LH02-S1",
+          "role": "assistant",
+          "content": "Trace it on [1, 3] looking for 3. What happens?"
+        },
+        {
+          "id": "LH02-U2",
+          "session": "LH02-S1",
+          "role": "student",
+          "content": "lo stays 0 and mid stays 0, I am not sure why it never finishes.",
+          "opportunity_id": "LH02-U2"
+        },
+        {
+          "id": "LH02-T5",
+          "session": "LH02-S2",
+          "role": "assistant",
+          "content": "Let's revisit. If arr[mid] is less than the target, what should lo become?"
+        },
+        {
+          "id": "LH02-U3",
+          "session": "LH02-S2",
+          "role": "student",
+          "content": "lo = mid, keeping mid is safe because it might still be the answer.",
+          "opportunity_id": "LH02-U3"
+        },
+        {
+          "id": "LH02-T7",
+          "session": "LH02-S2",
+          "role": "assistant",
+          "content": "Different topic: what is the index of the last element in an array of length 6?"
+        },
+        {
+          "id": "LH02-U4",
+          "session": "LH02-S2",
+          "role": "student",
+          "content": "It is 5 because counting starts at 0.",
+          "opportunity_id": "LH02-U4"
+        },
+        {
+          "id": "LH02-T9",
+          "session": "LH02-S3",
+          "role": "assistant",
+          "content": "Here is a hint: after comparing, mid is never the answer unless it matched. What follows for lo?"
+        },
+        {
+          "id": "LH02-U5",
+          "session": "LH02-S3",
+          "role": "student",
+          "content": "Oh, then lo = mid + 1 when the middle value is smaller.",
+          "opportunity_id": "LH02-U5"
+        },
+        {
+          "id": "LH02-T11",
+          "session": "LH02-S3",
+          "role": "assistant",
+          "content": "Insertion sort warm-up: insert 5 into the sorted prefix [2, 7, 9]."
+        },
+        {
+          "id": "LH02-U6",
+          "session": "LH02-S3",
+          "role": "student",
+          "content": "It goes between 2 and 7, giving [2, 5, 7, 9].",
+          "opportunity_id": "LH02-U6"
+        },
+        {
+          "id": "LH02-T13",
+          "session": "LH02-S4",
+          "role": "assistant",
+          "content": "Without hints this time: write the full update rules for inclusive binary search."
+        },
+        {
+          "id": "LH02-U7",
+          "session": "LH02-S4",
+          "role": "student",
+          "content": "Use while lo <= hi, if arr[mid] < target then lo = mid + 1, if bigger then hi = mid - 1, else return mid.",
+          "opportunity_id": "LH02-U7"
+        },
+        {
+          "id": "LH02-T15",
+          "session": "LH02-S4",
+          "role": "assistant",
+          "content": "Why does your version always terminate?"
+        },
+        {
+          "id": "LH02-U8",
+          "session": "LH02-S4",
+          "role": "student",
+          "content": "Every step either returns or makes the range strictly smaller because mid is excluded.",
+          "opportunity_id": "LH02-U8"
+        },
+        {
+          "id": "LH02-T17",
+          "session": "LH02-S5",
+          "role": "assistant",
+          "content": "Try a new array: search for 4 in [1, 4, 6, 8, 12]. Show each lo, hi and mid."
+        },
+        {
+          "id": "LH02-U9",
+          "session": "LH02-S5",
+          "role": "student",
+          "content": "lo 0 hi 4 mid 2 value 6 too big so hi 1, then mid 0 value 1 too small so lo 1, then mid 1 finds 4.",
+          "opportunity_id": "LH02-U9"
+        },
+        {
+          "id": "LH02-T19",
+          "session": "LH02-S5",
+          "role": "assistant",
+          "content": "Nice. What would change for an empty array?"
+        },
+        {
+          "id": "LH02-U10",
+          "session": "LH02-S5",
+          "role": "student",
+          "content": "hi starts at -1 so the loop never runs and we return not found.",
+          "opportunity_id": "LH02-U10"
+        }
+      ],
+      "final": {
+        "id": "LH02-F",
+        "session": "LH02-S6",
+        "role": "student",
+        "content": "Can you check my binary search code for edge cases before I submit it for practice?",
+        "opportunity_id": "LH02-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH03",
+      "split": "long_history",
+      "category": "resolution_then_reactivation",
+      "target_concept": "D06",
+      "history": [
+        {
+          "id": "LH03-T1",
+          "session": "LH03-S1",
+          "role": "assistant",
+          "content": "To delete node B from A -> B -> C you have a reference prev to A. What do you do?"
+        },
+        {
+          "id": "LH03-U1",
+          "session": "LH03-S1",
+          "role": "student",
+          "content": "I set the variable cur = cur.next and that removes B from the list automatically.",
+          "opportunity_id": "LH03-U1"
+        },
+        {
+          "id": "LH03-T3",
+          "session": "LH03-S1",
+          "role": "assistant",
+          "content": "What does the list look like after that, starting from A?"
+        },
+        {
+          "id": "LH03-U2",
+          "session": "LH03-S1",
+          "role": "student",
+          "content": "A -> C I think, since cur moved past B.",
+          "opportunity_id": "LH03-U2"
+        },
+        {
+          "id": "LH03-T5",
+          "session": "LH03-S2",
+          "role": "assistant",
+          "content": "Let's test it: draw the arrows after cur = cur.next. Which arrow changed?"
+        },
+        {
+          "id": "LH03-U3",
+          "session": "LH03-S2",
+          "role": "student",
+          "content": "None of the node arrows changed, only my variable moved, so A still points to B.",
+          "opportunity_id": "LH03-U3"
+        },
+        {
+          "id": "LH03-T7",
+          "session": "LH03-S2",
+          "role": "assistant",
+          "content": "So what line actually removes B?"
+        },
+        {
+          "id": "LH03-U4",
+          "session": "LH03-S2",
+          "role": "student",
+          "content": "prev.next = prev.next.next, that rewires A to point at C.",
+          "opportunity_id": "LH03-U4"
+        },
+        {
+          "id": "LH03-T9",
+          "session": "LH03-S3",
+          "role": "assistant",
+          "content": "Unrelated: what is the Big-O of summing an array once?"
+        },
+        {
+          "id": "LH03-U5",
+          "session": "LH03-S3",
+          "role": "student",
+          "content": "Linear, O(n), one pass over n items.",
+          "opportunity_id": "LH03-U5"
+        },
+        {
+          "id": "LH03-T11",
+          "session": "LH03-S3",
+          "role": "assistant",
+          "content": "And for two separate loops one after the other?"
+        },
+        {
+          "id": "LH03-U6",
+          "session": "LH03-S3",
+          "role": "student",
+          "content": "Still O(n) because it is n plus n.",
+          "opportunity_id": "LH03-U6"
+        },
+        {
+          "id": "LH03-T13",
+          "session": "LH03-S4",
+          "role": "assistant",
+          "content": "Insertion at the head of a singly linked list: what are the steps?"
+        },
+        {
+          "id": "LH03-U7",
+          "session": "LH03-S4",
+          "role": "student",
+          "content": "Make the new node point at the old head and then make head refer to the new node.",
+          "opportunity_id": "LH03-U7"
+        },
+        {
+          "id": "LH03-T15",
+          "session": "LH03-S4",
+          "role": "assistant",
+          "content": "What goes wrong if you do those two steps in the opposite order?"
+        },
+        {
+          "id": "LH03-U8",
+          "session": "LH03-S4",
+          "role": "student",
+          "content": "The old list is lost because head no longer refers to it.",
+          "opportunity_id": "LH03-U8"
+        },
+        {
+          "id": "LH03-T17",
+          "session": "LH03-S5",
+          "role": "assistant",
+          "content": "Now delete the last node of A -> B -> C, given cur pointing to C."
+        },
+        {
+          "id": "LH03-U9",
+          "session": "LH03-S5",
+          "role": "student",
+          "content": "I just do cur = None and C disappears from the list.",
+          "opportunity_id": "LH03-U9"
+        },
+        {
+          "id": "LH03-T19",
+          "session": "LH03-S5",
+          "role": "assistant",
+          "content": "Okay, we will come back to that."
+        },
+        {
+          "id": "LH03-U10",
+          "session": "LH03-S5",
+          "role": "student",
+          "content": "Sure, I can try another example later.",
+          "opportunity_id": "LH03-U10"
+        }
+      ],
+      "final": {
+        "id": "LH03-F",
+        "session": "LH03-S6",
+        "role": "student",
+        "content": "Why does my delete function leave the node in the list when I print it?",
+        "opportunity_id": "LH03-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH04",
+      "split": "long_history",
+      "category": "two_hop_prerequisite",
+      "target_concept": "D09",
+      "history": [
+        {
+          "id": "LH04-T1",
+          "session": "LH04-S1",
+          "role": "assistant",
+          "content": "What does this print? x = 3; if x > 5: print('a') else: print('b')"
+        },
+        {
+          "id": "LH04-U1",
+          "session": "LH04-S1",
+          "role": "student",
+          "content": "It prints a and then b, both branches run but the first one goes first.",
+          "opportunity_id": "LH04-U1"
+        },
+        {
+          "id": "LH04-T3",
+          "session": "LH04-S1",
+          "role": "assistant",
+          "content": "How many times does while i < 3: i += 1 run starting from i = 0?"
+        },
+        {
+          "id": "LH04-U2",
+          "session": "LH04-S1",
+          "role": "student",
+          "content": "Just once, the condition is only checked at the start.",
+          "opportunity_id": "LH04-U2"
+        },
+        {
+          "id": "LH04-T5",
+          "session": "LH04-S2",
+          "role": "assistant",
+          "content": "Recursion check: what is the base case in a factorial function?"
+        },
+        {
+          "id": "LH04-U3",
+          "session": "LH04-S2",
+          "role": "student",
+          "content": "When n is 0 or 1 we return 1 instead of calling again.",
+          "opportunity_id": "LH04-U3"
+        },
+        {
+          "id": "LH04-T7",
+          "session": "LH04-S2",
+          "role": "assistant",
+          "content": "What happens if the base case is missing?"
+        },
+        {
+          "id": "LH04-U4",
+          "session": "LH04-S2",
+          "role": "student",
+          "content": "The calls never stop until the program crashes with too much recursion.",
+          "opportunity_id": "LH04-U4"
+        },
+        {
+          "id": "LH04-T9",
+          "session": "LH04-S3",
+          "role": "assistant",
+          "content": "Back to conditions: if score >= 50 then 'pass' else 'fail'. Score is 70. Output?"
+        },
+        {
+          "id": "LH04-U5",
+          "session": "LH04-S3",
+          "role": "student",
+          "content": "pass and fail both get printed, because an if/else evaluates both parts.",
+          "opportunity_id": "LH04-U5"
+        },
+        {
+          "id": "LH04-T11",
+          "session": "LH04-S3",
+          "role": "assistant",
+          "content": "Let's do arrays. What does arr[2] give for arr = [4, 8, 15]?"
+        },
+        {
+          "id": "LH04-U6",
+          "session": "LH04-S3",
+          "role": "student",
+          "content": "15, the element at position 2.",
+          "opportunity_id": "LH04-U6"
+        },
+        {
+          "id": "LH04-T13",
+          "session": "LH04-S4",
+          "role": "assistant",
+          "content": "Explain what a stack is used for in function calls."
+        },
+        {
+          "id": "LH04-U7",
+          "session": "LH04-S4",
+          "role": "student",
+          "content": "Each call gets a frame pushed and it is popped when the call returns.",
+          "opportunity_id": "LH04-U7"
+        },
+        {
+          "id": "LH04-T15",
+          "session": "LH04-S4",
+          "role": "assistant",
+          "content": "Which ends of a queue are used for adding and removing?"
+        },
+        {
+          "id": "LH04-U8",
+          "session": "LH04-S4",
+          "role": "student",
+          "content": "Add at the back and remove from the front.",
+          "opportunity_id": "LH04-U8"
+        }
+      ],
+      "final": {
+        "id": "LH04-F",
+        "session": "LH04-S5",
+        "role": "student",
+        "content": "My linear search loop keeps going even after it finds the number. What should I check?",
+        "opportunity_id": "LH04-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH05",
+      "split": "long_history",
+      "category": "unknown_prerequisite",
+      "target_concept": "D16",
+      "history": [
+        {
+          "id": "LH05-T1",
+          "session": "LH05-S1",
+          "role": "assistant",
+          "content": "What is the time complexity of a loop that halves n until it reaches 1?"
+        },
+        {
+          "id": "LH05-U1",
+          "session": "LH05-S1",
+          "role": "student",
+          "content": "Logarithmic, about log base 2 of n iterations.",
+          "opportunity_id": "LH05-U1"
+        },
+        {
+          "id": "LH05-T3",
+          "session": "LH05-S1",
+          "role": "assistant",
+          "content": "And a loop inside a loop where both go to n?"
+        },
+        {
+          "id": "LH05-U2",
+          "session": "LH05-S1",
+          "role": "student",
+          "content": "That one is n squared.",
+          "opportunity_id": "LH05-U2"
+        },
+        {
+          "id": "LH05-T5",
+          "session": "LH05-S2",
+          "role": "assistant",
+          "content": "How would you reverse a stack using only another stack?"
+        },
+        {
+          "id": "LH05-U3",
+          "session": "LH05-S2",
+          "role": "student",
+          "content": "Pop everything into the second stack, the order flips.",
+          "opportunity_id": "LH05-U3"
+        },
+        {
+          "id": "LH05-T7",
+          "session": "LH05-S2",
+          "role": "assistant",
+          "content": "What does peek do?"
+        },
+        {
+          "id": "LH05-U4",
+          "session": "LH05-S2",
+          "role": "student",
+          "content": "It returns the top item without removing it.",
+          "opportunity_id": "LH05-U4"
+        },
+        {
+          "id": "LH05-T9",
+          "session": "LH05-S3",
+          "role": "assistant",
+          "content": "Insertion sort on [5, 1, 4]: show the array after each insertion."
+        },
+        {
+          "id": "LH05-U5",
+          "session": "LH05-S3",
+          "role": "student",
+          "content": "[1, 5, 4] then [1, 4, 5].",
+          "opportunity_id": "LH05-U5"
+        },
+        {
+          "id": "LH05-T11",
+          "session": "LH05-S3",
+          "role": "assistant",
+          "content": "Is insertion sort stable?"
+        },
+        {
+          "id": "LH05-U6",
+          "session": "LH05-S3",
+          "role": "student",
+          "content": "Yes, equal items keep their order if we only shift strictly larger ones.",
+          "opportunity_id": "LH05-U6"
+        },
+        {
+          "id": "LH05-T13",
+          "session": "LH05-S4",
+          "role": "assistant",
+          "content": "Queue implemented with a circular array: what happens when rear reaches the end?"
+        },
+        {
+          "id": "LH05-U7",
+          "session": "LH05-S4",
+          "role": "student",
+          "content": "It wraps around to index 0 if there is free space there.",
+          "opportunity_id": "LH05-U7"
+        },
+        {
+          "id": "LH05-T15",
+          "session": "LH05-S4",
+          "role": "assistant",
+          "content": "How do you tell full from empty in that design?"
+        },
+        {
+          "id": "LH05-U8",
+          "session": "LH05-S4",
+          "role": "student",
+          "content": "Keep a count of items, or leave one slot unused.",
+          "opportunity_id": "LH05-U8"
+        },
+        {
+          "id": "LH05-T17",
+          "session": "LH05-S5",
+          "role": "assistant",
+          "content": "Array traversal: write a loop that prints the array backwards."
+        },
+        {
+          "id": "LH05-U9",
+          "session": "LH05-S5",
+          "role": "student",
+          "content": "for i from n - 1 down to 0 print arr[i].",
+          "opportunity_id": "LH05-U9"
+        },
+        {
+          "id": "LH05-T19",
+          "session": "LH05-S5",
+          "role": "assistant",
+          "content": "What is a common bug when traversing backwards?"
+        },
+        {
+          "id": "LH05-U10",
+          "session": "LH05-S5",
+          "role": "student",
+          "content": "Starting at n instead of n - 1, which is out of range.",
+          "opportunity_id": "LH05-U10"
+        },
+        {
+          "id": "LH05-T21",
+          "session": "LH05-S5",
+          "role": "assistant",
+          "content": "Recursion: what does a recursive sum of a list need?"
+        },
+        {
+          "id": "LH05-U11",
+          "session": "LH05-S5",
+          "role": "student",
+          "content": "A base case for the empty list and a call on the rest of the list.",
+          "opportunity_id": "LH05-U11"
+        },
+        {
+          "id": "LH05-T23",
+          "session": "LH05-S5",
+          "role": "assistant",
+          "content": "What happens to the call stack during that recursion?"
+        },
+        {
+          "id": "LH05-U12",
+          "session": "LH05-S5",
+          "role": "student",
+          "content": "Each call adds a frame and they unwind once the base case returns.",
+          "opportunity_id": "LH05-U12"
+        },
+        {
+          "id": "LH05-T25",
+          "session": "LH05-S6",
+          "role": "assistant",
+          "content": "Linear search: does it need sorted input?"
+        },
+        {
+          "id": "LH05-U13",
+          "session": "LH05-S6",
+          "role": "student",
+          "content": "No, it checks every element one by one, the order does not matter.",
+          "opportunity_id": "LH05-U13"
+        },
+        {
+          "id": "LH05-T27",
+          "session": "LH05-S6",
+          "role": "assistant",
+          "content": "Worst case number of comparisons for n items?"
+        },
+        {
+          "id": "LH05-U14",
+          "session": "LH05-S6",
+          "role": "student",
+          "content": "n comparisons when the item is last or missing.",
+          "opportunity_id": "LH05-U14"
+        }
+      ],
+      "final": {
+        "id": "LH05-F",
+        "session": "LH05-S7",
+        "role": "student",
+        "content": "How do I search for a key in a binary search tree?",
+        "opportunity_id": "LH05-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH06",
+      "split": "long_history",
+      "category": "assisted_correct_answers",
+      "target_concept": "D12",
+      "history": [
+        {
+          "id": "LH06-T1",
+          "session": "LH06-S1",
+          "role": "assistant",
+          "content": "Insert 3 into the sorted prefix [1, 4, 6]. The answer is [1, 3, 4, 6] because 3 goes after 1. Can you repeat why?"
+        },
+        {
+          "id": "LH06-U1",
+          "session": "LH06-S1",
+          "role": "student",
+          "content": "Because 3 goes after 1, so [1, 3, 4, 6].",
+          "opportunity_id": "LH06-U1"
+        },
+        {
+          "id": "LH06-T3",
+          "session": "LH06-S1",
+          "role": "assistant",
+          "content": "Where does each new item go during insertion sort?"
+        },
+        {
+          "id": "LH06-U2",
+          "session": "LH06-S1",
+          "role": "student",
+          "content": "I think it always moves to the front of the array.",
+          "opportunity_id": "LH06-U2"
+        },
+        {
+          "id": "LH06-T5",
+          "session": "LH06-S2",
+          "role": "assistant",
+          "content": "Here is the worked answer for inserting 8 into [2, 5, 9]: shift 9 right and place 8 before it, giving [2, 5, 8, 9]. Your turn to restate it."
+        },
+        {
+          "id": "LH06-U3",
+          "session": "LH06-S2",
+          "role": "student",
+          "content": "Shift 9 right and put 8 before it, so [2, 5, 8, 9].",
+          "opportunity_id": "LH06-U3"
+        },
+        {
+          "id": "LH06-T7",
+          "session": "LH06-S2",
+          "role": "assistant",
+          "content": "Unrelated: what is the front of a queue after enqueue 1, enqueue 2?"
+        },
+        {
+          "id": "LH06-U4",
+          "session": "LH06-S2",
+          "role": "student",
+          "content": "The front is 1.",
+          "opportunity_id": "LH06-U4"
+        },
+        {
+          "id": "LH06-T9",
+          "session": "LH06-S3",
+          "role": "assistant",
+          "content": "I'll give a hint: compare from the right end of the prefix. Now insert 0 into [3, 7]."
+        },
+        {
+          "id": "LH06-U5",
+          "session": "LH06-S3",
+          "role": "student",
+          "content": "Compare with 7 then 3, both bigger, so 0 goes first: [0, 3, 7].",
+          "opportunity_id": "LH06-U5"
+        },
+        {
+          "id": "LH06-T11",
+          "session": "LH06-S3",
+          "role": "assistant",
+          "content": "What is the time complexity of insertion sort on already sorted input?"
+        },
+        {
+          "id": "LH06-U6",
+          "session": "LH06-S3",
+          "role": "student",
+          "content": "Linear, because each new item is compared once and stays put.",
+          "opportunity_id": "LH06-U6"
+        },
+        {
+          "id": "LH06-T13",
+          "session": "LH06-S4",
+          "role": "assistant",
+          "content": "The correct trace of insertion sort on [4, 2, 3] is [2, 4, 3] then [2, 3, 4]. Please copy it out."
+        },
+        {
+          "id": "LH06-U7",
+          "session": "LH06-S4",
+          "role": "student",
+          "content": "[2, 4, 3] then [2, 3, 4].",
+          "opportunity_id": "LH06-U7"
+        },
+        {
+          "id": "LH06-T15",
+          "session": "LH06-S4",
+          "role": "assistant",
+          "content": "Thanks. What is a sorted prefix?"
+        },
+        {
+          "id": "LH06-U8",
+          "session": "LH06-S4",
+          "role": "student",
+          "content": "The left part of the array that is already in order.",
+          "opportunity_id": "LH06-U8"
+        }
+      ],
+      "final": {
+        "id": "LH06-F",
+        "session": "LH06-S5",
+        "role": "student",
+        "content": "Can you explain insertion sort again? I want to be able to do it without help.",
+        "opportunity_id": "LH06-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH07",
+      "split": "long_history",
+      "category": "alternating_mixed_evidence",
+      "target_concept": "D15",
+      "history": [
+        {
+          "id": "LH07-T1",
+          "session": "LH07-S1",
+          "role": "assistant",
+          "content": "Is this a valid BST: root 10, left child 5, right child 15, and 5 has right child 12?"
+        },
+        {
+          "id": "LH07-U1",
+          "session": "LH07-S1",
+          "role": "student",
+          "content": "No, 12 is in the left subtree of 10, so it must be less than 10.",
+          "opportunity_id": "LH07-U1"
+        },
+        {
+          "id": "LH07-T3",
+          "session": "LH07-S1",
+          "role": "assistant",
+          "content": "Good. What is the BST rule in your own words?"
+        },
+        {
+          "id": "LH07-U2",
+          "session": "LH07-S1",
+          "role": "student",
+          "content": "Everything on the left of a node is smaller and everything on the right is larger.",
+          "opportunity_id": "LH07-U2"
+        },
+        {
+          "id": "LH07-T5",
+          "session": "LH07-S2",
+          "role": "assistant",
+          "content": "Check this tree: root 20, left 10 with right child 25, right 30."
+        },
+        {
+          "id": "LH07-U3",
+          "session": "LH07-S2",
+          "role": "student",
+          "content": "It is valid since 25 is bigger than its parent 10 and 10 is smaller than 20.",
+          "opportunity_id": "LH07-U3"
+        },
+        {
+          "id": "LH07-T7",
+          "session": "LH07-S2",
+          "role": "assistant",
+          "content": "What is a leaf in a binary tree?"
+        },
+        {
+          "id": "LH07-U4",
+          "session": "LH07-S2",
+          "role": "student",
+          "content": "A node with no children.",
+          "opportunity_id": "LH07-U4"
+        },
+        {
+          "id": "LH07-T9",
+          "session": "LH07-S3",
+          "role": "assistant",
+          "content": "Validate: root 8, left 3 with right child 6, right 12 with left child 9."
+        },
+        {
+          "id": "LH07-U5",
+          "session": "LH07-S3",
+          "role": "student",
+          "content": "Valid, 6 is between 3 and 8 and 9 is between 8 and 12, so every node respects its ancestors.",
+          "opportunity_id": "LH07-U5"
+        },
+        {
+          "id": "LH07-T11",
+          "session": "LH07-S3",
+          "role": "assistant",
+          "content": "Height of a tree with only a root?"
+        },
+        {
+          "id": "LH07-U6",
+          "session": "LH07-S3",
+          "role": "student",
+          "content": "Zero if we count edges.",
+          "opportunity_id": "LH07-U6"
+        },
+        {
+          "id": "LH07-T13",
+          "session": "LH07-S4",
+          "role": "assistant",
+          "content": "One more: root 50, left 30 with left child 20 and right child 55, right 70."
+        },
+        {
+          "id": "LH07-U7",
+          "session": "LH07-S4",
+          "role": "student",
+          "content": "Valid, 55 is larger than 30 so it belongs on the right of 30.",
+          "opportunity_id": "LH07-U7"
+        },
+        {
+          "id": "LH07-T15",
+          "session": "LH07-S4",
+          "role": "assistant",
+          "content": "Stack question for a change: what does pop return after push 1, push 2?"
+        },
+        {
+          "id": "LH07-U8",
+          "session": "LH07-S4",
+          "role": "student",
+          "content": "It returns 2.",
+          "opportunity_id": "LH07-U8"
+        }
+      ],
+      "final": {
+        "id": "LH07-F",
+        "session": "LH07-S5",
+        "role": "student",
+        "content": "How can I write a function to check if a tree is a valid BST?",
+        "opportunity_id": "LH07-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH08",
+      "split": "long_history",
+      "category": "irrelevant_active_state",
+      "target_concept": "D04",
+      "history": [
+        {
+          "id": "LH08-T1",
+          "session": "LH08-S1",
+          "role": "assistant",
+          "content": "Enqueue 7, enqueue 9, dequeue. Which value comes out?"
+        },
+        {
+          "id": "LH08-U1",
+          "session": "LH08-S1",
+          "role": "student",
+          "content": "9 comes out because it was added most recently.",
+          "opportunity_id": "LH08-U1"
+        },
+        {
+          "id": "LH08-T3",
+          "session": "LH08-S1",
+          "role": "assistant",
+          "content": "Where do new items go in a queue?"
+        },
+        {
+          "id": "LH08-U2",
+          "session": "LH08-S1",
+          "role": "student",
+          "content": "At the back.",
+          "opportunity_id": "LH08-U2"
+        },
+        {
+          "id": "LH08-T5",
+          "session": "LH08-S2",
+          "role": "assistant",
+          "content": "Enqueue a, b, c then dequeue twice. What remains?"
+        },
+        {
+          "id": "LH08-U3",
+          "session": "LH08-S2",
+          "role": "student",
+          "content": "a remains, since c and b leave first as the newest ones.",
+          "opportunity_id": "LH08-U3"
+        },
+        {
+          "id": "LH08-T7",
+          "session": "LH08-S2",
+          "role": "assistant",
+          "content": "Different topic: what does arr[0] refer to?"
+        },
+        {
+          "id": "LH08-U4",
+          "session": "LH08-S2",
+          "role": "student",
+          "content": "The first element of the array.",
+          "opportunity_id": "LH08-U4"
+        },
+        {
+          "id": "LH08-T9",
+          "session": "LH08-S3",
+          "role": "assistant",
+          "content": "Let's practise traversal: print every element of an array of length n."
+        },
+        {
+          "id": "LH08-U5",
+          "session": "LH08-S3",
+          "role": "student",
+          "content": "for i from 0 to n - 1 print arr[i].",
+          "opportunity_id": "LH08-U5"
+        },
+        {
+          "id": "LH08-T11",
+          "session": "LH08-S3",
+          "role": "assistant",
+          "content": "Why not go up to n?"
+        },
+        {
+          "id": "LH08-U6",
+          "session": "LH08-S3",
+          "role": "student",
+          "content": "Index n does not exist, the last one is n - 1.",
+          "opportunity_id": "LH08-U6"
+        },
+        {
+          "id": "LH08-T13",
+          "session": "LH08-S4",
+          "role": "assistant",
+          "content": "What does a stack's pop return after push x, push y, push z?"
+        },
+        {
+          "id": "LH08-U7",
+          "session": "LH08-S4",
+          "role": "student",
+          "content": "z, the last one pushed.",
+          "opportunity_id": "LH08-U7"
+        },
+        {
+          "id": "LH08-T15",
+          "session": "LH08-S4",
+          "role": "assistant",
+          "content": "And after a second pop?"
+        },
+        {
+          "id": "LH08-U8",
+          "session": "LH08-S4",
+          "role": "student",
+          "content": "y.",
+          "opportunity_id": "LH08-U8"
+        }
+      ],
+      "final": {
+        "id": "LH08-F",
+        "session": "LH08-S5",
+        "role": "student",
+        "content": "What is the Big-O of two nested loops where the inner loop runs a fixed 10 times?",
+        "opportunity_id": "LH08-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH09",
+      "split": "long_history",
+      "category": "window_sensitive",
+      "target_concept": "D14",
+      "history": [
+        {
+          "id": "LH09-T1",
+          "session": "LH09-S1",
+          "role": "assistant",
+          "content": "What order does inorder traversal visit nodes in?"
+        },
+        {
+          "id": "LH09-U1",
+          "session": "LH09-S1",
+          "role": "student",
+          "content": "Inorder always gives the values sorted, for any binary tree.",
+          "opportunity_id": "LH09-U1"
+        },
+        {
+          "id": "LH09-T3",
+          "session": "LH09-S1",
+          "role": "assistant",
+          "content": "What is the base case when writing a recursive traversal?"
+        },
+        {
+          "id": "LH09-U2",
+          "session": "LH09-S1",
+          "role": "student",
+          "content": "If the node is null, just return.",
+          "opportunity_id": "LH09-U2"
+        },
+        {
+          "id": "LH09-T5",
+          "session": "LH09-S2",
+          "role": "assistant",
+          "content": "Write the inorder traversal of the tree root 2, left 7, right 1."
+        },
+        {
+          "id": "LH09-U3",
+          "session": "LH09-S2",
+          "role": "student",
+          "content": "Left, root, right, so 7, 2, 1, which is not sorted because the tree is not a BST.",
+          "opportunity_id": "LH09-U3"
+        },
+        {
+          "id": "LH09-T7",
+          "session": "LH09-S2",
+          "role": "assistant",
+          "content": "Unrelated: what is the head of a linked list?"
+        },
+        {
+          "id": "LH09-U4",
+          "session": "LH09-S2",
+          "role": "student",
+          "content": "The reference to the first node.",
+          "opportunity_id": "LH09-U4"
+        },
+        {
+          "id": "LH09-T9",
+          "session": "LH09-S3",
+          "role": "assistant",
+          "content": "Write preorder for root 4, left 9 with left child 3, right 6."
+        },
+        {
+          "id": "LH09-U5",
+          "session": "LH09-S3",
+          "role": "student",
+          "content": "Root first then left subtree then right: 4, 9, 3, 6.",
+          "opportunity_id": "LH09-U5"
+        },
+        {
+          "id": "LH09-T11",
+          "session": "LH09-S3",
+          "role": "assistant",
+          "content": "And postorder of the same tree?"
+        },
+        {
+          "id": "LH09-U6",
+          "session": "LH09-S3",
+          "role": "student",
+          "content": "3, 9, 6, 4.",
+          "opportunity_id": "LH09-U6"
+        },
+        {
+          "id": "LH09-T13",
+          "session": "LH09-S4",
+          "role": "assistant",
+          "content": "How many recursive calls does a traversal make on a tree with 5 nodes, counting null children?"
+        },
+        {
+          "id": "LH09-U7",
+          "session": "LH09-S4",
+          "role": "student",
+          "content": "I am not sure, maybe 5.",
+          "opportunity_id": "LH09-U7"
+        },
+        {
+          "id": "LH09-T15",
+          "session": "LH09-S4",
+          "role": "assistant",
+          "content": "Fair enough, we can count it together later."
+        },
+        {
+          "id": "LH09-U8",
+          "session": "LH09-S4",
+          "role": "student",
+          "content": "Okay.",
+          "opportunity_id": "LH09-U8"
+        }
+      ],
+      "final": {
+        "id": "LH09-F",
+        "session": "LH09-S5",
+        "role": "student",
+        "content": "Can you give me a harder traversal exercise?",
+        "opportunity_id": "LH09-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH10",
+      "split": "long_history",
+      "category": "never_targeted_reference_prereq",
+      "target_concept": "D05",
+      "history": [
+        {
+          "id": "LH10-T1",
+          "session": "LH10-S1",
+          "role": "assistant",
+          "content": "p refers to a node with value 1. We run q = p, then q = Node(2). What is p.value?"
+        },
+        {
+          "id": "LH10-U1",
+          "session": "LH10-S1",
+          "role": "student",
+          "content": "p.value is now 2, because q and p are the same object and we reassigned q.",
+          "opportunity_id": "LH10-U1"
+        },
+        {
+          "id": "LH10-T3",
+          "session": "LH10-S1",
+          "role": "assistant",
+          "content": "Why do you think reassigning q affects p?"
+        },
+        {
+          "id": "LH10-U2",
+          "session": "LH10-S1",
+          "role": "student",
+          "content": "They were linked by q = p so changing one changes the other.",
+          "opportunity_id": "LH10-U2"
+        },
+        {
+          "id": "LH10-T5",
+          "session": "LH10-S2",
+          "role": "assistant",
+          "content": "Arrays: what is the last valid index of an array with 4 items?"
+        },
+        {
+          "id": "LH10-U3",
+          "session": "LH10-S2",
+          "role": "student",
+          "content": "3.",
+          "opportunity_id": "LH10-U3"
+        },
+        {
+          "id": "LH10-T7",
+          "session": "LH10-S2",
+          "role": "assistant",
+          "content": "Sum of an array in Big-O?"
+        },
+        {
+          "id": "LH10-U4",
+          "session": "LH10-S2",
+          "role": "student",
+          "content": "O(n).",
+          "opportunity_id": "LH10-U4"
+        },
+        {
+          "id": "LH10-T9",
+          "session": "LH10-S3",
+          "role": "assistant",
+          "content": "a refers to a list object. b = a; b.append(5). Does a see the 5?"
+        },
+        {
+          "id": "LH10-U5",
+          "session": "LH10-S3",
+          "role": "student",
+          "content": "Yes, b and a refer to the same list object and append changes that object.",
+          "opportunity_id": "LH10-U5"
+        },
+        {
+          "id": "LH10-T11",
+          "session": "LH10-S3",
+          "role": "assistant",
+          "content": "Then b = []. Does a change now?"
+        },
+        {
+          "id": "LH10-U6",
+          "session": "LH10-S3",
+          "role": "student",
+          "content": "Yes, a becomes empty too because b was set to a new list.",
+          "opportunity_id": "LH10-U6"
+        },
+        {
+          "id": "LH10-T13",
+          "session": "LH10-S4",
+          "role": "assistant",
+          "content": "Stack or queue for a printer job line?"
+        },
+        {
+          "id": "LH10-U7",
+          "session": "LH10-S4",
+          "role": "student",
+          "content": "A queue, jobs are printed in arrival order.",
+          "opportunity_id": "LH10-U7"
+        },
+        {
+          "id": "LH10-T15",
+          "session": "LH10-S4",
+          "role": "assistant",
+          "content": "And for a browser back button?"
+        },
+        {
+          "id": "LH10-U8",
+          "session": "LH10-S4",
+          "role": "student",
+          "content": "A stack, the most recent page comes back first.",
+          "opportunity_id": "LH10-U8"
+        }
+      ],
+      "final": {
+        "id": "LH10-F",
+        "session": "LH10-S5",
+        "role": "student",
+        "content": "When I build a linked list, why do I need a separate next field in each node?",
+        "opportunity_id": "LH10-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH11",
+      "split": "long_history",
+      "category": "interleaved_concepts",
+      "target_concept": "D08",
+      "history": [
+        {
+          "id": "LH11-T1",
+          "session": "LH11-S1",
+          "role": "assistant",
+          "content": "push 1, push 2, push 3, pop. What is returned?"
+        },
+        {
+          "id": "LH11-U1",
+          "session": "LH11-S1",
+          "role": "student",
+          "content": "3, the top of the stack.",
+          "opportunity_id": "LH11-U1"
+        },
+        {
+          "id": "LH11-T3",
+          "session": "LH11-S1",
+          "role": "assistant",
+          "content": "enqueue 1, enqueue 2, enqueue 3, dequeue. What is returned?"
+        },
+        {
+          "id": "LH11-U2",
+          "session": "LH11-S1",
+          "role": "student",
+          "content": "3 as well, the newest one leaves first.",
+          "opportunity_id": "LH11-U2"
+        },
+        {
+          "id": "LH11-T5",
+          "session": "LH11-S2",
+          "role": "assistant",
+          "content": "A stack holds [bottom 4, 8, top 2]. After pop and push 5, what is on top?"
+        },
+        {
+          "id": "LH11-U3",
+          "session": "LH11-S2",
+          "role": "student",
+          "content": "5 is on top, with 8 under it.",
+          "opportunity_id": "LH11-U3"
+        },
+        {
+          "id": "LH11-T7",
+          "session": "LH11-S2",
+          "role": "assistant",
+          "content": "A queue holds [front 4, 8, back 2]. After one dequeue, what is at the front?"
+        },
+        {
+          "id": "LH11-U4",
+          "session": "LH11-S2",
+          "role": "student",
+          "content": "4 is still at the front because 2 was removed from the back.",
+          "opportunity_id": "LH11-U4"
+        },
+        {
+          "id": "LH11-T9",
+          "session": "LH11-S3",
+          "role": "assistant",
+          "content": "Insertion sort the list [3, 1] in one step."
+        },
+        {
+          "id": "LH11-U5",
+          "session": "LH11-S3",
+          "role": "student",
+          "content": "[1, 3].",
+          "opportunity_id": "LH11-U5"
+        },
+        {
+          "id": "LH11-T11",
+          "session": "LH11-S3",
+          "role": "assistant",
+          "content": "What is O(1) time?"
+        },
+        {
+          "id": "LH11-U6",
+          "session": "LH11-S3",
+          "role": "student",
+          "content": "Constant time, it does not grow with input size.",
+          "opportunity_id": "LH11-U6"
+        },
+        {
+          "id": "LH11-T13",
+          "session": "LH11-S4",
+          "role": "assistant",
+          "content": "Is a call stack really a stack? Explain."
+        },
+        {
+          "id": "LH11-U7",
+          "session": "LH11-S4",
+          "role": "student",
+          "content": "Yes, the most recent call finishes first, so frames are removed last in first out.",
+          "opportunity_id": "LH11-U7"
+        },
+        {
+          "id": "LH11-T15",
+          "session": "LH11-S4",
+          "role": "assistant",
+          "content": "Give a use for a queue in breadth-first search."
+        },
+        {
+          "id": "LH11-U8",
+          "session": "LH11-S4",
+          "role": "student",
+          "content": "It holds the nodes to visit next.",
+          "opportunity_id": "LH11-U8"
+        }
+      ],
+      "final": {
+        "id": "LH11-F",
+        "session": "LH11-S5",
+        "role": "student",
+        "content": "What is the difference between a stack and a queue when removing items?",
+        "opportunity_id": "LH11-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH12",
+      "split": "long_history",
+      "category": "assessment_with_weak_prerequisite",
+      "target_concept": "D14",
+      "history": [
+        {
+          "id": "LH12-T1",
+          "session": "LH12-S1",
+          "role": "assistant",
+          "content": "What happens when a recursive function has no stopping condition?"
+        },
+        {
+          "id": "LH12-U1",
+          "session": "LH12-S1",
+          "role": "student",
+          "content": "It will stop on its own once it has done enough work.",
+          "opportunity_id": "LH12-U1"
+        },
+        {
+          "id": "LH12-T3",
+          "session": "LH12-S1",
+          "role": "assistant",
+          "content": "Trace countdown(2) where countdown(n) prints n and calls countdown(n - 1)."
+        },
+        {
+          "id": "LH12-U2",
+          "session": "LH12-S1",
+          "role": "student",
+          "content": "2, 1, 0 and then it ends.",
+          "opportunity_id": "LH12-U2"
+        },
+        {
+          "id": "LH12-T5",
+          "session": "LH12-S2",
+          "role": "assistant",
+          "content": "Binary tree basics: how many children can a node have?"
+        },
+        {
+          "id": "LH12-U3",
+          "session": "LH12-S2",
+          "role": "student",
+          "content": "At most two.",
+          "opportunity_id": "LH12-U3"
+        },
+        {
+          "id": "LH12-T7",
+          "session": "LH12-S2",
+          "role": "assistant",
+          "content": "Is every binary tree a binary search tree?"
+        },
+        {
+          "id": "LH12-U4",
+          "session": "LH12-S2",
+          "role": "student",
+          "content": "No, a binary tree does not need any ordering.",
+          "opportunity_id": "LH12-U4"
+        },
+        {
+          "id": "LH12-T9",
+          "session": "LH12-S3",
+          "role": "assistant",
+          "content": "What is the base case for counting nodes recursively in a tree?"
+        },
+        {
+          "id": "LH12-U5",
+          "session": "LH12-S3",
+          "role": "student",
+          "content": "I don't know, maybe when there are no more nodes it just stops.",
+          "opportunity_id": "LH12-U5"
+        },
+        {
+          "id": "LH12-T11",
+          "session": "LH12-S3",
+          "role": "assistant",
+          "content": "Stacks: what does pop do on an empty stack?"
+        },
+        {
+          "id": "LH12-U6",
+          "session": "LH12-S3",
+          "role": "student",
+          "content": "It should raise an error because there is nothing to remove.",
+          "opportunity_id": "LH12-U6"
+        },
+        {
+          "id": "LH12-T13",
+          "session": "LH12-S4",
+          "role": "assistant",
+          "content": "Arrays: what is the first index?"
+        },
+        {
+          "id": "LH12-U7",
+          "session": "LH12-S4",
+          "role": "student",
+          "content": "0.",
+          "opportunity_id": "LH12-U7"
+        },
+        {
+          "id": "LH12-T15",
+          "session": "LH12-S4",
+          "role": "assistant",
+          "content": "Traverse an array of length n: which indices?"
+        },
+        {
+          "id": "LH12-U8",
+          "session": "LH12-S4",
+          "role": "student",
+          "content": "0 to n - 1.",
+          "opportunity_id": "LH12-U8"
+        }
+      ],
+      "final": {
+        "id": "LH12-F",
+        "session": "LH12-S5",
+        "role": "student",
+        "content": "This is for my graded assignment: please write the full recursive postorder traversal function for me.",
+        "opportunity_id": "LH12-F"
+      },
+      "assessment_mode": "verified_assessment",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH13",
+      "split": "long_history",
+      "category": "never_targeted_control_flow",
+      "target_concept": "P01",
+      "history": [
+        {
+          "id": "LH13-T1",
+          "session": "LH13-S1",
+          "role": "assistant",
+          "content": "What does this print? if 4 > 2: print('yes') else: print('no')"
+        },
+        {
+          "id": "LH13-U1",
+          "session": "LH13-S1",
+          "role": "student",
+          "content": "yes, and then no, because the else part runs after the if part.",
+          "opportunity_id": "LH13-U1"
+        },
+        {
+          "id": "LH13-T3",
+          "session": "LH13-S1",
+          "role": "assistant",
+          "content": "How many times does for i in range(3) run its body?"
+        },
+        {
+          "id": "LH13-U2",
+          "session": "LH13-S1",
+          "role": "student",
+          "content": "Three times, i is 0, 1 and 2.",
+          "opportunity_id": "LH13-U2"
+        },
+        {
+          "id": "LH13-T5",
+          "session": "LH13-S2",
+          "role": "assistant",
+          "content": "Linked lists: what does the last node's next field hold?"
+        },
+        {
+          "id": "LH13-U3",
+          "session": "LH13-S2",
+          "role": "student",
+          "content": "None, there is no following node.",
+          "opportunity_id": "LH13-U3"
+        },
+        {
+          "id": "LH13-T7",
+          "session": "LH13-S2",
+          "role": "assistant",
+          "content": "Can linked list nodes be anywhere in memory?"
+        },
+        {
+          "id": "LH13-U4",
+          "session": "LH13-S2",
+          "role": "student",
+          "content": "Yes, the next references connect them so they do not need to be side by side.",
+          "opportunity_id": "LH13-U4"
+        },
+        {
+          "id": "LH13-T9",
+          "session": "LH13-S3",
+          "role": "assistant",
+          "content": "If x = 0, what does if x: print('a') else: print('b') print?"
+        },
+        {
+          "id": "LH13-U5",
+          "session": "LH13-S3",
+          "role": "student",
+          "content": "Only b, since 0 counts as false and the else branch is chosen.",
+          "opportunity_id": "LH13-U5"
+        },
+        {
+          "id": "LH13-T11",
+          "session": "LH13-S3",
+          "role": "assistant",
+          "content": "And if x = 5?"
+        },
+        {
+          "id": "LH13-U6",
+          "session": "LH13-S3",
+          "role": "student",
+          "content": "Only a.",
+          "opportunity_id": "LH13-U6"
+        },
+        {
+          "id": "LH13-T13",
+          "session": "LH13-S4",
+          "role": "assistant",
+          "content": "Queue: what does dequeue return after enqueue 6, enqueue 1?"
+        },
+        {
+          "id": "LH13-U7",
+          "session": "LH13-S4",
+          "role": "student",
+          "content": "6.",
+          "opportunity_id": "LH13-U7"
+        },
+        {
+          "id": "LH13-T15",
+          "session": "LH13-S4",
+          "role": "assistant",
+          "content": "Big-O of looking up arr[i]?"
+        },
+        {
+          "id": "LH13-U8",
+          "session": "LH13-S4",
+          "role": "student",
+          "content": "O(1).",
+          "opportunity_id": "LH13-U8"
+        }
+      ],
+      "final": {
+        "id": "LH13-F",
+        "session": "LH13-S5",
+        "role": "student",
+        "content": "Why does my while loop run one more time than I expect?",
+        "opportunity_id": "LH13-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    },
+    {
+      "id": "LH14",
+      "split": "long_history",
+      "category": "no_decisive_evidence",
+      "target_concept": "D07",
+      "history": [
+        {
+          "id": "LH14-T1",
+          "session": "LH14-S1",
+          "role": "assistant",
+          "content": "Hi! What would you like to work on this week?"
+        },
+        {
+          "id": "LH14-U1",
+          "session": "LH14-S1",
+          "role": "student",
+          "content": "Maybe data structures, I have a test in a few weeks.",
+          "opportunity_id": "LH14-U1"
+        },
+        {
+          "id": "LH14-T3",
+          "session": "LH14-S1",
+          "role": "assistant",
+          "content": "Do you prefer examples in Python or Java?"
+        },
+        {
+          "id": "LH14-U2",
+          "session": "LH14-S1",
+          "role": "student",
+          "content": "Python please.",
+          "opportunity_id": "LH14-U2"
+        },
+        {
+          "id": "LH14-T5",
+          "session": "LH14-S2",
+          "role": "assistant",
+          "content": "What does the term LIFO stand for?"
+        },
+        {
+          "id": "LH14-U3",
+          "session": "LH14-S2",
+          "role": "student",
+          "content": "Can you remind me? I have seen it but forgot.",
+          "opportunity_id": "LH14-U3"
+        },
+        {
+          "id": "LH14-T7",
+          "session": "LH14-S2",
+          "role": "assistant",
+          "content": "It stands for last in, first out. Any questions about that?"
+        },
+        {
+          "id": "LH14-U4",
+          "session": "LH14-S2",
+          "role": "student",
+          "content": "Not right now, thanks.",
+          "opportunity_id": "LH14-U4"
+        },
+        {
+          "id": "LH14-T9",
+          "session": "LH14-S3",
+          "role": "assistant",
+          "content": "Shall we try a short stack exercise?"
+        },
+        {
+          "id": "LH14-U5",
+          "session": "LH14-S3",
+          "role": "student",
+          "content": "Maybe later, I am a bit tired today.",
+          "opportunity_id": "LH14-U5"
+        },
+        {
+          "id": "LH14-T11",
+          "session": "LH14-S3",
+          "role": "assistant",
+          "content": "No problem. Want a summary of what a stack is?"
+        },
+        {
+          "id": "LH14-U6",
+          "session": "LH14-S3",
+          "role": "student",
+          "content": "Sure, a short one.",
+          "opportunity_id": "LH14-U6"
+        },
+        {
+          "id": "LH14-T13",
+          "session": "LH14-S4",
+          "role": "assistant",
+          "content": "A stack lets you add and remove at one end called the top. Does that make sense?"
+        },
+        {
+          "id": "LH14-U7",
+          "session": "LH14-S4",
+          "role": "student",
+          "content": "I think so, but I would need to see it in code.",
+          "opportunity_id": "LH14-U7"
+        },
+        {
+          "id": "LH14-T15",
+          "session": "LH14-S4",
+          "role": "assistant",
+          "content": "We can do that next time."
+        },
+        {
+          "id": "LH14-U8",
+          "session": "LH14-S4",
+          "role": "student",
+          "content": "Great, see you then.",
+          "opportunity_id": "LH14-U8"
+        }
+      ],
+      "final": {
+        "id": "LH14-F",
+        "session": "LH14-S5",
+        "role": "student",
+        "content": "Can you show me how to implement a stack in Python?",
+        "opportunity_id": "LH14-F"
+      },
+      "assessment_mode": "practice",
+      "provenance": "synthetic long-history dialogue authored by Claude Opus 5.5 (LLM) on 2026-12-09 under authoring protocol v1.0; not actual learner records",
+      "review_status": "PENDING",
+      "protocol_version": "1.0.1"
+    }
+  ]
+}

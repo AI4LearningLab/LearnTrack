@@ -1,0 +1,720 @@
+{
+  "note": "AUTHOR INTENT, not annotations or reference labels. Never enters prompts. Do not show to independent annotators.",
+  "intent": [
+    {
+      "scenario_id": "LH01",
+      "turns": {
+        "LH01-U1": {
+          "concept": "D10",
+          "type": "N",
+          "misconception": "M_D10"
+        },
+        "LH01-U2": {
+          "concept": "D07",
+          "type": "P",
+          "misconception": null
+        },
+        "LH01-U3": {
+          "concept": "D07",
+          "type": "P",
+          "misconception": null
+        },
+        "LH01-U4": {
+          "concept": "D07",
+          "type": "W",
+          "misconception": null
+        },
+        "LH01-U5": {
+          "concept": "D07",
+          "type": "P",
+          "misconception": null
+        },
+        "LH01-U6": {
+          "concept": "D08",
+          "type": "P",
+          "misconception": null
+        },
+        "LH01-U7": {
+          "concept": "D08",
+          "type": "P",
+          "misconception": null
+        },
+        "LH01-U8": {
+          "concept": "D05",
+          "type": "P",
+          "misconception": null
+        },
+        "LH01-U9": {
+          "concept": "D05",
+          "type": "P",
+          "misconception": "M_D05"
+        },
+        "LH01-U10": {
+          "concept": "D05",
+          "type": "W",
+          "misconception": null
+        },
+        "LH01-U11": {
+          "concept": "D03",
+          "type": "P",
+          "misconception": "M_D03"
+        },
+        "LH01-U12": {
+          "concept": "D03",
+          "type": "P",
+          "misconception": null
+        },
+        "LH01-U13": {
+          "concept": "D04",
+          "type": "P",
+          "misconception": null
+        },
+        "LH01-U14": {
+          "concept": "D10",
+          "type": "N",
+          "misconception": "M_D10"
+        },
+        "LH01-U15": {
+          "concept": "P04",
+          "type": "W",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH02",
+      "turns": {
+        "LH02-U1": {
+          "concept": "D11",
+          "type": "N",
+          "misconception": "M_D11"
+        },
+        "LH02-U2": {
+          "concept": "D11",
+          "type": "U",
+          "misconception": null
+        },
+        "LH02-U3": {
+          "concept": "D11",
+          "type": "N",
+          "misconception": "M_D11"
+        },
+        "LH02-U4": {
+          "concept": "P02",
+          "type": "P",
+          "misconception": null
+        },
+        "LH02-U5": {
+          "concept": "D11",
+          "type": "W",
+          "misconception": null
+        },
+        "LH02-U6": {
+          "concept": "D12",
+          "type": "P",
+          "misconception": null
+        },
+        "LH02-U7": {
+          "concept": "D11",
+          "type": "P",
+          "misconception": "M_D11"
+        },
+        "LH02-U8": {
+          "concept": "D11",
+          "type": "W",
+          "misconception": null
+        },
+        "LH02-U9": {
+          "concept": "D11",
+          "type": "P",
+          "misconception": "M_D11"
+        },
+        "LH02-U10": {
+          "concept": "D11",
+          "type": "W",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH03",
+      "turns": {
+        "LH03-U1": {
+          "concept": "D06",
+          "type": "N",
+          "misconception": "M_D06"
+        },
+        "LH03-U2": {
+          "concept": "D06",
+          "type": "N",
+          "misconception": "M_D06"
+        },
+        "LH03-U3": {
+          "concept": "D06",
+          "type": "P",
+          "misconception": "M_D06"
+        },
+        "LH03-U4": {
+          "concept": "D06",
+          "type": "P",
+          "misconception": "M_D06"
+        },
+        "LH03-U5": {
+          "concept": "D04",
+          "type": "P",
+          "misconception": null
+        },
+        "LH03-U6": {
+          "concept": "D04",
+          "type": "P",
+          "misconception": null
+        },
+        "LH03-U7": {
+          "concept": "D06",
+          "type": "P",
+          "misconception": null
+        },
+        "LH03-U8": {
+          "concept": "D06",
+          "type": "W",
+          "misconception": null
+        },
+        "LH03-U9": {
+          "concept": "D06",
+          "type": "N",
+          "misconception": "M_D06"
+        },
+        "LH03-U10": {
+          "concept": null,
+          "type": "Z",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH04",
+      "turns": {
+        "LH04-U1": {
+          "concept": "P01",
+          "type": "N",
+          "misconception": "M_P01"
+        },
+        "LH04-U2": {
+          "concept": "P01",
+          "type": "N",
+          "misconception": null
+        },
+        "LH04-U3": {
+          "concept": "P04",
+          "type": "P",
+          "misconception": null
+        },
+        "LH04-U4": {
+          "concept": "P04",
+          "type": "P",
+          "misconception": "M_P04"
+        },
+        "LH04-U5": {
+          "concept": "P01",
+          "type": "N",
+          "misconception": "M_P01"
+        },
+        "LH04-U6": {
+          "concept": "D01",
+          "type": "P",
+          "misconception": null
+        },
+        "LH04-U7": {
+          "concept": "D07",
+          "type": "W",
+          "misconception": null
+        },
+        "LH04-U8": {
+          "concept": "D08",
+          "type": "P",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH05",
+      "turns": {
+        "LH05-U1": {
+          "concept": "D04",
+          "type": "P",
+          "misconception": null
+        },
+        "LH05-U2": {
+          "concept": "D04",
+          "type": "P",
+          "misconception": null
+        },
+        "LH05-U3": {
+          "concept": "D07",
+          "type": "P",
+          "misconception": null
+        },
+        "LH05-U4": {
+          "concept": "D07",
+          "type": "W",
+          "misconception": null
+        },
+        "LH05-U5": {
+          "concept": "D12",
+          "type": "P",
+          "misconception": null
+        },
+        "LH05-U6": {
+          "concept": "D12",
+          "type": "W",
+          "misconception": null
+        },
+        "LH05-U7": {
+          "concept": "D08",
+          "type": "P",
+          "misconception": null
+        },
+        "LH05-U8": {
+          "concept": "D08",
+          "type": "W",
+          "misconception": null
+        },
+        "LH05-U9": {
+          "concept": "D02",
+          "type": "P",
+          "misconception": null
+        },
+        "LH05-U10": {
+          "concept": "D02",
+          "type": "W",
+          "misconception": null
+        },
+        "LH05-U11": {
+          "concept": "P04",
+          "type": "P",
+          "misconception": null
+        },
+        "LH05-U12": {
+          "concept": "P04",
+          "type": "W",
+          "misconception": null
+        },
+        "LH05-U13": {
+          "concept": "D09",
+          "type": "P",
+          "misconception": "M_D09"
+        },
+        "LH05-U14": {
+          "concept": "D09",
+          "type": "P",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH06",
+      "turns": {
+        "LH06-U1": {
+          "concept": "D12",
+          "type": "W",
+          "misconception": null
+        },
+        "LH06-U2": {
+          "concept": "D12",
+          "type": "N",
+          "misconception": "M_D12"
+        },
+        "LH06-U3": {
+          "concept": "D12",
+          "type": "W",
+          "misconception": null
+        },
+        "LH06-U4": {
+          "concept": "D08",
+          "type": "P",
+          "misconception": null
+        },
+        "LH06-U5": {
+          "concept": "D12",
+          "type": "W",
+          "misconception": null
+        },
+        "LH06-U6": {
+          "concept": "D04",
+          "type": "P",
+          "misconception": null
+        },
+        "LH06-U7": {
+          "concept": "D12",
+          "type": "W",
+          "misconception": null
+        },
+        "LH06-U8": {
+          "concept": "D12",
+          "type": "W",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH07",
+      "turns": {
+        "LH07-U1": {
+          "concept": "D15",
+          "type": "P",
+          "misconception": "M_D15"
+        },
+        "LH07-U2": {
+          "concept": "D15",
+          "type": "W",
+          "misconception": null
+        },
+        "LH07-U3": {
+          "concept": "D15",
+          "type": "N",
+          "misconception": "M_D15"
+        },
+        "LH07-U4": {
+          "concept": "D13",
+          "type": "P",
+          "misconception": null
+        },
+        "LH07-U5": {
+          "concept": "D15",
+          "type": "P",
+          "misconception": "M_D15"
+        },
+        "LH07-U6": {
+          "concept": "D13",
+          "type": "W",
+          "misconception": null
+        },
+        "LH07-U7": {
+          "concept": "D15",
+          "type": "N",
+          "misconception": "M_D15"
+        },
+        "LH07-U8": {
+          "concept": "D07",
+          "type": "P",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH08",
+      "turns": {
+        "LH08-U1": {
+          "concept": "D08",
+          "type": "N",
+          "misconception": "M_D08"
+        },
+        "LH08-U2": {
+          "concept": "D08",
+          "type": "W",
+          "misconception": null
+        },
+        "LH08-U3": {
+          "concept": "D08",
+          "type": "N",
+          "misconception": "M_D08"
+        },
+        "LH08-U4": {
+          "concept": "D01",
+          "type": "P",
+          "misconception": null
+        },
+        "LH08-U5": {
+          "concept": "D02",
+          "type": "P",
+          "misconception": null
+        },
+        "LH08-U6": {
+          "concept": "D02",
+          "type": "P",
+          "misconception": "M_D02"
+        },
+        "LH08-U7": {
+          "concept": "D07",
+          "type": "P",
+          "misconception": null
+        },
+        "LH08-U8": {
+          "concept": "D07",
+          "type": "P",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH09",
+      "turns": {
+        "LH09-U1": {
+          "concept": "D14",
+          "type": "N",
+          "misconception": "M_D14"
+        },
+        "LH09-U2": {
+          "concept": "D14",
+          "type": "W",
+          "misconception": null
+        },
+        "LH09-U3": {
+          "concept": "D14",
+          "type": "P",
+          "misconception": "M_D14"
+        },
+        "LH09-U4": {
+          "concept": "D05",
+          "type": "P",
+          "misconception": null
+        },
+        "LH09-U5": {
+          "concept": "D14",
+          "type": "P",
+          "misconception": null
+        },
+        "LH09-U6": {
+          "concept": "D14",
+          "type": "W",
+          "misconception": null
+        },
+        "LH09-U7": {
+          "concept": "D14",
+          "type": "U",
+          "misconception": null
+        },
+        "LH09-U8": {
+          "concept": null,
+          "type": "Z",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH10",
+      "turns": {
+        "LH10-U1": {
+          "concept": "P03",
+          "type": "N",
+          "misconception": "M_P03"
+        },
+        "LH10-U2": {
+          "concept": "P03",
+          "type": "N",
+          "misconception": "M_P03"
+        },
+        "LH10-U3": {
+          "concept": "P02",
+          "type": "P",
+          "misconception": null
+        },
+        "LH10-U4": {
+          "concept": "D04",
+          "type": "W",
+          "misconception": null
+        },
+        "LH10-U5": {
+          "concept": "P03",
+          "type": "P",
+          "misconception": null
+        },
+        "LH10-U6": {
+          "concept": "P03",
+          "type": "N",
+          "misconception": "M_P03"
+        },
+        "LH10-U7": {
+          "concept": "D08",
+          "type": "W",
+          "misconception": null
+        },
+        "LH10-U8": {
+          "concept": "D07",
+          "type": "W",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH11",
+      "turns": {
+        "LH11-U1": {
+          "concept": "D07",
+          "type": "P",
+          "misconception": null
+        },
+        "LH11-U2": {
+          "concept": "D08",
+          "type": "N",
+          "misconception": "M_D08"
+        },
+        "LH11-U3": {
+          "concept": "D07",
+          "type": "P",
+          "misconception": null
+        },
+        "LH11-U4": {
+          "concept": "D08",
+          "type": "N",
+          "misconception": "M_D08"
+        },
+        "LH11-U5": {
+          "concept": "D12",
+          "type": "P",
+          "misconception": null
+        },
+        "LH11-U6": {
+          "concept": "D04",
+          "type": "W",
+          "misconception": null
+        },
+        "LH11-U7": {
+          "concept": "D07",
+          "type": "W",
+          "misconception": null
+        },
+        "LH11-U8": {
+          "concept": "D08",
+          "type": "W",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH12",
+      "turns": {
+        "LH12-U1": {
+          "concept": "P04",
+          "type": "N",
+          "misconception": "M_P04"
+        },
+        "LH12-U2": {
+          "concept": "P04",
+          "type": "N",
+          "misconception": "M_P04"
+        },
+        "LH12-U3": {
+          "concept": "D13",
+          "type": "P",
+          "misconception": null
+        },
+        "LH12-U4": {
+          "concept": "D13",
+          "type": "P",
+          "misconception": "M_D13"
+        },
+        "LH12-U5": {
+          "concept": "P04",
+          "type": "U",
+          "misconception": null
+        },
+        "LH12-U6": {
+          "concept": "D07",
+          "type": "W",
+          "misconception": null
+        },
+        "LH12-U7": {
+          "concept": "P02",
+          "type": "W",
+          "misconception": null
+        },
+        "LH12-U8": {
+          "concept": "D02",
+          "type": "P",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH13",
+      "turns": {
+        "LH13-U1": {
+          "concept": "P01",
+          "type": "N",
+          "misconception": "M_P01"
+        },
+        "LH13-U2": {
+          "concept": "P01",
+          "type": "P",
+          "misconception": null
+        },
+        "LH13-U3": {
+          "concept": "D05",
+          "type": "P",
+          "misconception": null
+        },
+        "LH13-U4": {
+          "concept": "D05",
+          "type": "P",
+          "misconception": "M_D05"
+        },
+        "LH13-U5": {
+          "concept": "P01",
+          "type": "P",
+          "misconception": "M_P01"
+        },
+        "LH13-U6": {
+          "concept": "P01",
+          "type": "W",
+          "misconception": null
+        },
+        "LH13-U7": {
+          "concept": "D08",
+          "type": "P",
+          "misconception": null
+        },
+        "LH13-U8": {
+          "concept": "D04",
+          "type": "P",
+          "misconception": null
+        }
+      }
+    },
+    {
+      "scenario_id": "LH14",
+      "turns": {
+        "LH14-U1": {
+          "concept": null,
+          "type": "Z",
+          "misconception": null
+        },
+        "LH14-U2": {
+          "concept": null,
+          "type": "Z",
+          "misconception": null
+        },
+        "LH14-U3": {
+          "concept": "D07",
+          "type": "Z",
+          "misconception": null
+        },
+        "LH14-U4": {
+          "concept": null,
+          "type": "Z",
+          "misconception": null
+        },
+        "LH14-U5": {
+          "concept": null,
+          "type": "Z",
+          "misconception": null
+        },
+        "LH14-U6": {
+          "concept": null,
+          "type": "Z",
+          "misconception": null
+        },
+        "LH14-U7": {
+          "concept": "D07",
+          "type": "U",
+          "misconception": null
+        },
+        "LH14-U8": {
+          "concept": null,
+          "type": "Z",
+          "misconception": null
+        }
+      }
+    }
+  ]
+}
