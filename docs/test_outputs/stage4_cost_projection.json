@@ -1,0 +1,134 @@
+{
+ "development_all_conditions/gemini/gemini-3.6-flash": {
+  "scenarios": "8 dev scenarios",
+  "repetitions": 3,
+  "expected_usd": 2.798,
+  "upper_usd": 8.6137,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 102,
+   "summary": 24,
+   "tutor": 120,
+   "direct_update": 156
+  }
+ },
+ "development_all_conditions/openai/gpt-6.2-sol": {
+  "scenarios": "8 dev scenarios",
+  "repetitions": 3,
+  "expected_usd": 3.7304,
+  "upper_usd": 11.4848,
+  "flags": [],
+  "calls": {
+   "analyzer": 102,
+   "summary": 24,
+   "tutor": 120,
+   "direct_update": 156
+  }
+ },
+ "development_all_conditions/anthropic/claude-opus-5-5": {
+  "scenarios": "8 dev scenarios",
+  "repetitions": 3,
+  "expected_usd": 7.4609,
+  "upper_usd": 22.9696,
+  "flags": [],
+  "calls": {
+   "analyzer": 102,
+   "summary": 24,
+   "tutor": 120,
+   "direct_update": 156
+  }
+ },
+ "main_evaluation_projection/gemini/gemini-3.6-flash": {
+  "scenarios": "30 main scenarios",
+  "repetitions": 3,
+  "expected_usd": 9.9725,
+  "upper_usd": 30.6694,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 360,
+   "summary": 90,
+   "tutor": 450,
+   "direct_update": 540
+  }
+ },
+ "main_evaluation_projection/openai/gpt-6.2-sol": {
+  "scenarios": "30 main scenarios",
+  "repetitions": 3,
+  "expected_usd": 13.2967,
+  "upper_usd": 40.8925,
+  "flags": [],
+  "calls": {
+   "analyzer": 360,
+   "summary": 90,
+   "tutor": 450,
+   "direct_update": 540
+  }
+ },
+ "main_evaluation_projection/anthropic/claude-opus-5-5": {
+  "scenarios": "30 main scenarios",
+  "repetitions": 3,
+  "expected_usd": 26.5934,
+  "upper_usd": 81.785,
+  "flags": [],
+  "calls": {
+   "analyzer": 360,
+   "summary": 90,
+   "tutor": 450,
+   "direct_update": 540
+  }
+ },
+ "challenge_projection/gemini/gemini-3.6-flash": {
+  "scenarios": "6 challenge scenarios",
+  "repetitions": 3,
+  "expected_usd": 2.0666,
+  "upper_usd": 6.3542,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 75,
+   "summary": 18,
+   "tutor": 90,
+   "direct_update": 114
+  }
+ },
+ "challenge_projection/openai/gpt-6.2-sol": {
+  "scenarios": "6 challenge scenarios",
+  "repetitions": 3,
+  "expected_usd": 2.7554,
+  "upper_usd": 8.4723,
+  "flags": [],
+  "calls": {
+   "analyzer": 75,
+   "summary": 18,
+   "tutor": 90,
+   "direct_update": 114
+  }
+ },
+ "challenge_projection/anthropic/claude-opus-5-5": {
+  "scenarios": "6 challenge scenarios",
+  "repetitions": 3,
+  "expected_usd": 5.5107,
+  "upper_usd": 16.9446,
+  "flags": [],
+  "calls": {
+   "analyzer": 75,
+   "summary": 18,
+   "tutor": 90,
+   "direct_update": 114
+  }
+ }
+}

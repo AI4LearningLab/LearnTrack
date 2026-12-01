@@ -1,0 +1,203 @@
+{
+ "development_all_conditions/gemini/gemini-3.5-flash-lite": {
+  "scenarios": "8 dev scenarios",
+  "repetitions": 3,
+  "expected_usd": 0.7768,
+  "upper_usd": 2.7154,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 102,
+   "summary": 24,
+   "tutor": 120,
+   "direct_update": 156
+  }
+ },
+ "development_all_conditions/gemini/gemini-3.1-flash-lite": {
+  "scenarios": "8 dev scenarios",
+  "repetitions": 3,
+  "expected_usd": 0.5206,
+  "upper_usd": 1.6838,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 102,
+   "summary": 24,
+   "tutor": 120,
+   "direct_update": 156
+  }
+ },
+ "development_all_conditions/gemini/gemini-2.5-flash-lite": {
+  "scenarios": "8 dev scenarios",
+  "repetitions": 3,
+  "expected_usd": 0.1648,
+  "upper_usd": 0.475,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 102,
+   "summary": 24,
+   "tutor": 120,
+   "direct_update": 156
+  }
+ },
+ "development_all_conditions/anthropic/claude-haiku-5-5": {
+  "scenarios": "8 dev scenarios",
+  "repetitions": 3,
+  "expected_usd": 0.1865,
+  "upper_usd": 0.5742,
+  "flags": [],
+  "calls": {
+   "analyzer": 102,
+   "summary": 24,
+   "tutor": 120,
+   "direct_update": 156
+  }
+ },
+ "main_evaluation_projection/gemini/gemini-3.5-flash-lite": {
+  "scenarios": "30 main scenarios",
+  "repetitions": 3,
+  "expected_usd": 2.773,
+  "upper_usd": 9.672,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 360,
+   "summary": 90,
+   "tutor": 450,
+   "direct_update": 540
+  }
+ },
+ "main_evaluation_projection/gemini/gemini-3.1-flash-lite": {
+  "scenarios": "30 main scenarios",
+  "repetitions": 3,
+  "expected_usd": 1.8568,
+  "upper_usd": 5.996,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 360,
+   "summary": 90,
+   "tutor": 450,
+   "direct_update": 540
+  }
+ },
+ "main_evaluation_projection/gemini/gemini-2.5-flash-lite": {
+  "scenarios": "30 main scenarios",
+  "repetitions": 3,
+  "expected_usd": 0.587,
+  "upper_usd": 1.6909,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 360,
+   "summary": 90,
+   "tutor": 450,
+   "direct_update": 540
+  }
+ },
+ "main_evaluation_projection/anthropic/claude-haiku-5-5": {
+  "scenarios": "30 main scenarios",
+  "repetitions": 3,
+  "expected_usd": 0.6648,
+  "upper_usd": 2.0447,
+  "flags": [],
+  "calls": {
+   "analyzer": 360,
+   "summary": 90,
+   "tutor": 450,
+   "direct_update": 540
+  }
+ },
+ "challenge_projection/gemini/gemini-3.5-flash-lite": {
+  "scenarios": "6 challenge scenarios",
+  "repetitions": 3,
+  "expected_usd": 0.5739,
+  "upper_usd": 2.0031,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 75,
+   "summary": 18,
+   "tutor": 90,
+   "direct_update": 114
+  }
+ },
+ "challenge_projection/gemini/gemini-3.1-flash-lite": {
+  "scenarios": "6 challenge scenarios",
+  "repetitions": 3,
+  "expected_usd": 0.3845,
+  "upper_usd": 1.2422,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 75,
+   "summary": 18,
+   "tutor": 90,
+   "direct_update": 114
+  }
+ },
+ "challenge_projection/gemini/gemini-2.5-flash-lite": {
+  "scenarios": "6 challenge scenarios",
+  "repetitions": 3,
+  "expected_usd": 0.1217,
+  "upper_usd": 0.3504,
+  "flags": [
+   "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+   "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+  ],
+  "calls": {
+   "analyzer": 75,
+   "summary": 18,
+   "tutor": 90,
+   "direct_update": 114
+  }
+ },
+ "challenge_projection/anthropic/claude-haiku-5-5": {
+  "scenarios": "6 challenge scenarios",
+  "repetitions": 3,
+  "expected_usd": 0.1378,
+  "upper_usd": 0.4235,
+  "flags": [],
+  "calls": {
+   "analyzer": 75,
+   "summary": 18,
+   "tutor": 90,
+   "direct_update": 114
+  }
+ }
+}
