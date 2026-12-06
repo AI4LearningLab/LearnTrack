@@ -1,0 +1,47 @@
+# docker compose verification, 2026-12-09T09:51:11Z
+$ docker compose up -d --no-build   (fresh volumes)
+SERVICE    STATUS
+backend    Up 40 seconds (healthy)
+neo4j      Up 59 seconds (healthy)
+postgres   Up 59 seconds (healthy)
+$ curl localhost:8080/api/v1/health/ready
+{"status":"ok","checks":{"postgres":"ok","neo4j":"ok"}}
+$ docker compose logs init (second start, after down/up with persisted volumes)
+init-1  | {
+init-1  |   "ok": true,
+init-1  |   "errors": [],
+init-1  |   "warnings": [
+init-1  |     "58 catalogue items are PENDING educator review"
+init-1  |   ],
+init-1  |   "domain_checksum": "ccbf73c137436f9331c1a7a7a12e97ce7c2270035e14c76b20815cf3b223ec0f",
+init-1  |   "scenario_checksum": "245dc23f663094c20b73419bdf6750cd61e5d69449bb89fb97e442ba99c1ccb5"
+init-1  | }
+init-1  | ImportSummary(domain_version_created=False, dataset_version_created=False, concepts=20, misconceptions=20, scenarios=0, dataset_version_id='b7636208-254d-406a-b7f7-f84ad0c50653')
+init-1  | {
+init-1  |   "ok": true,
+init-1  |   "errors": [],
+init-1  |   "warnings": [
+init-1  |     "58 catalogue items are PENDING educator review"
+init-1  |   ],
+init-1  |   "domain_checksum": "ccbf73c137436f9331c1a7a7a12e97ce7c2270035e14c76b20815cf3b223ec0f",
+init-1  |   "scenario_checksum": "245dc23f663094c20b73419bdf6750cd61e5d69449bb89fb97e442ba99c1ccb5"
+init-1  | }
+init-1  | GraphCounts(domains=1, topics=9, concepts=20, misconceptions=20, prerequisite_edges=18)
+init-1  | {
+init-1  |   "counts": {
+init-1  |     "domains": 1,
+init-1  |     "topics": 9,
+init-1  |     "concepts": 20,
+init-1  |     "misconceptions": 20,
+init-1  |     "prerequisite_edges": 18
+init-1  |   },
+init-1  |   "domain": {
+init-1  |     "id": "DSA",
+init-1  |     "name": "Data Structures and Algorithms",
+init-1  |     "graph_version": 1,
+init-1  |     "checksum": "ccbf73c137436f9331c1a7a7a12e97ce7c2270035e14c76b20815cf3b223ec0f"
+init-1  |   }
+init-1  | }
+$ psql: select count(*) from scenarios / dataset_versions
+44
+1
