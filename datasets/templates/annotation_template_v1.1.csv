@@ -1,0 +1,1 @@
+reviewer_id,scenario_id,message_id,turn_kind,concept_id,evidence_type,correctness,assistance,difficulty,attribution,source_quote,eligible,misconception_id,signal,rationale,adjudicated_opportunity_id,judged_mastery_after,judged_sufficiency_after,judged_conflict_after,judged_misconception_status_after

@@ -1,0 +1,12 @@
+{
+  "note": "v1.0 response_ratings_template.csv column -> v1.1 canonical rubric flag (response_rubric.json). v1.1 adds missed_active_misconception, which v1.0 lacked. Flag values: Y, N or NA (flag not applicable to this response).",
+  "v1_0_to_v1_1": {
+    "unsupported_claim": "unsupported_history_claim",
+    "stale_misconception": "stale_misconception_claim",
+    "unnecessary_repetition": "unnecessary_repetition",
+    "missed_relevant_prerequisite": "missed_prerequisite_remediation",
+    "assessment_solution_leakage": "assessment_solution_leakage"
+  },
+  "added_in_v1_1": ["missed_active_misconception"],
+  "condition_guess_codes": {"NONE": "no history context", "FULL": "full transcript", "STATE": "learner-state context", "SUMMARY": "history summary", "UNSURE": "cannot tell"}
+}

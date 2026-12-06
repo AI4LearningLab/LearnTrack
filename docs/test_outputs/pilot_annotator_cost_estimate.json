@@ -1,0 +1,225 @@
+{
+ "note": "Offline estimate for the LLM pilot annotator (no call made). Labels would be LLM-assisted pilot labels.",
+ "rows": [
+  {
+   "split": "development",
+   "scenarios": 8,
+   "provider": "gemini",
+   "model": "gemini-2.5-flash-lite",
+   "calls": 34,
+   "input_tokens": 107094,
+   "expected_usd": 0.0202,
+   "upper_usd": 0.0379,
+   "price_source": "https://ai.google.dev/gemini-api/docs/pricing (stored copy, date unknown) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "development",
+   "scenarios": 8,
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 34,
+   "input_tokens": 107094,
+   "expected_usd": 0.0625,
+   "upper_usd": 0.1288,
+   "price_source": "https://ai.google.dev/gemini-api/docs/pricing (stored copy, date unknown) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "development",
+   "scenarios": 8,
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 34,
+   "input_tokens": 107094,
+   "expected_usd": 0.0916,
+   "upper_usd": 0.2021,
+   "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "development",
+   "scenarios": 8,
+   "provider": "anthropic",
+   "model": "claude-haiku-5-5",
+   "calls": 34,
+   "input_tokens": 107094,
+   "expected_usd": 0.0226,
+   "upper_usd": 0.0447,
+   "price_source": "https://platform.claude.com/docs/en/about-claude/pricing; <=100K-token prompts ($0.50/$2.50 above) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "dev_variant",
+   "scenarios": 16,
+   "provider": "gemini",
+   "model": "gemini-2.5-flash-lite",
+   "calls": 70,
+   "input_tokens": 221818,
+   "expected_usd": 0.0418,
+   "upper_usd": 0.0782,
+   "price_source": "https://ai.google.dev/gemini-api/docs/pricing (stored copy, date unknown) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "dev_variant",
+   "scenarios": 16,
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 70,
+   "input_tokens": 221818,
+   "expected_usd": 0.129,
+   "upper_usd": 0.2655,
+   "price_source": "https://ai.google.dev/gemini-api/docs/pricing (stored copy, date unknown) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "dev_variant",
+   "scenarios": 16,
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 70,
+   "input_tokens": 221818,
+   "expected_usd": 0.189,
+   "upper_usd": 0.4165,
+   "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "dev_variant",
+   "scenarios": 16,
+   "provider": "anthropic",
+   "model": "claude-haiku-5-5",
+   "calls": 70,
+   "input_tokens": 221818,
+   "expected_usd": 0.0467,
+   "upper_usd": 0.0922,
+   "price_source": "https://platform.claude.com/docs/en/about-claude/pricing; <=100K-token prompts ($0.50/$2.50 above) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "evaluation",
+   "scenarios": 30,
+   "provider": "gemini",
+   "model": "gemini-2.5-flash-lite",
+   "calls": 120,
+   "input_tokens": 378821,
+   "expected_usd": 0.0715,
+   "upper_usd": 0.1339,
+   "price_source": "https://ai.google.dev/gemini-api/docs/pricing (stored copy, date unknown) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "evaluation",
+   "scenarios": 30,
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 120,
+   "input_tokens": 378821,
+   "expected_usd": 0.2207,
+   "upper_usd": 0.4547,
+   "price_source": "https://ai.google.dev/gemini-api/docs/pricing (stored copy, date unknown) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "evaluation",
+   "scenarios": 30,
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 120,
+   "input_tokens": 378821,
+   "expected_usd": 0.3236,
+   "upper_usd": 0.7136,
+   "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "evaluation",
+   "scenarios": 30,
+   "provider": "anthropic",
+   "model": "claude-haiku-5-5",
+   "calls": 120,
+   "input_tokens": 378821,
+   "expected_usd": 0.0799,
+   "upper_usd": 0.1579,
+   "price_source": "https://platform.claude.com/docs/en/about-claude/pricing; <=100K-token prompts ($0.50/$2.50 above) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "challenge",
+   "scenarios": 6,
+   "provider": "gemini",
+   "model": "gemini-2.5-flash-lite",
+   "calls": 25,
+   "input_tokens": 79057,
+   "expected_usd": 0.0149,
+   "upper_usd": 0.0279,
+   "price_source": "https://ai.google.dev/gemini-api/docs/pricing (stored copy, date unknown) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "challenge",
+   "scenarios": 6,
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 25,
+   "input_tokens": 79057,
+   "expected_usd": 0.046,
+   "upper_usd": 0.0948,
+   "price_source": "https://ai.google.dev/gemini-api/docs/pricing (stored copy, date unknown) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "challenge",
+   "scenarios": 6,
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 25,
+   "input_tokens": 79057,
+   "expected_usd": 0.0675,
+   "upper_usd": 0.1487,
+   "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "challenge",
+   "scenarios": 6,
+   "provider": "anthropic",
+   "model": "claude-haiku-5-5",
+   "calls": 25,
+   "input_tokens": 79057,
+   "expected_usd": 0.0167,
+   "upper_usd": 0.0329,
+   "price_source": "https://platform.claude.com/docs/en/about-claude/pricing; <=100K-token prompts ($0.50/$2.50 above) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "long_history",
+   "scenarios": 14,
+   "provider": "gemini",
+   "model": "gemini-2.5-flash-lite",
+   "calls": 143,
+   "input_tokens": 483803,
+   "expected_usd": 0.0884,
+   "upper_usd": 0.1628,
+   "price_source": "https://ai.google.dev/gemini-api/docs/pricing (stored copy, date unknown) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "long_history",
+   "scenarios": 14,
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 143,
+   "input_tokens": 483803,
+   "expected_usd": 0.2711,
+   "upper_usd": 0.55,
+   "price_source": "https://ai.google.dev/gemini-api/docs/pricing (stored copy, date unknown) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "long_history",
+   "scenarios": 14,
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "calls": 143,
+   "input_tokens": 483803,
+   "expected_usd": 0.3954,
+   "upper_usd": 0.8601,
+   "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09)"
+  },
+  {
+   "split": "long_history",
+   "scenarios": 14,
+   "provider": "anthropic",
+   "model": "claude-haiku-5-5",
+   "calls": 143,
+   "input_tokens": 483803,
+   "expected_usd": 0.0984,
+   "upper_usd": 0.1914,
+   "price_source": "https://platform.claude.com/docs/en/about-claude/pricing; <=100K-token prompts ($0.50/$2.50 above) (retrieved 2026-12-09)"
+  }
+ ]
+}
