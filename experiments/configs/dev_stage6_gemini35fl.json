@@ -1,0 +1,43 @@
+{
+  "name": "stage6-dev-gemini-3.5-flash-lite",
+  "split": "development",
+  "scenario_ids": null,
+  "conditions": [
+    "A1",
+    "A1b",
+    "A2",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+  ],
+  "repetitions": 3,
+  "analyzer": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 4096,
+    "temperature": 0.0
+  },
+  "tutor": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 2048,
+    "temperature": 0.3
+  },
+  "summary": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 400,
+    "temperature": 0.0
+  },
+  "direct_update": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 2048,
+    "temperature": 0.0
+  },
+  "policy_version": "v1",
+  "seed": 20261209,
+  "budget_margin": 1.2
+}
