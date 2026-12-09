@@ -1,0 +1,30 @@
+# D-074 Windows portability. Linux, Python 3.13.18, PYTHONUTF8 unset, -X warn_default_encoding -W error::EncodingWarning
+## 1. No databases
+203 passed, 85 skipped in 34.20s
+## 2. With PostgreSQL (LT_TEST_DATABASE_URL set; Neo4j not available)
+tests/test_extension_and_freeze.py::test_extension_meets_protocol PASSED [  4%]
+tests/test_extension_and_freeze.py::test_protocol_coverage_targets PASSED [  8%]
+tests/test_extension_and_freeze.py::test_contamination_check_rejects_copied_heldout_text PASSED [ 12%]
+tests/test_extension_and_freeze.py::test_protocol_violations_are_rejected[<lambda>-protocol requires 15-40] PASSED [ 16%]
+tests/test_extension_and_freeze.py::test_protocol_violations_are_rejected[<lambda>-PENDING] PASSED [ 20%]
+tests/test_extension_and_freeze.py::test_protocol_violations_are_rejected[<lambda>-provenance] PASSED [ 25%]
+tests/test_extension_and_freeze.py::test_protocol_violations_are_rejected[<lambda>-alternate] PASSED [ 29%]
+tests/test_extension_and_freeze.py::test_protocol_violations_are_rejected[<lambda>-unknown target] PASSED [ 33%]
+tests/test_extension_and_freeze.py::test_protocol_violations_are_rejected[<lambda>-need at least 12] PASSED [ 37%]
+tests/test_extension_and_freeze.py::test_author_intent_files_are_never_read_by_the_application PASSED [ 41%]
+tests/test_extension_and_freeze.py::test_import_extension_idempotent_and_separate PASSED [ 45%]
+tests/test_extension_and_freeze.py::test_build_refuses_dirty_tree_and_empty_runs PASSED [ 50%]
+tests/test_extension_and_freeze.py::test_manifest_pins_datasets_prompts_and_analysis_plan PASSED [ 54%]
+tests/test_extension_and_freeze.py::test_manifest_keys_are_posix_on_every_os PASSED [ 58%]
+tests/test_extension_and_freeze.py::test_verify_accepts_a_manifest_signed_with_windows_backslash_keys PASSED [ 62%]
+tests/test_extension_and_freeze.py::test_sign_verify_roundtrip_and_tamper_detection PASSED [ 66%]
+tests/test_extension_and_freeze.py::test_long_history_locked_without_manifest PASSED [ 70%]
+tests/test_extension_and_freeze.py::test_signed_manifest_authorises_exactly_one_matching_run PASSED [ 75%]
+tests/test_extension_and_freeze.py::test_dev_variant_split_runs_without_manifest PASSED [ 79%]
+tests/test_extension_and_freeze.py::test_window_sensitive_design_check_from_author_intent PASSED [ 83%]
+tests/test_api_and_isolation.py::test_live_health PASSED                 [ 87%]
+tests/test_api_and_isolation.py::test_vendor_sdks_imported_only_inside_provider_adapters PASSED [ 91%]
+tests/test_api_and_isolation.py::test_application_package_never_imports_test_mock PASSED [ 95%]
+tests/test_api_and_isolation.py::test_text_file_io_always_names_utf8 PASSED [100%]
+============================== 24 passed in 2.70s ==============================
+277 passed, 11 skipped in 62.60s (0:01:02)

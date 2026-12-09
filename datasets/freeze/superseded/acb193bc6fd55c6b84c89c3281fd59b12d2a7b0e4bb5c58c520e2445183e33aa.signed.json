@@ -1,0 +1,202 @@
+{
+  "manifest": {
+    "created": "2026-12-10T11:59:46+00:00",
+    "data_status": "All scenarios are synthetic draft data; none is real student data.",
+    "files": {
+      "datasets/errata/v1.0.1.json": "56b75fc4f91d631eb1ff7f80afbddc9d72a6fa81132ff24d0cee6cbdd85a457a",
+      "datasets/v1_1_extension/authoring/build.py": "3b4d479e2e8e6e5ff1d4df37767ff904cd9c050b275d320972966855c24a6bea",
+      "datasets/v1_1_extension/authoring/dev_variant_intent.json": "ceb0320bb1914c8a46ebe83e4d167f3802a3eea79c9c0590568acb6c96cba795",
+      "datasets/v1_1_extension/authoring/dev_variant_source.py": "1e0b9ffa583c8d0ab15602d63ccec2da084e7abb9ad44d40ee59e615d3c8acd3",
+      "datasets/v1_1_extension/authoring/long_history_intent.json": "f2af621dae6f50480ad25c0dc8e5d9ceaa4b585088c289dd9086b144a4dde089",
+      "datasets/v1_1_extension/authoring/long_history_source.py": "f1180010d37e1c4eff45dc5d19a70c988cc1b6969556473f28b40694f9a0ff17",
+      "datasets/v1_1_extension/dev_variant_scenarios.json": "2b834e5c01be3a2779d7cf6af2a598811fce95a9a9890603b09f5b36df799c2d",
+      "datasets/v1_1_extension/long_history_scenarios.json": "445fd3d3fd566755babf1427abeb141709c90f9b518273722fc7810c4cf4f80a",
+      "datasets/v1_original/README.md": "d1cb569b5c6ba8c25ea49d545b9eb5a55a0ea3d896626eed4353610f921e26a7",
+      "datasets/v1_original/annotation_guide.md": "05d6a1baa7565368c4dfc6cea489728f43a6ab2c7d209430ba8576d58e7719a3",
+      "datasets/v1_original/annotation_template.csv": "68e17b7aa14ad7cf095621f1cf5892686db3e1f14d34450e2682b10d3fc6acb7",
+      "datasets/v1_original/challenge_scenarios.json": "2d78624882ffa7f044f79329bff6610b68f6be869a27c85ee9ed95c3f34c9e5a",
+      "datasets/v1_original/concept_graph.cypher": "99fce3ed09156020f1ff1cbfa37ff98101f58c7fcbfb75b1b8b729680bf5ed95",
+      "datasets/v1_original/development_scenarios.json": "0fd04437d4a51120c32c552b09bde95a3593fea0a99e9e3a032833da2ee4310a",
+      "datasets/v1_original/domains.json": "e2b3489a16007e073d8d74cb6d1539171fb61308c6bbee1b641dbd6a101fa9c5",
+      "datasets/v1_original/evaluation_scenarios.json": "90cffb79291aed0e44e28791499e442e365acd3bf4155a8d1cc8a6c07d20817d",
+      "datasets/v1_original/knowledge_components.json": "eb0af95a67cdd2b1950450e05187d7c0c76f88f7c55cb1837576e7c3a380005a",
+      "datasets/v1_original/misconceptions.json": "9f656968acd7a1e01eca05df32fd42ded1499b5a1ae1aafa3f2caa0da424f387",
+      "datasets/v1_original/policy_reference.py": "d7033b47bacda9ae5ea0e0099b0c475f26baf2b4b985a16b15020dca80c093e7",
+      "datasets/v1_original/relationships.json": "980da292c736973350e02c6ba52d6439ed65a9480b7de9eb1a09c4419254442c",
+      "datasets/v1_original/response_ratings_template.csv": "fa222b9da772d0b8e742c3464557ed70c02ad006dc2ec49a136a42cc44e6e348",
+      "datasets/v1_original/response_rubric.json": "d5e412a764587610d81a4c064568aa4ba4e338051dfdb8d111d26cdd6cb3671c",
+      "datasets/v1_original/review_scenarios.json": "2f7dc8ee0efd7afabb3df9c498857585028e9c08ac3fd27d27dccbe4862a0ecf",
+      "datasets/v1_original/test_policy.py": "76b53883d7156df99e26912bb83fb77a0d961ddb8e0b9badca65ff720650419b",
+      "datasets/v1_original/topics.json": "027c503c5bc5b2b2db8b939fd14bd4a89672f56eca49330eee1a7334d9645266",
+      "docs/ANALYSIS_PLAN.md": "ec2b8f10e41c94e2fd0fd519b23112aff0b29187eb740c9ae25c76d75968ac14",
+      "prompts/common_tutor.md": "cf2aadc6269db1ec1e39b2a251376257bbe9a5d4d9b1d4f65c2d1ee03e02daea",
+      "prompts/direct_state_update.md": "e8aa0887b58c7083e6bd65cf222f6efe1f72b1344045c7a9d22c61455f0c6926",
+      "prompts/direct_state_update_rules.md": "03209f5b8e646618d77e28ad9d1f4b9dfb5c49e0a1880e1e278d2a81630241bd",
+      "prompts/evidence_analyzer.md": "a5c0c812fc026128ee0db3feba9d385c35ff126073f20f4dac20ba1cef5a511f",
+      "prompts/history_summary.md": "2a2ec093de2fcef1c1f70fd8cabbb1bef73181903258371f624627aa57297e16",
+      "prompts/pilot_annotator.md": "7e69ab450564c0853ef710c3ccd3bb0403fb91949cad8a1fdad39ad1c7c0e55f",
+      "prompts/strategies/diagnostic_question.md": "eda4ad40978a3541554890c7c366f7b4b652bf75109bfc294a46df2ef7f7b18f",
+      "prompts/strategies/direct_explanation.md": "b7176fd1cd67465a4ed4cf898fc5ab139ca0e02a3dd2367fbcef8601290ae0f9",
+      "prompts/strategies/fade_support.md": "d82f5b5f77d9935148fcf5cb97017a59ba7a6e6341e1aaf57ccf7ffe740cf17d",
+      "prompts/strategies/guided_practice.md": "43c897208e5cd11bc11e41c574c9ad9e1183f9a464252b56c9acf1b5527b524b",
+      "prompts/strategies/misconception_repair.md": "9c371b626226e6d5e5f4897510b6c953ca4885650f0254a5df25f0e3f0abff31",
+      "prompts/strategies/prerequisite_remediation.md": "ca60ba47209e4c6c41f2a822be8ec2dabcf2991c742e95e4ffe70e42ca4deba6",
+      "prompts/strategies/scaffold_heavy.md": "8849ea8118ddabea0c6938cc80041e6a1bbfb557e588c207e7c064d51bb46945"
+    },
+    "git_commit": "3db889fd1e301a7819b198174d90ee607f147b41",
+    "git_dirty": false,
+    "heldout_runs": {
+      "challenge": {
+        "config": {
+          "analyzer": {
+            "max_output_tokens": 4096,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.0
+          },
+          "budget_margin": 1.2,
+          "conditions": [
+            "A1",
+            "A1b",
+            "A2",
+            "B1",
+            "B2",
+            "B3",
+            "B4",
+            "B5"
+          ],
+          "dataset_name": "learntrack-v1",
+          "dataset_version": "1.0",
+          "direct_update": {
+            "max_output_tokens": 2048,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.0
+          },
+          "policy_version": "v1",
+          "prerequisite_max_depth": 2,
+          "repetitions": 3,
+          "scenario_ids": null,
+          "seed": 20261209,
+          "split": "challenge",
+          "summary": {
+            "max_output_tokens": 400,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.0
+          },
+          "tutor": {
+            "max_output_tokens": 2048,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.3
+          }
+        },
+        "config_sha256": "552602579323a1e6f3d2cc7deb57331446f731e14eb942e893f020a78d49b5f9"
+      },
+      "evaluation": {
+        "config": {
+          "analyzer": {
+            "max_output_tokens": 4096,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.0
+          },
+          "budget_margin": 1.2,
+          "conditions": [
+            "A1",
+            "A1b",
+            "A2",
+            "B1",
+            "B2",
+            "B3",
+            "B4",
+            "B5"
+          ],
+          "dataset_name": "learntrack-v1",
+          "dataset_version": "1.0",
+          "direct_update": {
+            "max_output_tokens": 2048,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.0
+          },
+          "policy_version": "v1",
+          "prerequisite_max_depth": 2,
+          "repetitions": 3,
+          "scenario_ids": null,
+          "seed": 20261209,
+          "split": "evaluation",
+          "summary": {
+            "max_output_tokens": 400,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.0
+          },
+          "tutor": {
+            "max_output_tokens": 2048,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.3
+          }
+        },
+        "config_sha256": "a827c04dd36f843b82f66a253526a4caf09faf270e7594fc0336e8341509ef0c"
+      },
+      "long_history": {
+        "config": {
+          "analyzer": {
+            "max_output_tokens": 4096,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.0
+          },
+          "budget_margin": 1.2,
+          "conditions": [
+            "B2",
+            "B3",
+            "B4"
+          ],
+          "dataset_name": "learntrack-v1",
+          "dataset_version": "1.0",
+          "direct_update": {
+            "max_output_tokens": 2048,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.0
+          },
+          "policy_version": "v1",
+          "prerequisite_max_depth": 2,
+          "repetitions": 3,
+          "scenario_ids": null,
+          "seed": 20261209,
+          "split": "long_history",
+          "summary": {
+            "max_output_tokens": 400,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.0
+          },
+          "tutor": {
+            "max_output_tokens": 2048,
+            "model": "gemini-3.5-flash-lite",
+            "provider": "gemini",
+            "temperature": 0.3
+          }
+        },
+        "config_sha256": "56b0e73a79aac1d5d40e6253d0917bfd00f05bebec529663f649727338797aec"
+      }
+    },
+    "manifest_version": "1.0",
+    "note": "Held-out freeze: gemini-3.5-flash-lite for analyzer, tutor, summary and direct update; policy v1 (w=2); seed 20261209; 3 repetitions; evaluation and challenge A1, A1b, A2, B1-B5; long_history B2, B3, B4 (D-073). D-035 approved (D-075). Built by the assistant; signed by the researcher (D-059).",
+    "status": "READY_TO_SIGN",
+    "versions": {
+      "composer": "composer-v1",
+      "reasoner": "reasoner-v1",
+      "strategy": "strategy-v1"
+    }
+  },
+  "manifest_sha256": "acb193bc6fd55c6b84c89c3281fd59b12d2a7b0e4bb5c58c520e2445183e33aa",
+  "public_key_fingerprint": "939d9ee9f87b86c6",
+  "signature": "NqZZCcrtKs8TW4ymmxKWBsqgbWHCfsX+NDxncxJZZrcgWZVFKXWWp/qEN+zvKBl1kLqYHB4Cj4IXPeNwVZqQBA==",
+  "signer": "LeeHarvey"
+}
