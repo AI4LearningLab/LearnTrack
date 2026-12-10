@@ -1,0 +1,274 @@
+{
+  "note": "SCRATCH estimate (D-077): planned on a throwaway copy of the stage6 DB with the manifest check bypassed, before signing. No LLM calls. The real plan after signing must give the same totals.",
+  "date": "2026-12-10",
+  "price_check": "gemini-3.5-flash-lite $0.30 in / $2.50 out per 1M tokens; ai.google.dev is not reachable from this session, rate matched on third-party listings 2026-12-10",
+  "splits": {
+    "evaluation": {
+      "scenarios": 30,
+      "conditions": [
+        "A1",
+        "A1b",
+        "A2",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5"
+      ],
+      "repetitions": 3,
+      "total_expected_usd": 2.773,
+      "total_upper_usd": 9.672,
+      "spend_cap_usd": 11.6064,
+      "calls": 1440,
+      "components": {
+        "tutor": {
+          "paid": true,
+          "calls": 450,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 333924,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 2.4042,
+          "cost_expected_usd": 0.7752,
+          "max_output_tokens": 2048,
+          "output_tokens_upper": 921600,
+          "output_tokens_expected": 270000
+        },
+        "summary": {
+          "paid": true,
+          "calls": 90,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 24588,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 0.0974,
+          "cost_expected_usd": 0.0636,
+          "max_output_tokens": 400,
+          "output_tokens_upper": 36000,
+          "output_tokens_expected": 22500
+        },
+        "analyzer": {
+          "paid": true,
+          "calls": 360,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 1028328,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 3.9949,
+          "cost_expected_usd": 0.8485,
+          "max_output_tokens": 4096,
+          "output_tokens_upper": 1474560,
+          "output_tokens_expected": 216000
+        },
+        "direct_update": {
+          "paid": true,
+          "calls": 540,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 1369008,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 3.1755,
+          "cost_expected_usd": 1.0857,
+          "max_output_tokens": 2048,
+          "output_tokens_upper": 1105920,
+          "output_tokens_expected": 270000
+        }
+      },
+      "flags": [
+        "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+        "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+        "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+        "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+      ],
+      "assumptions": {
+        "excluded": "retries (bounded, each retry is billed again); provider-side minimum charges",
+        "safety_margin": 1.2,
+        "chars_per_token": 4,
+        "placeholder_chars": {
+          "b4_summary": 1000,
+          "b3_b5_state": 1200,
+          "a1_prior_state": 1500
+        },
+        "expected_output_tokens": {
+          "tutor": 600,
+          "summary": 250,
+          "analyzer": 600,
+          "direct_update": 500
+        }
+      }
+    },
+    "challenge": {
+      "scenarios": 6,
+      "conditions": [
+        "A1",
+        "A1b",
+        "A2",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5"
+      ],
+      "repetitions": 3,
+      "total_expected_usd": 0.5739,
+      "total_upper_usd": 2.0031,
+      "spend_cap_usd": 2.40372,
+      "calls": 297,
+      "components": {
+        "tutor": {
+          "paid": true,
+          "calls": 90,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 66861,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 0.4809,
+          "cost_expected_usd": 0.1551,
+          "max_output_tokens": 2048,
+          "output_tokens_upper": 184320,
+          "output_tokens_expected": 54000
+        },
+        "summary": {
+          "paid": true,
+          "calls": 18,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 5007,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 0.0195,
+          "cost_expected_usd": 0.0128,
+          "max_output_tokens": 400,
+          "output_tokens_upper": 7200,
+          "output_tokens_expected": 4500
+        },
+        "analyzer": {
+          "paid": true,
+          "calls": 75,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 214362,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 0.8323,
+          "cost_expected_usd": 0.1768,
+          "max_output_tokens": 4096,
+          "output_tokens_upper": 307200,
+          "output_tokens_expected": 45000
+        },
+        "direct_update": {
+          "paid": true,
+          "calls": 114,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 288984,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 0.6704,
+          "cost_expected_usd": 0.2292,
+          "max_output_tokens": 2048,
+          "output_tokens_upper": 233472,
+          "output_tokens_expected": 57000
+        }
+      },
+      "flags": [
+        "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+        "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+        "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+        "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+      ],
+      "assumptions": {
+        "excluded": "retries (bounded, each retry is billed again); provider-side minimum charges",
+        "safety_margin": 1.2,
+        "chars_per_token": 4,
+        "placeholder_chars": {
+          "b4_summary": 1000,
+          "b3_b5_state": 1200,
+          "a1_prior_state": 1500
+        },
+        "expected_output_tokens": {
+          "tutor": 600,
+          "summary": 250,
+          "analyzer": 600,
+          "direct_update": 500
+        }
+      }
+    },
+    "long_history": {
+      "scenarios": 14,
+      "conditions": [
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "repetitions": 3,
+      "total_expected_usd": 1.2707,
+      "total_upper_usd": 5.492,
+      "spend_cap_usd": 6.5904,
+      "calls": 597,
+      "components": {
+        "tutor": {
+          "paid": true,
+          "calls": 126,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 103959,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 0.6763,
+          "cost_expected_usd": 0.2202,
+          "max_output_tokens": 2048,
+          "output_tokens_upper": 258048,
+          "output_tokens_expected": 75600
+        },
+        "summary": {
+          "paid": true,
+          "calls": 42,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 21789,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 0.0485,
+          "cost_expected_usd": 0.0328,
+          "max_output_tokens": 400,
+          "output_tokens_upper": 16800,
+          "output_tokens_expected": 10500
+        },
+        "analyzer": {
+          "paid": true,
+          "calls": 429,
+          "model": "gemini-3.5-flash-lite",
+          "provider": "gemini",
+          "input_tokens": 1247436,
+          "price_source": "https://ai.google.dev/gemini-api/docs/generate-content/whats-new-gemini-3.6 (stored copy 2026-11-01) (retrieved 2026-12-09); in $0.3/M, out $2.5/M",
+          "cost_upper_usd": 4.7672,
+          "cost_expected_usd": 1.0177,
+          "max_output_tokens": 4096,
+          "output_tokens_upper": 1757184,
+          "output_tokens_expected": 257400
+        }
+      },
+      "flags": [
+        "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+        "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+        "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+      ],
+      "assumptions": {
+        "excluded": "retries (bounded, each retry is billed again); provider-side minimum charges",
+        "safety_margin": 1.2,
+        "chars_per_token": 4,
+        "placeholder_chars": {
+          "b4_summary": 1000,
+          "b3_b5_state": 1200,
+          "a1_prior_state": 1500
+        },
+        "expected_output_tokens": {
+          "tutor": 600,
+          "summary": 250,
+          "analyzer": 600,
+          "direct_update": 500
+        }
+      }
+    }
+  },
+  "total_expected_usd": 4.6176,
+  "total_upper_usd": 17.1671,
+  "total_spend_cap_usd": 20.6005,
+  "total_calls": 2334
+}

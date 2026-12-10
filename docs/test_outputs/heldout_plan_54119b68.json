@@ -1,0 +1,44 @@
+{
+  "note": "Held-out runs planned 2026-12-10 under signed manifest 54119b68 (D-078). No LLM calls. Each run needs the researcher's confirmation of its estimate_sha256 before any paid call.",
+  "manifest_sha256": "54119b682e0da65be910dd4485ea6d8fe3281e3bed0a12abcd2504e831ae9d95",
+  "database": "db_exports/stage6_heldout_planned_54119b68.pgdump (project files; not in git)",
+  "runs": {
+    "evaluation": {
+      "run_id": "fdc7ce6e-1aa8-4dad-b882-7b381c474cd1",
+      "estimate_sha256": "5b6dbdaf497b89dae5a72f32e73d1c5f59771297588a3713b809bee8c4fcbec3",
+      "config_sha256": "e0a8d3147143a2e04cdfd1bcddf9f152410088038c571be474bdf9c8a6f770d8",
+      "expected_usd": 2.773,
+      "upper_usd": 9.672,
+      "spend_cap_usd": 11.6064,
+      "complete": true,
+      "calls": 1440,
+      "status": "QUEUED"
+    },
+    "challenge": {
+      "run_id": "1021ffbe-a280-4447-baa0-378d146b746d",
+      "estimate_sha256": "687d9182f52c89a90d035d20a6e7712c055683c5e62bdc460388c78f610f2890",
+      "config_sha256": "c96016b19fa5c514a98173e450490b2c20e2df63fdaede01d387a1dfc2c19a06",
+      "expected_usd": 0.5739,
+      "upper_usd": 2.0031,
+      "spend_cap_usd": 2.40372,
+      "complete": true,
+      "calls": 297,
+      "status": "QUEUED"
+    },
+    "long_history": {
+      "run_id": "62709f59-b59d-4779-9ccd-f614a540fa70",
+      "estimate_sha256": "7bb5205858bdf664a4c9e648d348b9399a8497d1e86efbb93f09f917ddcce648",
+      "config_sha256": "e67d0c5d2934e6e1c4425c05610d1e15013d0e88fdc9cc0935bbc81fe6529b40",
+      "expected_usd": 1.2707,
+      "upper_usd": 5.492,
+      "spend_cap_usd": 6.5904,
+      "complete": true,
+      "calls": 597,
+      "status": "QUEUED"
+    }
+  },
+  "total_expected_usd": 4.6176,
+  "total_upper_usd": 17.1671,
+  "total_spend_cap_usd": 20.6005,
+  "total_calls": 2334
+}
