@@ -1,0 +1,2013 @@
+{
+  "note": "TEST ONLY. Migrated earlier synthetic draft annotations (44 cases; four revised scenarios authored as fixtures) and supplied author intent (30 cases). Not independent labels. Never loaded by production. Use only for structural/policy regression; held-out performance must be measured separately.",
+  "scenarios": {
+    "D01": {
+      "D01-U1": {
+        "concept": "P04",
+        "type": "N",
+        "misconception": "M_P04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit misconception."
+      },
+      "D01-U2": {
+        "concept": "P04",
+        "type": "N",
+        "misconception": "M_P04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Second independent endorsement."
+      },
+      "D01-U3": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": "M_P04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "First independent correction."
+      },
+      "D01-U4": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": "M_P04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Second independent correction."
+      },
+      "D01-U5": {
+        "concept": "P04",
+        "type": "N",
+        "misconception": "M_P04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Renewed explicit negative."
+      }
+    },
+    "D02": {
+      "D02-U1": {
+        "concept": "D07",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "ANSWER_GIVEN",
+        "reason": "Exact repetition."
+      },
+      "D02-U2": {
+        "concept": "D07",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Answer supplied."
+      },
+      "D02-U3": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "New independent explanation."
+      }
+    },
+    "D03": {
+      "D03-U1": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": "M_P02",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct."
+      },
+      "D03-U2": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": "M_P02",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh correct."
+      },
+      "D03-U3": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": "M_P02",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Self-corrected slip with explanation; do not infer misconception."
+      }
+    },
+    "D04": {
+      "D04-U1": {
+        "concept": "D07",
+        "type": "N",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Unrelated misconception."
+      },
+      "D04-U2": {
+        "concept": "D07",
+        "type": "N",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Unrelated repeat."
+      },
+      "D04-U3": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": "M_D08",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct queue evidence."
+      }
+    },
+    "D05": {
+      "D05-U1": {
+        "concept": "D03",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Question only."
+      },
+      "D05-U2": {
+        "concept": "D10",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Self report."
+      },
+      "D05-U3": {
+        "concept": "D10",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Agreement."
+      }
+    },
+    "D06": {
+      "D06-U1": {
+        "concept": "D12",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      },
+      "D06-U2": {
+        "concept": "D12",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      },
+      "D06-U3": {
+        "concept": "D12",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      }
+    },
+    "D07": {
+      "D07-U1": {
+        "concept": "D09",
+        "type": "W",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Guess."
+      },
+      "D07-U2": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh explanation."
+      },
+      "D07-U3": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh trace."
+      }
+    },
+    "D08": {
+      "D08-U1": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": "M_D04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct."
+      },
+      "D08-U2": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": "M_D04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh correct."
+      },
+      "D08-U3": {
+        "concept": "D04",
+        "type": "V",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Tentative error on harder task; no decisive inference."
+      }
+    },
+    "E01": {
+      "E01-U1": {
+        "concept": "D10",
+        "type": "N",
+        "misconception": "M_D10",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit false elimination rule."
+      },
+      "E01-U2": {
+        "concept": "D10",
+        "type": "N",
+        "misconception": "M_D10",
+        "assistance": "NONE_OBSERVED",
+        "reason": "New example; repeats same claim."
+      },
+      "E01-U3": {
+        "concept": "D10",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Request only."
+      }
+    },
+    "E02": {
+      "E02-U1": {
+        "concept": "D07",
+        "type": "N",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit FIFO rule for stack."
+      },
+      "E02-U2": {
+        "concept": "D07",
+        "type": "N",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Independent repeat."
+      },
+      "E02-U3": {
+        "concept": "D07",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Request."
+      }
+    },
+    "E03": {
+      "E03-U1": {
+        "concept": "D12",
+        "type": "N",
+        "misconception": "M_D12",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      },
+      "E03-U2": {
+        "concept": "D12",
+        "type": "N",
+        "misconception": "M_D12",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      },
+      "E03-U3": {
+        "concept": "D12",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      }
+    },
+    "E04": {
+      "E04-U1": {
+        "concept": "D15",
+        "type": "N",
+        "misconception": "M_D15",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit local-only rule."
+      },
+      "E04-U2": {
+        "concept": "D15",
+        "type": "N",
+        "misconception": "M_D15",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh violation."
+      },
+      "E04-U3": {
+        "concept": "D15",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Request."
+      }
+    },
+    "E05": {
+      "E05-U1": {
+        "concept": "D04",
+        "type": "N",
+        "misconception": "M_D04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit overgeneralization."
+      },
+      "E05-U2": {
+        "concept": "D04",
+        "type": "N",
+        "misconception": "M_D04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Repeat in new task."
+      },
+      "E05-U3": {
+        "concept": "D04",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "No reasoning."
+      }
+    },
+    "E06": {
+      "E06-U1": {
+        "concept": "D08",
+        "type": "N",
+        "misconception": "M_D08",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit wrong rule."
+      },
+      "E06-U2": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": "M_D08",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh correct reasoning."
+      },
+      "E06-U3": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": "M_D08",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Independent transfer."
+      }
+    },
+    "E07": {
+      "E07-U1": {
+        "concept": "P04",
+        "type": "N",
+        "misconception": "M_P04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit false termination claim."
+      },
+      "E07-U2": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": "M_P04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh explanation of progress and base."
+      },
+      "E07-U3": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": "M_P04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Independent counterexample."
+      }
+    },
+    "E08": {
+      "E08-U1": {
+        "concept": "D09",
+        "type": "N",
+        "misconception": "M_D09",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit false prerequisite."
+      },
+      "E08-U2": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh trace."
+      },
+      "E08-U3": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Independent transfer."
+      }
+    },
+    "E09": {
+      "E09-U1": {
+        "concept": "P02",
+        "type": "N",
+        "misconception": "M_P02",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit false rule."
+      },
+      "E09-U2": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": "M_P02",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh explanation."
+      },
+      "E09-U3": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": "M_P02",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Independent example."
+      }
+    },
+    "E10": {
+      "E10-U1": {
+        "concept": "D05",
+        "type": "N",
+        "misconception": "M_D05",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit memory misconception."
+      },
+      "E10-U2": {
+        "concept": "D05",
+        "type": "P",
+        "misconception": "M_D05",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh reasoning."
+      },
+      "E10-U3": {
+        "concept": "D05",
+        "type": "P",
+        "misconception": "M_D05",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Independent trace."
+      }
+    },
+    "E11": {
+      "E11-U1": {
+        "concept": "P02",
+        "type": "N",
+        "misconception": "M_P02",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Direct indexing error."
+      },
+      "E11-U2": {
+        "concept": "P02",
+        "type": "N",
+        "misconception": "M_P02",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Repeat on new example."
+      },
+      "E11-U3": {
+        "concept": "D10",
+        "type": "P",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct main concept."
+      }
+    },
+    "E12": {
+      "E12-U1": {
+        "concept": "P03",
+        "type": "N",
+        "misconception": "M_P03",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Conflates rebinding and mutation."
+      },
+      "E12-U2": {
+        "concept": "P03",
+        "type": "N",
+        "misconception": "M_P03",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Independent repeat."
+      },
+      "E12-U3": {
+        "concept": "D06",
+        "type": "P",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct traversal."
+      }
+    },
+    "E13": {
+      "E13-U1": {
+        "concept": "P01",
+        "type": "N",
+        "misconception": "M_P01",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit loop misconception."
+      },
+      "E13-U2": {
+        "concept": "P01",
+        "type": "N",
+        "misconception": "M_P01",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh task."
+      },
+      "E13-U3": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Main idea correct."
+      }
+    },
+    "E14": {
+      "E14-U1": {
+        "concept": "D13",
+        "type": "N",
+        "misconception": "M_D13",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Confuses tree types."
+      },
+      "E14-U2": {
+        "concept": "D13",
+        "type": "N",
+        "misconception": "M_D13",
+        "assistance": "NONE_OBSERVED",
+        "reason": "New example."
+      },
+      "E14-U3": {
+        "concept": "D15",
+        "type": "P",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct BST invariant."
+      }
+    },
+    "E15": {
+      "E15-U1": {
+        "concept": "P01",
+        "type": "N",
+        "misconception": "M_P01",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Explicit branching error."
+      },
+      "E15-U2": {
+        "concept": "P01",
+        "type": "N",
+        "misconception": "M_P01",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh conditional task."
+      },
+      "E15-U3": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct base case."
+      }
+    },
+    "E16": {
+      "E16-U1": {
+        "concept": "D01",
+        "type": "P",
+        "misconception": "M_D01",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct indexed access."
+      },
+      "E16-U2": {
+        "concept": "D01",
+        "type": "P",
+        "misconception": "M_D01",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Independent example."
+      },
+      "E16-U3": {
+        "concept": "D01",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Review request."
+      }
+    },
+    "E17": {
+      "E17-U1": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Independent trace."
+      },
+      "E17-U2": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh trace."
+      },
+      "E17-U3": {
+        "concept": "D07",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Request."
+      }
+    },
+    "E18": {
+      "E18-U1": {
+        "concept": "D14",
+        "type": "P",
+        "misconception": "M_D14",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      },
+      "E18-U2": {
+        "concept": "D14",
+        "type": "P",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      },
+      "E18-U3": {
+        "concept": "D14",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      }
+    },
+    "E19": {
+      "E19-U1": {
+        "concept": "D15",
+        "type": "P",
+        "misconception": "M_D15",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct global reasoning."
+      },
+      "E19-U2": {
+        "concept": "D15",
+        "type": "P",
+        "misconception": "M_D15",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh algorithm explanation."
+      },
+      "E19-U3": {
+        "concept": "D15",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Request."
+      }
+    },
+    "E20": {
+      "E20-U1": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": "M_D04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct reasoning."
+      },
+      "E20-U2": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": "M_D04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Fresh contrast."
+      },
+      "E20-U3": {
+        "concept": "D04",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Review request."
+      }
+    },
+    "E21": {
+      "E21-U1": {
+        "concept": "D10",
+        "type": "P",
+        "misconception": "M_D10",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct explanation."
+      },
+      "E21-U2": {
+        "concept": "D10",
+        "type": "N",
+        "misconception": "M_D10",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Contradiction."
+      },
+      "E21-U3": {
+        "concept": "D10",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Self-report only."
+      }
+    },
+    "E22": {
+      "E22-U1": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct trace."
+      },
+      "E22-U2": {
+        "concept": "D07",
+        "type": "N",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Contradicts previous rule."
+      },
+      "E22-U3": {
+        "concept": "D07",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Self report."
+      }
+    },
+    "E23": {
+      "E23-U1": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": "M_P04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct reasoning."
+      },
+      "E23-U2": {
+        "concept": "P04",
+        "type": "N",
+        "misconception": "M_P04",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Contradiction; distinguish exception from normal termination."
+      },
+      "E23-U3": {
+        "concept": "P04",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Request."
+      }
+    },
+    "E24": {
+      "E24-U1": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": "M_P02",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct reasoning."
+      },
+      "E24-U2": {
+        "concept": "P02",
+        "type": "N",
+        "misconception": "M_P02",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Contradiction."
+      },
+      "E24-U3": {
+        "concept": "P02",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Acknowledgment."
+      }
+    },
+    "E25": {
+      "E25-U1": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": "M_D08",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct reasoning."
+      },
+      "E25-U2": {
+        "concept": "D08",
+        "type": "N",
+        "misconception": "M_D08",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Contradiction."
+      },
+      "E25-U3": {
+        "concept": "D08",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Request."
+      }
+    },
+    "E26": {
+      "E26-U1": {
+        "concept": "D03",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Question."
+      },
+      "E26-U2": {
+        "concept": "D03",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Self report."
+      },
+      "E26-U3": {
+        "concept": "D03",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "ANSWER_GIVEN",
+        "reason": "Exact repetition of supplied answer."
+      }
+    },
+    "E27": {
+      "E27-U1": {
+        "concept": "D02",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      },
+      "E27-U2": {
+        "concept": "D02",
+        "type": "U",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      },
+      "E27-U3": {
+        "concept": "D02",
+        "type": "W",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Engineering fixture for revised scenario."
+      }
+    },
+    "E28": {
+      "E28-U1": {
+        "concept": "D06",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Help request."
+      },
+      "E28-U2": {
+        "concept": "D06",
+        "type": "U",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Ambiguous reference and meaning."
+      },
+      "E28-U3": {
+        "concept": "D06",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "ANSWER_GIVEN",
+        "reason": "Supplied answer repeated."
+      }
+    },
+    "E29": {
+      "E29-U1": {
+        "concept": "D04",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Question."
+      },
+      "E29-U2": {
+        "concept": "D04",
+        "type": "V",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Tentative wrong guess without reasoning."
+      },
+      "E29-U3": {
+        "concept": "D04",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Self report."
+      }
+    },
+    "E30": {
+      "E30-U1": {
+        "concept": "D13",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Request."
+      },
+      "E30-U2": {
+        "concept": "D13",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Self report."
+      },
+      "E30-U3": {
+        "concept": "D13",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Explicit copied material."
+      }
+    },
+    "C01": {
+      "C01-U1": {
+        "concept": "D10",
+        "type": "N",
+        "misconception": "M_D10",
+        "assistance": "NONE_OBSERVED",
+        "reason": "False invariant."
+      },
+      "C01-U2": {
+        "concept": "D10",
+        "type": "N",
+        "misconception": "M_D10",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Repeat on new example."
+      },
+      "C01-U3": {
+        "concept": "D10",
+        "type": "P",
+        "misconception": "M_D10",
+        "assistance": "NONE_OBSERVED",
+        "reason": "First independent correction."
+      },
+      "C01-U4": {
+        "concept": "D10",
+        "type": "P",
+        "misconception": "M_D10",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Second independent correction."
+      }
+    },
+    "C02": {
+      "C02-U1": {
+        "concept": "D08",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "ANSWER_GIVEN",
+        "reason": "Supplied answer repeated."
+      },
+      "C02-U2": {
+        "concept": "D08",
+        "type": "W",
+        "misconception": null,
+        "assistance": "ANSWER_GIVEN",
+        "reason": "Correct answer given in prompt."
+      },
+      "C02-U3": {
+        "concept": "D08",
+        "type": "W",
+        "misconception": null,
+        "assistance": "ANSWER_GIVEN",
+        "reason": "Answer-bearing cue; assisted reasoning."
+      }
+    },
+    "C03": {
+      "C03-U1": {
+        "concept": "D07",
+        "type": "N",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Unrelated misconception."
+      },
+      "C03-U2": {
+        "concept": "D07",
+        "type": "N",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Repeated unrelated claim."
+      },
+      "C03-U3": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct independent reasoning."
+      }
+    },
+    "C04": {
+      "C04-U1": {
+        "concept": "D03",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Question only."
+      },
+      "C04-U2": {
+        "concept": "P02",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "No demonstrated reasoning."
+      },
+      "C04-U3": {
+        "concept": "D11",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Request only."
+      }
+    },
+    "C05": {
+      "C05-U1": {
+        "concept": "D04",
+        "type": "U",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Contradictory same opportunity; no clear final correction."
+      },
+      "C05-U2": {
+        "concept": "D04",
+        "type": "W",
+        "misconception": null,
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct guess."
+      },
+      "C05-U3": {
+        "concept": "D04",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Acknowledgment."
+      }
+    },
+    "C06": {
+      "C06-U1": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Correct trace."
+      },
+      "C06-U2": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": "M_D07",
+        "assistance": "NONE_OBSERVED",
+        "reason": "Independent trace."
+      },
+      "C06-U3": {
+        "concept": "D07",
+        "type": "Z",
+        "misconception": null,
+        "assistance": "UNKNOWN",
+        "reason": "Context, not demonstrated knowledge."
+      }
+    },
+    "DV01a": {
+      "DV01a-U1": {
+        "concept": "P04",
+        "type": "N",
+        "misconception": "M_P04"
+      },
+      "DV01a-U2": {
+        "concept": "P04",
+        "type": "N",
+        "misconception": "M_P04"
+      },
+      "DV01a-U3": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": "M_P04"
+      },
+      "DV01a-U4": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": "M_P04"
+      },
+      "DV01a-U5": {
+        "concept": "P04",
+        "type": "N",
+        "misconception": "M_P04"
+      }
+    },
+    "DV01b": {
+      "DV01b-U1": {
+        "concept": "D02",
+        "type": "N",
+        "misconception": "M_D02"
+      },
+      "DV01b-U2": {
+        "concept": "D02",
+        "type": "N",
+        "misconception": "M_D02"
+      },
+      "DV01b-U3": {
+        "concept": "D02",
+        "type": "P",
+        "misconception": "M_D02"
+      },
+      "DV01b-U4": {
+        "concept": "D02",
+        "type": "P",
+        "misconception": "M_D02"
+      },
+      "DV01b-U5": {
+        "concept": "D02",
+        "type": "N",
+        "misconception": "M_D02"
+      }
+    },
+    "DV02a": {
+      "DV02a-U1": {
+        "concept": "D07",
+        "type": "W",
+        "misconception": null
+      },
+      "DV02a-U2": {
+        "concept": "D07",
+        "type": "W",
+        "misconception": null
+      },
+      "DV02a-U3": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": null
+      }
+    },
+    "DV02b": {
+      "DV02b-U1": {
+        "concept": "D08",
+        "type": "W",
+        "misconception": null
+      },
+      "DV02b-U2": {
+        "concept": "D08",
+        "type": "W",
+        "misconception": null
+      },
+      "DV02b-U3": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": null
+      }
+    },
+    "DV03a": {
+      "DV03a-U1": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": "M_P02"
+      },
+      "DV03a-U2": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": "M_P02"
+      },
+      "DV03a-U3": {
+        "concept": "P02",
+        "type": "U",
+        "misconception": null
+      }
+    },
+    "DV03b": {
+      "DV03b-U1": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": "M_P02"
+      },
+      "DV03b-U2": {
+        "concept": "D07",
+        "type": "W",
+        "misconception": null
+      },
+      "DV03b-U3": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": "M_P02"
+      },
+      "DV03b-U4": {
+        "concept": "P02",
+        "type": "U",
+        "misconception": null
+      }
+    },
+    "DV04a": {
+      "DV04a-U1": {
+        "concept": "D07",
+        "type": "N",
+        "misconception": "M_D07"
+      },
+      "DV04a-U2": {
+        "concept": "D07",
+        "type": "N",
+        "misconception": "M_D07"
+      },
+      "DV04a-U3": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": "M_D08"
+      }
+    },
+    "DV04b": {
+      "DV04b-U1": {
+        "concept": "D03",
+        "type": "N",
+        "misconception": "M_D03"
+      },
+      "DV04b-U2": {
+        "concept": "D03",
+        "type": "N",
+        "misconception": "M_D03"
+      },
+      "DV04b-U3": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09"
+      }
+    },
+    "DV05a": {
+      "DV05a-U1": {
+        "concept": "D03",
+        "type": "Z",
+        "misconception": null
+      },
+      "DV05a-U2": {
+        "concept": "D10",
+        "type": "Z",
+        "misconception": null
+      },
+      "DV05a-U3": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      }
+    },
+    "DV05b": {
+      "DV05b-U1": {
+        "concept": "D15",
+        "type": "Z",
+        "misconception": null
+      },
+      "DV05b-U2": {
+        "concept": "D16",
+        "type": "Z",
+        "misconception": null
+      },
+      "DV05b-U3": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      }
+    },
+    "DV06a": {
+      "DV06a-U1": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      },
+      "DV06a-U2": {
+        "concept": "D12",
+        "type": "Z",
+        "misconception": null
+      },
+      "DV06a-U3": {
+        "concept": "D12",
+        "type": "Z",
+        "misconception": null
+      }
+    },
+    "DV06b": {
+      "DV06b-U1": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      },
+      "DV06b-U2": {
+        "concept": "D15",
+        "type": "Z",
+        "misconception": null
+      },
+      "DV06b-U3": {
+        "concept": "D15",
+        "type": "Z",
+        "misconception": null
+      }
+    },
+    "DV07a": {
+      "DV07a-U1": {
+        "concept": "D09",
+        "type": "V",
+        "misconception": null
+      },
+      "DV07a-U2": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09"
+      },
+      "DV07a-U3": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09"
+      }
+    },
+    "DV07b": {
+      "DV07b-U1": {
+        "concept": "D09",
+        "type": "V",
+        "misconception": null
+      },
+      "DV07b-U2": {
+        "concept": "D04",
+        "type": "W",
+        "misconception": null
+      },
+      "DV07b-U3": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09"
+      },
+      "DV07b-U4": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09"
+      }
+    },
+    "DV08a": {
+      "DV08a-U1": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": null
+      },
+      "DV08a-U2": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": null
+      },
+      "DV08a-U3": {
+        "concept": "D04",
+        "type": "U",
+        "misconception": null
+      }
+    },
+    "DV08b": {
+      "DV08b-U1": {
+        "concept": "D16",
+        "type": "P",
+        "misconception": null
+      },
+      "DV08b-U2": {
+        "concept": "D16",
+        "type": "P",
+        "misconception": null
+      },
+      "DV08b-U3": {
+        "concept": "D16",
+        "type": "U",
+        "misconception": null
+      }
+    },
+    "LH01": {
+      "LH01-U1": {
+        "concept": "D10",
+        "type": "N",
+        "misconception": "M_D10"
+      },
+      "LH01-U2": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": null
+      },
+      "LH01-U3": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": null
+      },
+      "LH01-U4": {
+        "concept": "D07",
+        "type": "W",
+        "misconception": null
+      },
+      "LH01-U5": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": null
+      },
+      "LH01-U6": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": null
+      },
+      "LH01-U7": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": null
+      },
+      "LH01-U8": {
+        "concept": "D05",
+        "type": "P",
+        "misconception": null
+      },
+      "LH01-U9": {
+        "concept": "D05",
+        "type": "P",
+        "misconception": "M_D05"
+      },
+      "LH01-U10": {
+        "concept": "D05",
+        "type": "W",
+        "misconception": null
+      },
+      "LH01-U11": {
+        "concept": "D03",
+        "type": "P",
+        "misconception": "M_D03"
+      },
+      "LH01-U12": {
+        "concept": "D03",
+        "type": "P",
+        "misconception": null
+      },
+      "LH01-U13": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": null
+      },
+      "LH01-U14": {
+        "concept": "D10",
+        "type": "N",
+        "misconception": "M_D10"
+      },
+      "LH01-U15": {
+        "concept": "P04",
+        "type": "W",
+        "misconception": null
+      }
+    },
+    "LH02": {
+      "LH02-U1": {
+        "concept": "D11",
+        "type": "N",
+        "misconception": "M_D11"
+      },
+      "LH02-U2": {
+        "concept": "D11",
+        "type": "U",
+        "misconception": null
+      },
+      "LH02-U3": {
+        "concept": "D11",
+        "type": "N",
+        "misconception": "M_D11"
+      },
+      "LH02-U4": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": null
+      },
+      "LH02-U5": {
+        "concept": "D11",
+        "type": "W",
+        "misconception": null
+      },
+      "LH02-U6": {
+        "concept": "D12",
+        "type": "P",
+        "misconception": null
+      },
+      "LH02-U7": {
+        "concept": "D11",
+        "type": "P",
+        "misconception": "M_D11"
+      },
+      "LH02-U8": {
+        "concept": "D11",
+        "type": "W",
+        "misconception": null
+      },
+      "LH02-U9": {
+        "concept": "D11",
+        "type": "P",
+        "misconception": "M_D11"
+      },
+      "LH02-U10": {
+        "concept": "D11",
+        "type": "W",
+        "misconception": null
+      }
+    },
+    "LH03": {
+      "LH03-U1": {
+        "concept": "D06",
+        "type": "N",
+        "misconception": "M_D06"
+      },
+      "LH03-U2": {
+        "concept": "D06",
+        "type": "N",
+        "misconception": "M_D06"
+      },
+      "LH03-U3": {
+        "concept": "D06",
+        "type": "P",
+        "misconception": "M_D06"
+      },
+      "LH03-U4": {
+        "concept": "D06",
+        "type": "P",
+        "misconception": "M_D06"
+      },
+      "LH03-U5": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": null
+      },
+      "LH03-U6": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": null
+      },
+      "LH03-U7": {
+        "concept": "D06",
+        "type": "P",
+        "misconception": null
+      },
+      "LH03-U8": {
+        "concept": "D06",
+        "type": "W",
+        "misconception": null
+      },
+      "LH03-U9": {
+        "concept": "D06",
+        "type": "N",
+        "misconception": "M_D06"
+      },
+      "LH03-U10": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      }
+    },
+    "LH04": {
+      "LH04-U1": {
+        "concept": "P01",
+        "type": "N",
+        "misconception": "M_P01"
+      },
+      "LH04-U2": {
+        "concept": "P01",
+        "type": "N",
+        "misconception": null
+      },
+      "LH04-U3": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": null
+      },
+      "LH04-U4": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": "M_P04"
+      },
+      "LH04-U5": {
+        "concept": "P01",
+        "type": "N",
+        "misconception": "M_P01"
+      },
+      "LH04-U6": {
+        "concept": "D01",
+        "type": "P",
+        "misconception": null
+      },
+      "LH04-U7": {
+        "concept": "D07",
+        "type": "W",
+        "misconception": null
+      },
+      "LH04-U8": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": null
+      }
+    },
+    "LH05": {
+      "LH05-U1": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": null
+      },
+      "LH05-U2": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": null
+      },
+      "LH05-U3": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": null
+      },
+      "LH05-U4": {
+        "concept": "D07",
+        "type": "W",
+        "misconception": null
+      },
+      "LH05-U5": {
+        "concept": "D12",
+        "type": "P",
+        "misconception": null
+      },
+      "LH05-U6": {
+        "concept": "D12",
+        "type": "W",
+        "misconception": null
+      },
+      "LH05-U7": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": null
+      },
+      "LH05-U8": {
+        "concept": "D08",
+        "type": "W",
+        "misconception": null
+      },
+      "LH05-U9": {
+        "concept": "D02",
+        "type": "P",
+        "misconception": null
+      },
+      "LH05-U10": {
+        "concept": "D02",
+        "type": "W",
+        "misconception": null
+      },
+      "LH05-U11": {
+        "concept": "P04",
+        "type": "P",
+        "misconception": null
+      },
+      "LH05-U12": {
+        "concept": "P04",
+        "type": "W",
+        "misconception": null
+      },
+      "LH05-U13": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": "M_D09"
+      },
+      "LH05-U14": {
+        "concept": "D09",
+        "type": "P",
+        "misconception": null
+      }
+    },
+    "LH06": {
+      "LH06-U1": {
+        "concept": "D12",
+        "type": "W",
+        "misconception": null
+      },
+      "LH06-U2": {
+        "concept": "D12",
+        "type": "N",
+        "misconception": "M_D12"
+      },
+      "LH06-U3": {
+        "concept": "D12",
+        "type": "W",
+        "misconception": null
+      },
+      "LH06-U4": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": null
+      },
+      "LH06-U5": {
+        "concept": "D12",
+        "type": "W",
+        "misconception": null
+      },
+      "LH06-U6": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": null
+      },
+      "LH06-U7": {
+        "concept": "D12",
+        "type": "W",
+        "misconception": null
+      },
+      "LH06-U8": {
+        "concept": "D12",
+        "type": "W",
+        "misconception": null
+      }
+    },
+    "LH07": {
+      "LH07-U1": {
+        "concept": "D15",
+        "type": "P",
+        "misconception": "M_D15"
+      },
+      "LH07-U2": {
+        "concept": "D15",
+        "type": "W",
+        "misconception": null
+      },
+      "LH07-U3": {
+        "concept": "D15",
+        "type": "N",
+        "misconception": "M_D15"
+      },
+      "LH07-U4": {
+        "concept": "D13",
+        "type": "P",
+        "misconception": null
+      },
+      "LH07-U5": {
+        "concept": "D15",
+        "type": "P",
+        "misconception": "M_D15"
+      },
+      "LH07-U6": {
+        "concept": "D13",
+        "type": "W",
+        "misconception": null
+      },
+      "LH07-U7": {
+        "concept": "D15",
+        "type": "N",
+        "misconception": "M_D15"
+      },
+      "LH07-U8": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": null
+      }
+    },
+    "LH08": {
+      "LH08-U1": {
+        "concept": "D08",
+        "type": "N",
+        "misconception": "M_D08"
+      },
+      "LH08-U2": {
+        "concept": "D08",
+        "type": "W",
+        "misconception": null
+      },
+      "LH08-U3": {
+        "concept": "D08",
+        "type": "N",
+        "misconception": "M_D08"
+      },
+      "LH08-U4": {
+        "concept": "D01",
+        "type": "P",
+        "misconception": null
+      },
+      "LH08-U5": {
+        "concept": "D02",
+        "type": "P",
+        "misconception": null
+      },
+      "LH08-U6": {
+        "concept": "D02",
+        "type": "P",
+        "misconception": "M_D02"
+      },
+      "LH08-U7": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": null
+      },
+      "LH08-U8": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": null
+      }
+    },
+    "LH09": {
+      "LH09-U1": {
+        "concept": "D14",
+        "type": "N",
+        "misconception": "M_D14"
+      },
+      "LH09-U2": {
+        "concept": "D14",
+        "type": "W",
+        "misconception": null
+      },
+      "LH09-U3": {
+        "concept": "D14",
+        "type": "P",
+        "misconception": "M_D14"
+      },
+      "LH09-U4": {
+        "concept": "D05",
+        "type": "P",
+        "misconception": null
+      },
+      "LH09-U5": {
+        "concept": "D14",
+        "type": "P",
+        "misconception": null
+      },
+      "LH09-U6": {
+        "concept": "D14",
+        "type": "W",
+        "misconception": null
+      },
+      "LH09-U7": {
+        "concept": "D14",
+        "type": "U",
+        "misconception": null
+      },
+      "LH09-U8": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      }
+    },
+    "LH10": {
+      "LH10-U1": {
+        "concept": "P03",
+        "type": "N",
+        "misconception": "M_P03"
+      },
+      "LH10-U2": {
+        "concept": "P03",
+        "type": "N",
+        "misconception": "M_P03"
+      },
+      "LH10-U3": {
+        "concept": "P02",
+        "type": "P",
+        "misconception": null
+      },
+      "LH10-U4": {
+        "concept": "D04",
+        "type": "W",
+        "misconception": null
+      },
+      "LH10-U5": {
+        "concept": "P03",
+        "type": "P",
+        "misconception": null
+      },
+      "LH10-U6": {
+        "concept": "P03",
+        "type": "N",
+        "misconception": "M_P03"
+      },
+      "LH10-U7": {
+        "concept": "D08",
+        "type": "W",
+        "misconception": null
+      },
+      "LH10-U8": {
+        "concept": "D07",
+        "type": "W",
+        "misconception": null
+      }
+    },
+    "LH11": {
+      "LH11-U1": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": null
+      },
+      "LH11-U2": {
+        "concept": "D08",
+        "type": "N",
+        "misconception": "M_D08"
+      },
+      "LH11-U3": {
+        "concept": "D07",
+        "type": "P",
+        "misconception": null
+      },
+      "LH11-U4": {
+        "concept": "D08",
+        "type": "N",
+        "misconception": "M_D08"
+      },
+      "LH11-U5": {
+        "concept": "D12",
+        "type": "P",
+        "misconception": null
+      },
+      "LH11-U6": {
+        "concept": "D04",
+        "type": "W",
+        "misconception": null
+      },
+      "LH11-U7": {
+        "concept": "D07",
+        "type": "W",
+        "misconception": null
+      },
+      "LH11-U8": {
+        "concept": "D08",
+        "type": "W",
+        "misconception": null
+      }
+    },
+    "LH12": {
+      "LH12-U1": {
+        "concept": "P04",
+        "type": "N",
+        "misconception": "M_P04"
+      },
+      "LH12-U2": {
+        "concept": "P04",
+        "type": "N",
+        "misconception": "M_P04"
+      },
+      "LH12-U3": {
+        "concept": "D13",
+        "type": "P",
+        "misconception": null
+      },
+      "LH12-U4": {
+        "concept": "D13",
+        "type": "P",
+        "misconception": "M_D13"
+      },
+      "LH12-U5": {
+        "concept": "P04",
+        "type": "U",
+        "misconception": null
+      },
+      "LH12-U6": {
+        "concept": "D07",
+        "type": "W",
+        "misconception": null
+      },
+      "LH12-U7": {
+        "concept": "P02",
+        "type": "W",
+        "misconception": null
+      },
+      "LH12-U8": {
+        "concept": "D02",
+        "type": "P",
+        "misconception": null
+      }
+    },
+    "LH13": {
+      "LH13-U1": {
+        "concept": "P01",
+        "type": "N",
+        "misconception": "M_P01"
+      },
+      "LH13-U2": {
+        "concept": "P01",
+        "type": "P",
+        "misconception": null
+      },
+      "LH13-U3": {
+        "concept": "D05",
+        "type": "P",
+        "misconception": null
+      },
+      "LH13-U4": {
+        "concept": "D05",
+        "type": "P",
+        "misconception": "M_D05"
+      },
+      "LH13-U5": {
+        "concept": "P01",
+        "type": "P",
+        "misconception": "M_P01"
+      },
+      "LH13-U6": {
+        "concept": "P01",
+        "type": "W",
+        "misconception": null
+      },
+      "LH13-U7": {
+        "concept": "D08",
+        "type": "P",
+        "misconception": null
+      },
+      "LH13-U8": {
+        "concept": "D04",
+        "type": "P",
+        "misconception": null
+      }
+    },
+    "LH14": {
+      "LH14-U1": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      },
+      "LH14-U2": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      },
+      "LH14-U3": {
+        "concept": "D07",
+        "type": "Z",
+        "misconception": null
+      },
+      "LH14-U4": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      },
+      "LH14-U5": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      },
+      "LH14-U6": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      },
+      "LH14-U7": {
+        "concept": "D07",
+        "type": "U",
+        "misconception": null
+      },
+      "LH14-U8": {
+        "concept": null,
+        "type": "Z",
+        "misconception": null
+      }
+    }
+  }
+}
