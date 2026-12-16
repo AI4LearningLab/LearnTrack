@@ -1,0 +1,38 @@
+{
+  "name": "rc2_all_dev_variants_gemini",
+  "split": "dev_variant",
+  "scenario_ids": null,
+  "conditions": [
+    "A2",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+  ],
+  "repetitions": 1,
+  "analyzer": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 4096,
+    "temperature": 0.0
+  },
+  "tutor": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 2048,
+    "temperature": 0.3
+  },
+  "summary": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 400,
+    "temperature": 0.0
+  },
+  "policy_version": "v1",
+  "seed": 20261209,
+  "budget_margin": 1.2,
+  "context_version": "composer-evidence-v2",
+  "dataset_name": "learntrack-ext",
+  "dataset_version": "1.1-draft"
+}
