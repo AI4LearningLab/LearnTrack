@@ -1,0 +1,14 @@
+/tmp/lt-pilot-venv/lib/python3.12/site-packages/platformdirs/api.py:443: RuntimeDirWarning: XDG_RUNTIME_DIR /home/agent/.local/run has mode 0755, not 0700, falling back to /tmp/runtime-1000
+  return Path(self.user_runtime_dir)
+waiting for server to start.... done
+server started
+Testing on temporary PostgreSQL
+........................................................................ [ 19%]
+........................................................................ [ 39%]
+........................................................................ [ 58%]
+........................................................................ [ 78%]
+........................................................................ [ 97%]
+.........                                                                [100%]
+369 passed, 11 deselected in 31.84s
+waiting for server to shut down.... done
+server stopped

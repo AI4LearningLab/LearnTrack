@@ -1,0 +1,41 @@
+# RC3 isolated local verification; no application credentials or existing volumes are used.
+name: learntrack-rc3-tests
+services:
+  test-postgres:
+    image: postgres:16.6-alpine
+    environment:
+      POSTGRES_USER: lt_test
+      POSTGRES_PASSWORD: lt-test-only
+      POSTGRES_DB: lt_test
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lt_test -d lt_test"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  tests:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    image: learntrack-rc3-tests:local
+    environment:
+      LT_TEST_DATABASE_URL: postgresql+psycopg://lt_test:lt-test-only@test-postgres:5432/lt_test
+      DATABASE_URL: postgresql+psycopg://lt_test:lt-test-only@test-postgres:5432/lt_test
+    depends_on:
+      test-postgres:
+        condition: service_healthy
+    command:
+      - sh
+      - -c
+      - >-
+        python -m venv --system-site-packages /tmp/lt-tests &&
+        /tmp/lt-tests/bin/python -m pip install pytest==9.2.0 &&
+        /tmp/lt-tests/bin/python -m pytest -q
+        tests/test_pilot_access.py tests/test_rc3_continuity.py tests/test_rc2_scenarios.py tests/test_rc2_regressions.py
+        tests/test_product.py tests/test_learner_state_service.py tests/test_replay_and_pipeline.py
+        tests/test_evidence_validator.py tests/test_misconception_lifecycle.py tests/test_reasoner_and_strategy.py
+        tests/test_prompt_composer.py tests/test_api_and_isolation.py tests/test_database.py
+        tests/test_experiment_runner.py tests/test_extension_and_freeze.py tests/test_datasets.py
+        tests/test_annotation_tools.py tests/test_graph_contract.py tests/test_providers.py
+        tests/test_reference_policy.py tests/test_window_sensitivity.py -m 'not live and not neo4j'

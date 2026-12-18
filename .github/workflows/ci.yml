@@ -1,0 +1,44 @@
+name: LearnTrack CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  functional-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check JavaScript and shell syntax
+        run: |
+          node --check backend/app/product/web/app.js
+          for script in deploy/*.sh; do bash -n "$script"; done
+      - name: Validate online Compose configuration (synthetic settings)
+        run: |
+          bash deploy/bootstrap-config.sh "$RUNNER_TEMP/pilot.env"
+          sed -i 's/^SITE_HOST=.*/SITE_HOST=learntrack.example.invalid/;s/^GEMINI_API_KEY=$/GEMINI_API_KEY=synthetic-only/' "$RUNNER_TEMP/pilot.env"
+          python3 deploy/check-config.py "$RUNNER_TEMP/pilot.env"
+          LT_ENV_FILE="$RUNNER_TEMP/pilot.env" bash deploy/compose.sh config --quiet
+      - name: Build and run isolated PostgreSQL functional tests
+        run: docker compose -f compose.test.yaml up --build --abort-on-container-exit --exit-code-from tests
+      - name: Capture test logs
+        if: always()
+        run: docker compose -f compose.test.yaml logs --no-color > ci-test-output.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: functional-test-output
+          path: ci-test-output.txt
+      - name: Clean disposable test services
+        if: always()
+        run: docker compose -f compose.test.yaml down
+      - name: DOM smoke test
+        run: |
+          npm install --prefix /tmp/learntrack-ui jsdom@26.1.0 --no-audit --no-fund
+          NODE_PATH=/tmp/learntrack-ui/node_modules node backend/tests/ui/rc3_dom_smoke.cjs
+          NODE_PATH=/tmp/learntrack-ui/node_modules node backend/tests/ui/pilot_dom_smoke.cjs
