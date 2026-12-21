@@ -1,0 +1,92 @@
+name: Publish LearnTrack image
+# Only a successful trusted CI run on main may publish. Never publish PR/fork code.
+on:
+  workflow_run:
+    workflows: ["LearnTrack CI"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+  packages: write
+concurrency:
+  group: learntrack-image-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      (github.event.workflow_run.event == 'push' || github.event.workflow_run.event == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          persist-credentials: false
+      - name: Build exact CI-approved image
+        shell: bash
+        run: |
+          set -euo pipefail
+          image="ghcr.io/${GITHUB_REPOSITORY,,}"
+          tag="sha-$(git rev-parse HEAD)"
+          printf 'IMAGE=%s\nTAG=%s\n' "$image" "$tag" >> "$GITHUB_ENV"
+          docker build --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" --label "org.opencontainers.image.revision=$(git rev-parse HEAD)" -t "$image:$tag" -f backend/Dockerfile .
+      - name: Boot packaged image with real databases (no paid API calls)
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd team-tester
+          umask 077
+          printf '%s\n' "POSTGRES_PASSWORD=$(openssl rand -hex 32)" "NEO4J_PASSWORD=$(openssl rand -hex 32)" "AUTH_SECRET=$(openssl rand -hex 32)" "LT_TEAM_PORT=18081" "LLM_PROVIDER=gemini" "GEMINI_MODEL=gemini-3.5-flash-lite" "GEMINI_API_KEY=synthetic-only" "PILOT_ACCESS_ENABLED=false" > .env
+          printf 'LT_TEAM_IMAGE=%s:%s\n' "$IMAGE" "$TAG" > release.env
+          docker compose --env-file .env --env-file release.env config --quiet
+          docker compose --env-file .env --env-file release.env up -d --wait --wait-timeout 480 postgres neo4j
+          docker compose --env-file .env --env-file release.env up --no-deps --force-recreate --exit-code-from init init
+          docker compose --env-file .env --env-file release.env up -d --no-deps --wait --wait-timeout 480 backend
+          curl -fsS http://127.0.0.1:18081/api/v1/health/ready
+          curl -fsS http://127.0.0.1:18081/ -o "$RUNNER_TEMP/learntrack-landing.html"
+          grep -q LearnTrack "$RUNNER_TEMP/learntrack-landing.html"
+      - name: Inspect failed boot test
+        if: failure()
+        shell: bash
+        run: |
+          cd team-tester
+          if [[ -f .env && -f release.env ]]; then
+            docker compose --env-file .env --env-file release.env ps -a
+            docker compose --env-file .env --env-file release.env logs --tail=100
+          fi
+      - name: Clean disposable boot test
+        if: always()
+        shell: bash
+        run: |
+          cd team-tester
+          if [[ -f .env && -f release.env ]]; then
+            docker compose --env-file .env --env-file release.env down -v
+          fi
+          rm -f .env release.env
+      - name: Authenticate to GHCR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: printf '%s' "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      - name: Publish exact tested image and prepare tester kit
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker push "$IMAGE:$TAG" | tee "$RUNNER_TEMP/push.log"
+          digest=$(sed -nE 's/.*digest: (sha256:[0-9a-f]{64}).*/\1/p' "$RUNNER_TEMP/push.log" | tail -n 1)
+          [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]
+          digest_ref="$IMAGE@$digest"
+          docker buildx imagetools inspect "$digest_ref" >/dev/null
+          kit="$RUNNER_TEMP/learntrack-tester"
+          mkdir -p "$kit"
+          cp team-tester/compose.yaml team-tester/start.ps1 team-tester/start.sh team-tester/README.md "$kit/"
+          printf 'LT_TEAM_IMAGE=%s\n' "$digest_ref" > "$kit/release.env"
+          printf 'Image: `%s`\n\nCommit: `%s`\n' "$digest_ref" "$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LearnTrack_RC3_Tester_Kit
+          path: ${{ runner.temp }}/learntrack-tester/
+          if-no-files-found: error
+          retention-days: 30
