@@ -1,0 +1,14 @@
+Protected source/dataset files byte-identical to RC3: 116
+datasets
+research
+experiments
+prompts
+backend/app/services
+backend/app/graph
+backend/app/experiments
+backend/app/providers
+backend/app/policy
+backend/app/product/live.py
+backend/app/product/continuity.py
+backend/app/product/live_trace.py
+backend/app/product/profile_reply.py
