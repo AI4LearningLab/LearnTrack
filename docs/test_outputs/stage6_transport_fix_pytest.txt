@@ -1,0 +1,27 @@
+
+            items = {i.condition: i for i in db.scalars(select(m.ExperimentResponse))}
+            assert "transport error" in items["A1"].error and items["A1"].output is None
+            assert "transport errors" in items["A2"].error
+            rep = db.scalar(select(m.ExperimentReplay))
+>           assert rep.status == "FAILED" and rep.trace["transport_failed_turns"]
+E           AssertionError: assert ('COMPLETED' == 'FAILED'
+E             
+E             - FAILED
+E             + COMPLETED)
+
+tests/test_experiment_runner.py:263: AssertionError
+---------------------------- Captured stderr setup -----------------------------
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running downgrade 0003 -> 0002, experiment jobs: cost gate, attempts, shared replays, run linkage on tutor_runs
+INFO  [alembic.runtime.migration] Running downgrade 0002 -> 0001, misconception RETRACTED status; unclassified records may lack a concept
+INFO  [alembic.runtime.migration] Running downgrade 0001 -> , initial schema
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001, initial schema
+INFO  [alembic.runtime.migration] Running upgrade 0001 -> 0002, misconception RETRACTED status; unclassified records may lack a concept
+INFO  [alembic.runtime.migration] Running upgrade 0002 -> 0003, experiment jobs: cost gate, attempts, shared replays, run linkage on tutor_runs
+=========================== short test summary info ============================
+FAILED tests/test_experiment_runner.py::test_transport_errors_fail_the_item_and_are_retried
+1 failed, 284 passed in 102.78s (0:01:42)
+# re-run after fixing the new test's assertion: tests/test_experiment_runner.py 21 passed

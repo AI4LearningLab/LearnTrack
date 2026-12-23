@@ -1,0 +1,123 @@
+$ python -m app.cli experiment plan --config devplan.json
+{
+  "run_id": "d97844b4-fcb9-4bab-834d-68d18b556670",
+  "config_sha256": "73bc45a1bd5176a626e41fbe1c8be59606d54d3c67d1ffd0a1a43e78c935ff1f",
+  "estimate_sha256": "0704bfc124ea364f98901b53219f2f467bb58a1d43a0a171f6beb0c3ccc96280",
+  "budget_usd": 8.6137,
+  "estimate": {
+    "paid": true,
+    "flags": [
+      "analyzer: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+      "summary: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+      "tutor: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)",
+      "direct_update: Gemini upper bound assumes thinking tokens are capped by max_output_tokens (unverified)"
+    ],
+    "complete": true,
+    "scenarios": 8,
+    "components": {
+      "tutor": {
+        "paid": true,
+        "calls": 120,
+        "model": "gemini-3.6-flash",
+        "provider": "gemini",
+        "input_tokens": 88305,
+        "price_source": "https://ai.google.dev/gemini-api/docs/latest-model (retrieved 2026-12-09); in $1.5/M, out $7.5/M",
+        "cost_upper_usd": 1.9757,
+        "cost_expected_usd": 0.6725,
+        "max_output_tokens": 2048,
+        "output_tokens_upper": 245760,
+        "output_tokens_expected": 72000
+      },
+      "summary": {
+        "paid": true,
+        "calls": 24,
+        "model": "gemini-3.6-flash",
+        "provider": "gemini",
+        "input_tokens": 6306,
+        "price_source": "https://ai.google.dev/gemini-api/docs/latest-model (retrieved 2026-12-09); in $1.5/M, out $7.5/M",
+        "cost_upper_usd": 0.0815,
+        "cost_expected_usd": 0.0545,
+        "max_output_tokens": 400,
+        "output_tokens_upper": 9600,
+        "output_tokens_expected": 6000
+      },
+      "analyzer": {
+        "paid": true,
+        "calls": 102,
+        "model": "gemini-3.6-flash",
+        "provider": "gemini",
+        "input_tokens": 290043,
+        "price_source": "https://ai.google.dev/gemini-api/docs/latest-model (retrieved 2026-12-09); in $1.5/M, out $7.5/M",
+        "cost_upper_usd": 3.5685,
+        "cost_expected_usd": 0.8941,
+        "max_output_tokens": 4096,
+        "output_tokens_upper": 417792,
+        "output_tokens_expected": 61200
+      },
+      "direct_update": {
+        "paid": true,
+        "calls": 156,
+        "model": "gemini-3.6-flash",
+        "provider": "gemini",
+        "input_tokens": 394569,
+        "price_source": "https://ai.google.dev/gemini-api/docs/latest-model (retrieved 2026-12-09); in $1.5/M, out $7.5/M",
+        "cost_upper_usd": 2.988,
+        "cost_expected_usd": 1.1769,
+        "max_output_tokens": 2048,
+        "output_tokens_upper": 319488,
+        "output_tokens_expected": 78000
+      }
+    },
+    "conditions": [
+      "A1",
+      "A1b",
+      "A2",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ],
+    "assumptions": {
+      "excluded": "retries (bounded, each retry is billed again); provider-side minimum charges",
+      "safety_margin": 1.2,
+      "chars_per_token": 4,
+      "placeholder_chars": {
+        "b4_summary": 1000,
+        "b3_b5_state": 1200,
+        "a1_prior_state": 1500
+      },
+      "expected_output_tokens": {
+        "tutor": 600,
+        "summary": 250,
+        "analyzer": 600,
+        "direct_update": 500
+      }
+    },
+    "repetitions": 3,
+    "config_sha256": "73bc45a1bd5176a626e41fbe1c8be59606d54d3c67d1ffd0a1a43e78c935ff1f",
+    "total_upper_usd": 8.6137,
+    "total_expected_usd": 2.798
+  }
+}
+
+PAID RUN: nothing has been called. To proceed, confirm this exact estimate:
+  experiment confirm --run d97844b4-fcb9-4bab-834d-68d18b556670 --estimate-sha 0704bfc124ea364f98901b53219f2f467bb58a1d43a0a171f6beb0c3ccc96280 --note '...'
+
+$ python -m app.cli experiment run --run d97844b4-fcb9-4bab-834d-68d18b556670   (no confirmation given)
+app.experiments.runner.GateRefused: paid run not confirmed: show the estimate and confirm its hash first
+
+$ python -m app.cli experiment status --run d97844b4-fcb9-4bab-834d-68d18b556670
+{
+  "run_id": "d97844b4-fcb9-4bab-834d-68d18b556670",
+  "status": "QUEUED",
+  "items": {
+    "QUEUED": 192
+  },
+  "stop_reason": null,
+  "spent_usd": 0.0,
+  "calls_without_cost": 0,
+  "llm_calls": 0,
+  "estimate_sha256": "0704bfc124ea364f98901b53219f2f467bb58a1d43a0a171f6beb0c3ccc96280",
+  "config_sha256": "73bc45a1bd5176a626e41fbe1c8be59606d54d3c67d1ffd0a1a43e78c935ff1f"
+}

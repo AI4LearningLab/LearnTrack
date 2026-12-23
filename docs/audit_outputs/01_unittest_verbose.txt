@@ -1,0 +1,13 @@
+$ cd datasets/v1_original && python3 -m unittest -v test_policy   # 2026-12-09T09:26:44Z, Python 3.13.18
+test_duplicate (test_policy.PolicyTests.test_duplicate) ... ok
+test_gate (test_policy.PolicyTests.test_gate) ... ok
+test_invalid_no_mutation (test_policy.PolicyTests.test_invalid_no_mutation) ... ok
+test_lifecycle (test_policy.PolicyTests.test_lifecycle) ... ok
+test_no_phantom_misconception (test_policy.PolicyTests.test_no_phantom_misconception) ... ok
+test_sequences (test_policy.PolicyTests.test_sequences) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
+exit=0

@@ -1,0 +1,33 @@
+{
+  "label": "LLM-assisted pilot labels",
+  "labeller_model": "anthropic:claude-haiku-5-5",
+  "estimate": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "calls": 34,
+    "input_tokens": 107094,
+    "output_tokens_expected": 23800,
+    "output_tokens_upper": 68000,
+    "paid": true,
+    "scenarios": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "D07",
+      "D08"
+    ],
+    "prompt_sha256": "7e69ab450564c0853ef710c3ccd3bb0403fb91949cad8a1fdad39ad1c7c0e55f",
+    "cost_expected_usd": 0.0226,
+    "cost_upper_usd": 0.0447,
+    "complete": true,
+    "price_source": "https://platform.claude.com/docs/en/about-claude/pricing; <=100K-token prompts ($0.50/$2.50 above) (retrieved 2026-12-09)"
+  },
+  "estimate_sha256": "53e421d065cb4f3168fb774012047c8597d3df13a78c76c817700008e77a6c51",
+  "written": 34,
+  "failed": [],
+  "spent_usd": 0.03026,
+  "stopped": null
+}

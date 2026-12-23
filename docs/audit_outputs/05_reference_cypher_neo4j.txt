@@ -1,0 +1,5 @@
+statements executed: 72
+Domain: 1 Topic: 9 Concept: 20 Misconception: 20
+HAS_TOPIC: 9 HAS_COMPONENT: 20 ABOUT: 20 PREREQUISITE_OF: 18
+cycles in PREREQUISITE_OF: 0
+after second run -> Concept: 20 PREREQUISITE_OF: 18

@@ -1,0 +1,17 @@
+.env
+.git
+**/__pycache__
+**/.pytest_cache
+**/.venv
+**/*.pyc
+*.pem
+!datasets/freeze/trusted_keys/*.pem
+*.key
+db_exports/
+learntrack.git.bundle
+research/outputs/private/
+.env.*
+*.env
+tester-codes*.csv
+*.dump
+deploy/private/

@@ -1,0 +1,27 @@
+# docker compose verification (Stage 5), 2026-12-09T10:45:50Z
+$ docker compose up -d --no-build   (volumes persisted from Stage 1, so the v1 import is a no-op and only the extension is new)
+ Container learntrack-postgres-1 Waiting 
+ Container learntrack-neo4j-1 Waiting 
+ Container learntrack-init-1 Exited 
+ Container learntrack-neo4j-1 Healthy 
+ Container learntrack-postgres-1 Healthy 
+ Container learntrack-backend-1 Healthy 
+
+$ docker compose logs init | grep -E "import|ok|dataset|GraphCounts"
+init-1  |   "ok": true,
+init-1  |   "domain_checksum": "ccbf73c137436f9331c1a7a7a12e97ce7c2270035e14c76b20815cf3b223ec0f",
+init-1  |   "scenario_checksum": "245dc23f663094c20b73419bdf6750cd61e5d69449bb89fb97e442ba99c1ccb5"
+init-1  | ImportSummary(domain_version_created=False, dataset_version_created=False, concepts=20, misconceptions=20, scenarios=0, dataset_version_id='b7636208-254d-406a-b7f7-f84ad0c50653')
+init-1  |   "ok": true,
+init-1  |     "long_history": 14,
+init-1  |     "dev_variant": 16,
+init-1  |   "checksum": "12c4f615ad58b186a429c118500899f08e55e44a8885d7ad78bcb25b507455ee"
+init-1  | {"dataset_version_id": "32b79048-ba48-4a12-819d-e29a1e9a412a", "name": "learntrack-ext", "version": "1.1-draft"}
+init-1  |   "ok": true,
+init-1  |   "domain_checksum": "ccbf73c137436f9331c1a7a7a12e97ce7c2270035e14c76b20815cf3b223ec0f",
+init-1  |   "scenario_checksum": "245dc23f663094c20b73419bdf6750cd61e5d69449bb89fb97e442ba99c1ccb5"
+
+$ curl -s 127.0.0.1:8080/health/ready   (wrong path, corrected below)
+{"detail":"Not Found"}
+$ curl -s 127.0.0.1:8080/api/v1/health/ready
+{"status":"ok","checks":{"postgres":"ok","neo4j":"ok"}}

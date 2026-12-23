@@ -1,0 +1,161 @@
+{
+  "labels": [
+    "EXPLORATORY",
+    "development split only",
+    "synthetic draft scenarios",
+    "descriptive: no quality metric, no reference labels"
+  ],
+  "run_id": "d0362c48-62e1-48c8-9af3-fb0f521569c0",
+  "status": "COMPLETED",
+  "estimate_sha256": "e5d5e6e1d76a00ec400cb039118857fc840212ba39655a379ba798ca45e90aec",
+  "config_sha256": "286a1c33f35a2ff229a30c6715ecb453a920a5a0722c8f0770181d8cff81a8fe",
+  "items_by_condition": {
+    "A1": {
+      "COMPLETED": 24
+    },
+    "A1b": {
+      "COMPLETED": 24
+    },
+    "A2": {
+      "COMPLETED": 24
+    },
+    "B1": {
+      "COMPLETED": 24
+    },
+    "B2": {
+      "COMPLETED": 24
+    },
+    "B3": {
+      "COMPLETED": 24
+    },
+    "B4": {
+      "COMPLETED": 24
+    },
+    "B5": {
+      "COMPLETED": 24
+    }
+  },
+  "state_turns": {
+    "A1": {
+      "turns": 78,
+      "failed_turns": 0
+    },
+    "A1b": {
+      "turns": 78,
+      "failed_turns": 0
+    },
+    "A2": {
+      "turns": 78,
+      "failed_turns": 0
+    }
+  },
+  "replays": {
+    "COMPLETED": 24
+  },
+  "tutor_response_chars": {
+    "B1": {
+      "n": 24,
+      "median": 2465.5,
+      "p95": 3390.3
+    },
+    "B2": {
+      "n": 24,
+      "median": 1822.5,
+      "p95": 2388.0
+    },
+    "B3": {
+      "n": 24,
+      "median": 2283.0,
+      "p95": 3042.4
+    },
+    "B4": {
+      "n": 24,
+      "median": 2070.0,
+      "p95": 2695.8
+    },
+    "B5": {
+      "n": 24,
+      "median": 1798.0,
+      "p95": 2469.3
+    }
+  },
+  "per_stage": {
+    "ANALYZER": {
+      "calls": 103,
+      "errors": 0,
+      "error_kinds": {},
+      "latency_ms_median": 5943.3,
+      "latency_ms_p95": 21311.4,
+      "input_tokens_total": 283675,
+      "output_tokens_total": 16283,
+      "reasoning_tokens_total": 0,
+      "input_tokens_median": 2759.0,
+      "output_tokens_median": 190.0,
+      "finish_reasons": {
+        "stop": 103
+      },
+      "estimated_cost_usd": 0.12581,
+      "retries_total": 13
+    },
+    "DIRECT_UPDATE": {
+      "calls": 158,
+      "errors": 1,
+      "error_kinds": {
+        "RateLimited": 1
+      },
+      "latency_ms_median": 5918.8,
+      "latency_ms_p95": 22529.6,
+      "input_tokens_total": 347970,
+      "output_tokens_total": 11778,
+      "reasoning_tokens_total": 0,
+      "input_tokens_median": 2139.0,
+      "output_tokens_median": 66.0,
+      "finish_reasons": {
+        "stop": 157
+      },
+      "estimated_cost_usd": 0.133836,
+      "retries_total": 23
+    },
+    "SUMMARY": {
+      "calls": 26,
+      "errors": 0,
+      "error_kinds": {},
+      "latency_ms_median": 4069.9,
+      "latency_ms_p95": 10576.1,
+      "input_tokens_total": 5743,
+      "output_tokens_total": 2797,
+      "reasoning_tokens_total": 0,
+      "input_tokens_median": 214.0,
+      "output_tokens_median": 106.0,
+      "finish_reasons": {
+        "stop": 26
+      },
+      "estimated_cost_usd": 0.008715,
+      "retries_total": 1
+    },
+    "TUTOR": {
+      "calls": 124,
+      "errors": 4,
+      "error_kinds": {
+        "ProviderUnavailable": 1,
+        "RateLimited": 3
+      },
+      "latency_ms_median": 7106.4,
+      "latency_ms_p95": 23590.3,
+      "input_tokens_total": 47159,
+      "output_tokens_total": 65236,
+      "reasoning_tokens_total": 0,
+      "input_tokens_median": 398.0,
+      "output_tokens_median": 543.0,
+      "finish_reasons": {
+        "stop": 120
+      },
+      "estimated_cost_usd": 0.177238,
+      "retries_total": 14
+    }
+  },
+  "total_calls": 411,
+  "total_estimated_cost_usd": 0.445599,
+  "cost_note": "list-price estimate from recorded tokens; a free-tier Gemini key is not billed",
+  "failed_items": []
+}

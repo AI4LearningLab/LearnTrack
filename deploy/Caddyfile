@@ -1,0 +1,11 @@
+{$SITE_HOST} {
+    encode zstd gzip
+    header {
+        Strict-Transport-Security "max-age=31536000"
+        -Server
+    }
+    request_body {
+        max_size 512KB
+    }
+    reverse_proxy backend:8080
+}

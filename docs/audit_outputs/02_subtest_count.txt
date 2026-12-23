@@ -1,0 +1,7 @@
+$ python3 -I scripts/audit/count_subtests.py datasets/v1_original
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
+tests_run=6 failures=0 errors=0 subtests_passed=216 subtests_failed=0

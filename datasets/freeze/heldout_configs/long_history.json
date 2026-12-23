@@ -1,0 +1,41 @@
+{
+  "name": "heldout-long_history-gemini-3.5-flash-lite",
+  "dataset_name": "learntrack-ext",
+  "dataset_version": "1.1-draft",
+  "split": "long_history",
+  "scenario_ids": null,
+  "conditions": [
+    "B2",
+    "B3",
+    "B4"
+  ],
+  "repetitions": 3,
+  "analyzer": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 4096,
+    "temperature": 0.0
+  },
+  "tutor": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 2048,
+    "temperature": 0.3
+  },
+  "summary": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 400,
+    "temperature": 0.0
+  },
+  "direct_update": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "max_output_tokens": 2048,
+    "temperature": 0.0
+  },
+  "policy_version": "v1",
+  "seed": 20261209,
+  "budget_margin": 1.2,
+  "heldout_manifest_sha256": "54119b682e0da65be910dd4485ea6d8fe3281e3bed0a12abcd2504e831ae9d95"
+}

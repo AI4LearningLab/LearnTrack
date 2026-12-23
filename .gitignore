@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.pytest_cache/
+*.egg-info/
+research/outputs/private/
+
+# Freeze-manifest signing keys: private keys never enter the repository
+*.key
+*private*.pem
+.env.*
+!.env.example
+*.env
+!*.env.example
+tester-codes*.csv
+*.dump
+deploy/private/
+db_exports/
+learntrack.git.bundle

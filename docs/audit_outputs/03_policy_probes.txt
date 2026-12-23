@@ -1,0 +1,12 @@
+$ python3 -I scripts/audit/probe_policy.py datasets/v1_original
+P1 same-opportunity P then N: second(N) accepted=False, derive=('DEVELOPING', 'LIMITED', False)  (contradiction in same opportunity silently first-wins, not U)
+P2 candidate resolves w/o activation: CANDIDATE->2 corrections -> RESOLVED
+P3 active-correction-endorse: ACTIVE,corr,endorse -> {'status': 'ACTIVE', 'endorsement_streak': 1, 'correction_streak': 0}
+P4 empty opportunity id: raised ValueError: opportunity required
+P5 unknown evidence type: raised ValueError: unknown evidence type
+P6 duplicate misconception ids: raised ValueError: inconsistent misconception signal
+P7 ineligible with signal: ineligible N+ENDORSE accepted=False, misconceptions={}
+P8 long positive then one N: PPPPN -> ('DEVELOPING', 'LIMITED', True) (4 prior P forgotten; window=2)
+P9 long negative then one P: NNNNP -> ('DEVELOPING', 'LIMITED', True)
+P10 correction on unseen misconception: CORRECT for unseen misconception -> {}
+P11 two misconceptions: different mids, independent streaks -> {'M_D10': {'status': 'CANDIDATE', 'endorsement_streak': 1, 'correction_streak': 0}, 'M_OTHER': {'status': 'CANDIDATE', 'endorsement_streak': 1, 'correction_streak': 0}}

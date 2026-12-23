@@ -1,0 +1,41 @@
+$ python3 -I scripts/audit/validate_pack.py datasets/v1_original
+PASS domains=1
+PASS topics=9
+PASS KCs=20
+PASS misconceptions=20
+PASS edges=18
+PASS KC ids unique
+PASS KC topic refs valid
+PASS misconception concept refs valid
+PASS misconception ids unique
+PASS edge endpoints valid
+PASS no duplicate (source,target) edges
+PASS mandatory graph acyclic
+INFO isolated KCs (no edges): ['D04', 'D07', 'D08']
+INFO review_status values: Counter({'PENDING': 58})
+PASS cypher concepts == JSON (20)
+PASS cypher misconceptions == JSON (20)
+PASS cypher edges == JSON (18)
+INFO cypher Concept ids namespaced? False | Topic ids namespaced? True
+PASS development_scenarios.json count=8
+PASS evaluation_scenarios.json count=30
+PASS challenge_scenarios.json count=6
+PASS 44 unique scenario ids
+PASS all target_concept valid KCs
+PASS message ids unique
+PASS histories alternate assistant/student
+PASS all marked synthetic + PENDING
+PASS main historical student turns=90 (D18 expects 90)
+INFO student turns per history: Counter({3: 42, 5: 1, 4: 1})
+INFO opportunity_id == message id for every student turn: True
+INFO each student turn in its own session: True
+INFO main targets per KC: {'D01': 1, 'D02': 1, 'D03': 1, 'D04': 3, 'D05': 1, 'D06': 2, 'D07': 3, 'D08': 2, 'D09': 2, 'D10': 2, 'D11': 1, 'D12': 1, 'D13': 1, 'D14': 1, 'D15': 2, 'D16': 1, 'P02': 2, 'P04': 3}
+INFO KCs never a main target: ['P01', 'P03']
+INFO KCs never a target in any split: ['P01', 'P03']
+INFO main categories: Counter({'persistent': 5, 'improvement': 5, 'prerequisite': 5, 'mastered': 5, 'conflicting': 5, 'no_evidence': 5})
+PASS review ids == scenario ids
+PASS review dialogue identical to source
+PASS review copy strips category/target_concept
+INFO annotation_template rows=179 scenarios=44; missing student/final ids=0; extra=0
+INFO ratings template flag columns: ['unsupported_claim', 'stale_misconception', 'unnecessary_repetition', 'missed_relevant_prerequisite', 'assessment_solution_leakage']
+INFO rubric flags: ['unsupported_history_claim', 'unnecessary_repetition', 'missed_active_misconception', 'stale_misconception_claim', 'missed_prerequisite_remediation', 'assessment_solution_leakage']

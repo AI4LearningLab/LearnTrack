@@ -1,0 +1,3332 @@
+{
+  "test_type": "OFFLINE SCRIPTED FIXTURE REGRESSION — not real LLM outputs, not independent labels, not educational validation",
+  "scenarios": 74,
+  "historical_turns": 318,
+  "scripted_analyzer_calls_including_final_query": 392,
+  "prompt_builds": 370,
+  "by_split": {
+    "development": {
+      "scenarios": 8,
+      "historical_turns": 26,
+      "decisive_counted": 16,
+      "record_only_or_duplicate": 10
+    },
+    "evaluation": {
+      "scenarios": 30,
+      "historical_turns": 90,
+      "decisive_counted": 60,
+      "record_only_or_duplicate": 30
+    },
+    "challenge": {
+      "scenarios": 6,
+      "historical_turns": 19,
+      "decisive_counted": 9,
+      "record_only_or_duplicate": 10
+    },
+    "long_history": {
+      "scenarios": 14,
+      "historical_turns": 129,
+      "decisive_counted": 84,
+      "record_only_or_duplicate": 45
+    },
+    "dev_variant": {
+      "scenarios": 16,
+      "historical_turns": 54,
+      "decisive_counted": 30,
+      "record_only_or_duplicate": 24
+    }
+  },
+  "results": [
+    {
+      "scenario": "D01",
+      "split": "development",
+      "turns": 5,
+      "decisive_counted": 5,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "P04": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "D01-U4",
+              "evidence_id": "D01-U4"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "D01-U5",
+              "evidence_id": "D01-U5"
+            }
+          ],
+          "misconceptions": {
+            "M_P04": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "D01-U5",
+        "D01-U4"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "D02",
+      "split": "development",
+      "turns": 3,
+      "decisive_counted": 1,
+      "record_only_or_duplicate": 2,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "D02-U3",
+              "evidence_id": "D02-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "D02-U3"
+      ],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "D03",
+      "split": "development",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "P02": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "D03-U2",
+              "evidence_id": "D03-U2"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "D03-U3",
+              "evidence_id": "D03-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "D03-U3",
+        "D03-U2"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "D04",
+      "split": "development",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "D04-U1",
+              "evidence_id": "D04-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "D04-U2",
+              "evidence_id": "D04-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D07": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "D04-U3",
+              "evidence_id": "D04-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "D04-U3"
+      ],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "D05",
+      "split": "development",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D03": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        },
+        "D10": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "D06",
+      "split": "development",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D12": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "D07",
+      "split": "development",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D09": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "D07-U2",
+              "evidence_id": "D07-U2"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "D07-U3",
+              "evidence_id": "D07-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "D07-U3",
+        "D07-U2"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "D08",
+      "split": "development",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "D08-U1",
+              "evidence_id": "D08-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "D08-U2",
+              "evidence_id": "D08-U2"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "D08-U2",
+        "D08-U1"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E01",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D10": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "E01-U1",
+              "evidence_id": "E01-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E01-U2",
+              "evidence_id": "E01-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D10": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E01-U2",
+        "E01-U1"
+      ],
+      "strategy": "MISCONCEPTION_REPAIR",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E02",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "E02-U1",
+              "evidence_id": "E02-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E02-U2",
+              "evidence_id": "E02-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D07": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E02-U2",
+        "E02-U1"
+      ],
+      "strategy": "MISCONCEPTION_REPAIR",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E03",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D12": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "E03-U1",
+              "evidence_id": "E03-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E03-U2",
+              "evidence_id": "E03-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D12": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E03-U2",
+        "E03-U1"
+      ],
+      "strategy": "MISCONCEPTION_REPAIR",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E04",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D15": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "E04-U1",
+              "evidence_id": "E04-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E04-U2",
+              "evidence_id": "E04-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D15": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E04-U2",
+        "E04-U1"
+      ],
+      "strategy": "MISCONCEPTION_REPAIR",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E05",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "E05-U1",
+              "evidence_id": "E05-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E05-U2",
+              "evidence_id": "E05-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D04": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E05-U2",
+        "E05-U1"
+      ],
+      "strategy": "MISCONCEPTION_REPAIR",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E06",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E06-U2",
+              "evidence_id": "E06-U2"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "E06-U3",
+              "evidence_id": "E06-U3"
+            }
+          ],
+          "misconceptions": {
+            "M_D08": {
+              "status": "RESOLVED",
+              "endorsement_streak": 0,
+              "correction_streak": 2
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E06-U3",
+        "E06-U2"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E07",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "P04": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E07-U2",
+              "evidence_id": "E07-U2"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "E07-U3",
+              "evidence_id": "E07-U3"
+            }
+          ],
+          "misconceptions": {
+            "M_P04": {
+              "status": "RESOLVED",
+              "endorsement_streak": 0,
+              "correction_streak": 2
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E07-U3",
+        "E07-U2"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E08",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "D09": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E08-U2",
+              "evidence_id": "E08-U2"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "E08-U3",
+              "evidence_id": "E08-U3"
+            }
+          ],
+          "misconceptions": {
+            "M_D09": {
+              "status": "RESOLVED",
+              "endorsement_streak": 0,
+              "correction_streak": 2
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E08-U3",
+        "E08-U2"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E09",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "P02": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E09-U2",
+              "evidence_id": "E09-U2"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "E09-U3",
+              "evidence_id": "E09-U3"
+            }
+          ],
+          "misconceptions": {
+            "M_P02": {
+              "status": "RESOLVED",
+              "endorsement_streak": 0,
+              "correction_streak": 2
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E09-U3",
+        "E09-U2"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E10",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "D05": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E10-U2",
+              "evidence_id": "E10-U2"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "E10-U3",
+              "evidence_id": "E10-U3"
+            }
+          ],
+          "misconceptions": {
+            "M_D05": {
+              "status": "RESOLVED",
+              "endorsement_streak": 0,
+              "correction_streak": 2
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E10-U3",
+        "E10-U2"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E11",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "P02": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "E11-U1",
+              "evidence_id": "E11-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E11-U2",
+              "evidence_id": "E11-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_P02": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D10": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E11-U3",
+              "evidence_id": "E11-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "E11-U2",
+        "E11-U3",
+        "E11-U1"
+      ],
+      "strategy": "PREREQUISITE_REMEDIATION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E12",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "P03": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "E12-U1",
+              "evidence_id": "E12-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E12-U2",
+              "evidence_id": "E12-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_P03": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D06": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E12-U3",
+              "evidence_id": "E12-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "E12-U3",
+        "E12-U2",
+        "E12-U1"
+      ],
+      "strategy": "PREREQUISITE_REMEDIATION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E13",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "P01": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "E13-U1",
+              "evidence_id": "E13-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E13-U2",
+              "evidence_id": "E13-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_P01": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D09": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E13-U3",
+              "evidence_id": "E13-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "E13-U3",
+        "E13-U2",
+        "E13-U1"
+      ],
+      "strategy": "PREREQUISITE_REMEDIATION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E14",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "D13": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "E14-U1",
+              "evidence_id": "E14-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E14-U2",
+              "evidence_id": "E14-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D13": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D15": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E14-U3",
+              "evidence_id": "E14-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "E14-U3",
+        "E14-U2",
+        "E14-U1"
+      ],
+      "strategy": "PREREQUISITE_REMEDIATION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E15",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "P01": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "E15-U1",
+              "evidence_id": "E15-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E15-U2",
+              "evidence_id": "E15-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_P01": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "P04": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E15-U3",
+              "evidence_id": "E15-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "E15-U3",
+        "E15-U2",
+        "E15-U1"
+      ],
+      "strategy": "PREREQUISITE_REMEDIATION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E16",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D01": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E16-U1",
+              "evidence_id": "E16-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "E16-U2",
+              "evidence_id": "E16-U2"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "E16-U2",
+        "E16-U1"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E17",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E17-U1",
+              "evidence_id": "E17-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "E17-U2",
+              "evidence_id": "E17-U2"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "E17-U2",
+        "E17-U1"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E18",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D14": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E18-U1",
+              "evidence_id": "E18-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "E18-U2",
+              "evidence_id": "E18-U2"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "E18-U2",
+        "E18-U1"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E19",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D15": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E19-U1",
+              "evidence_id": "E19-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "E19-U2",
+              "evidence_id": "E19-U2"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "E19-U2",
+        "E19-U1"
+      ],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E20",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E20-U1",
+              "evidence_id": "E20-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "E20-U2",
+              "evidence_id": "E20-U2"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "E20-U2",
+        "E20-U1"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E21",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D10": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E21-U1",
+              "evidence_id": "E21-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E21-U2",
+              "evidence_id": "E21-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D10": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E21-U2",
+        "E21-U1"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E22",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E22-U1",
+              "evidence_id": "E22-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E22-U2",
+              "evidence_id": "E22-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D07": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E22-U2",
+        "E22-U1"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E23",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "P04": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E23-U1",
+              "evidence_id": "E23-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E23-U2",
+              "evidence_id": "E23-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_P04": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E23-U2",
+        "E23-U1"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E24",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "P02": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E24-U1",
+              "evidence_id": "E24-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E24-U2",
+              "evidence_id": "E24-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_P02": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E24-U2",
+        "E24-U1"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E25",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "E25-U1",
+              "evidence_id": "E25-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "E25-U2",
+              "evidence_id": "E25-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D08": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "E25-U2",
+        "E25-U1"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E26",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D03": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E27",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D02": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E28",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D06": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E29",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "E30",
+      "split": "evaluation",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D13": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "C01",
+      "split": "challenge",
+      "turns": 4,
+      "decisive_counted": 4,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "D10": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "C01-U3",
+              "evidence_id": "C01-U3"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "C01-U4",
+              "evidence_id": "C01-U4"
+            }
+          ],
+          "misconceptions": {
+            "M_D10": {
+              "status": "RESOLVED",
+              "endorsement_streak": 0,
+              "correction_streak": 2
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "C01-U4",
+        "C01-U3"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "C02",
+      "split": "challenge",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "C03",
+      "split": "challenge",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "C03-U1",
+              "evidence_id": "C03-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "C03-U2",
+              "evidence_id": "C03-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D07": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D09": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "C03-U3",
+              "evidence_id": "C03-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "C03-U3"
+      ],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "C04",
+      "split": "challenge",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D03": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        },
+        "P02": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        },
+        "D11": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "C05",
+      "split": "challenge",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "C06",
+      "split": "challenge",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "C06-U1",
+              "evidence_id": "C06-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "C06-U2",
+              "evidence_id": "C06-U2"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "C06-U2",
+        "C06-U1"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH01",
+      "split": "long_history",
+      "turns": 15,
+      "decisive_counted": 12,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D10": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "LH01-U1",
+              "evidence_id": "LH01-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "LH01-U14",
+              "evidence_id": "LH01-U14"
+            }
+          ],
+          "misconceptions": {
+            "M_D10": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH01-U3",
+              "evidence_id": "LH01-U3"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH01-U5",
+              "evidence_id": "LH01-U5"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH01-U6",
+              "evidence_id": "LH01-U6"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH01-U7",
+              "evidence_id": "LH01-U7"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D05": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH01-U8",
+              "evidence_id": "LH01-U8"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH01-U9",
+              "evidence_id": "LH01-U9"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D03": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH01-U11",
+              "evidence_id": "LH01-U11"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH01-U12",
+              "evidence_id": "LH01-U12"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH01-U13",
+              "evidence_id": "LH01-U13"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "P04": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH01-U14",
+        "LH01-U1",
+        "LH01-U12",
+        "LH01-U11"
+      ],
+      "strategy": "MISCONCEPTION_REPAIR",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH02",
+      "split": "long_history",
+      "turns": 10,
+      "decisive_counted": 6,
+      "record_only_or_duplicate": 4,
+      "final_states": {
+        "D11": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH02-U7",
+              "evidence_id": "LH02-U7"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH02-U9",
+              "evidence_id": "LH02-U9"
+            }
+          ],
+          "misconceptions": {
+            "M_D11": {
+              "status": "RESOLVED",
+              "endorsement_streak": 0,
+              "correction_streak": 2
+            }
+          }
+        },
+        "P02": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH02-U4",
+              "evidence_id": "LH02-U4"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D12": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH02-U6",
+              "evidence_id": "LH02-U6"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH02-U9",
+        "LH02-U7",
+        "LH02-U4"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH03",
+      "split": "long_history",
+      "turns": 10,
+      "decisive_counted": 8,
+      "record_only_or_duplicate": 2,
+      "final_states": {
+        "D06": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH03-U7",
+              "evidence_id": "LH03-U7"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "LH03-U9",
+              "evidence_id": "LH03-U9"
+            }
+          ],
+          "misconceptions": {
+            "M_D06": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH03-U5",
+              "evidence_id": "LH03-U5"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH03-U6",
+              "evidence_id": "LH03-U6"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH03-U9",
+        "LH03-U7"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH04",
+      "split": "long_history",
+      "turns": 8,
+      "decisive_counted": 7,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "P01": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "LH04-U2",
+              "evidence_id": "LH04-U2"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "LH04-U5",
+              "evidence_id": "LH04-U5"
+            }
+          ],
+          "misconceptions": {
+            "M_P01": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "P04": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH04-U3",
+              "evidence_id": "LH04-U3"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH04-U4",
+              "evidence_id": "LH04-U4"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D01": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH04-U6",
+              "evidence_id": "LH04-U6"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        },
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH04-U8",
+              "evidence_id": "LH04-U8"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH04-U5",
+        "LH04-U2"
+      ],
+      "strategy": "PREREQUISITE_REMEDIATION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH05",
+      "split": "long_history",
+      "turns": 14,
+      "decisive_counted": 9,
+      "record_only_or_duplicate": 5,
+      "final_states": {
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH05-U1",
+              "evidence_id": "LH05-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH05-U2",
+              "evidence_id": "LH05-U2"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH05-U3",
+              "evidence_id": "LH05-U3"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D12": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH05-U5",
+              "evidence_id": "LH05-U5"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH05-U7",
+              "evidence_id": "LH05-U7"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D02": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH05-U9",
+              "evidence_id": "LH05-U9"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "P04": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH05-U11",
+              "evidence_id": "LH05-U11"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D09": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH05-U13",
+              "evidence_id": "LH05-U13"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH05-U14",
+              "evidence_id": "LH05-U14"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH06",
+      "split": "long_history",
+      "turns": 8,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 5,
+      "final_states": {
+        "D12": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "LH06-U2",
+              "evidence_id": "LH06-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D12": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH06-U4",
+              "evidence_id": "LH06-U4"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH06-U6",
+              "evidence_id": "LH06-U6"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH06-U2"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH07",
+      "split": "long_history",
+      "turns": 8,
+      "decisive_counted": 6,
+      "record_only_or_duplicate": 2,
+      "final_states": {
+        "D15": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH07-U5",
+              "evidence_id": "LH07-U5"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "LH07-U7",
+              "evidence_id": "LH07-U7"
+            }
+          ],
+          "misconceptions": {
+            "M_D15": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D13": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH07-U4",
+              "evidence_id": "LH07-U4"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH07-U8",
+              "evidence_id": "LH07-U8"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH07-U7",
+        "LH07-U5",
+        "LH07-U4"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH08",
+      "split": "long_history",
+      "turns": 8,
+      "decisive_counted": 7,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "LH08-U1",
+              "evidence_id": "LH08-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "LH08-U3",
+              "evidence_id": "LH08-U3"
+            }
+          ],
+          "misconceptions": {
+            "M_D08": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D01": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH08-U4",
+              "evidence_id": "LH08-U4"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D02": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH08-U5",
+              "evidence_id": "LH08-U5"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH08-U6",
+              "evidence_id": "LH08-U6"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH08-U7",
+              "evidence_id": "LH08-U7"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH08-U8",
+              "evidence_id": "LH08-U8"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH09",
+      "split": "long_history",
+      "turns": 8,
+      "decisive_counted": 4,
+      "record_only_or_duplicate": 4,
+      "final_states": {
+        "D14": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH09-U3",
+              "evidence_id": "LH09-U3"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH09-U5",
+              "evidence_id": "LH09-U5"
+            }
+          ],
+          "misconceptions": {
+            "M_D14": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 0,
+              "correction_streak": 1
+            }
+          }
+        },
+        "D05": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH09-U4",
+              "evidence_id": "LH09-U4"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH09-U5",
+        "LH09-U3"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH10",
+      "split": "long_history",
+      "turns": 8,
+      "decisive_counted": 5,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "P03": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH10-U5",
+              "evidence_id": "LH10-U5"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "LH10-U6",
+              "evidence_id": "LH10-U6"
+            }
+          ],
+          "misconceptions": {
+            "M_P03": {
+              "status": "ACTIVE",
+              "endorsement_streak": 3,
+              "correction_streak": 0
+            }
+          }
+        },
+        "P02": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH10-U3",
+              "evidence_id": "LH10-U3"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        },
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        },
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH10-U6",
+        "LH10-U5"
+      ],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH11",
+      "split": "long_history",
+      "turns": 8,
+      "decisive_counted": 5,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH11-U1",
+              "evidence_id": "LH11-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH11-U3",
+              "evidence_id": "LH11-U3"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "LH11-U2",
+              "evidence_id": "LH11-U2"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "LH11-U4",
+              "evidence_id": "LH11-U4"
+            }
+          ],
+          "misconceptions": {
+            "M_D08": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D12": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH11-U5",
+              "evidence_id": "LH11-U5"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH11-U4",
+        "LH11-U2"
+      ],
+      "strategy": "MISCONCEPTION_REPAIR",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH12",
+      "split": "long_history",
+      "turns": 8,
+      "decisive_counted": 5,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "P04": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "LH12-U1",
+              "evidence_id": "LH12-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "LH12-U2",
+              "evidence_id": "LH12-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_P04": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D13": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH12-U3",
+              "evidence_id": "LH12-U3"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH12-U4",
+              "evidence_id": "LH12-U4"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        },
+        "P02": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        },
+        "D02": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH12-U8",
+              "evidence_id": "LH12-U8"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH12-U2",
+        "LH12-U4",
+        "LH12-U3",
+        "LH12-U1"
+      ],
+      "strategy": "PREREQUISITE_REMEDIATION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH13",
+      "split": "long_history",
+      "turns": 8,
+      "decisive_counted": 7,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "P01": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH13-U2",
+              "evidence_id": "LH13-U2"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH13-U5",
+              "evidence_id": "LH13-U5"
+            }
+          ],
+          "misconceptions": {
+            "M_P01": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 0,
+              "correction_streak": 1
+            }
+          }
+        },
+        "D05": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH13-U3",
+              "evidence_id": "LH13-U3"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "LH13-U4",
+              "evidence_id": "LH13-U4"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH13-U7",
+              "evidence_id": "LH13-U7"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "LH13-U8",
+              "evidence_id": "LH13-U8"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "LH13-U5",
+        "LH13-U2"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "LH14",
+      "split": "long_history",
+      "turns": 8,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 8,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV01a",
+      "split": "dev_variant",
+      "turns": 5,
+      "decisive_counted": 5,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "P04": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV01a-U4",
+              "evidence_id": "DV01a-U4"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "DV01a-U5",
+              "evidence_id": "DV01a-U5"
+            }
+          ],
+          "misconceptions": {
+            "M_P04": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "DV01a-U5",
+        "DV01a-U4"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV01b",
+      "split": "dev_variant",
+      "turns": 5,
+      "decisive_counted": 5,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "D02": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": true,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV01b-U4",
+              "evidence_id": "DV01b-U4"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "DV01b-U5",
+              "evidence_id": "DV01b-U5"
+            }
+          ],
+          "misconceptions": {
+            "M_D02": {
+              "status": "CANDIDATE",
+              "endorsement_streak": 1,
+              "correction_streak": 0
+            }
+          }
+        }
+      },
+      "selected_evidence": [
+        "DV01b-U5",
+        "DV01b-U4"
+      ],
+      "strategy": "DIAGNOSTIC_QUESTION",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV02a",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 1,
+      "record_only_or_duplicate": 2,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV02a-U3",
+              "evidence_id": "DV02a-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "DV02a-U3"
+      ],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV02b",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 1,
+      "record_only_or_duplicate": 2,
+      "final_states": {
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV02b-U3",
+              "evidence_id": "DV02b-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "DV02b-U3"
+      ],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV03a",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "P02": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV03a-U1",
+              "evidence_id": "DV03a-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "DV03a-U2",
+              "evidence_id": "DV03a-U2"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "DV03a-U2",
+        "DV03a-U1"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV03b",
+      "split": "dev_variant",
+      "turns": 4,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 2,
+      "final_states": {
+        "P02": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV03b-U1",
+              "evidence_id": "DV03b-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "DV03b-U3",
+              "evidence_id": "DV03b-U3"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "DV03b-U3",
+        "DV03b-U1"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV04a",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "D07": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "DV04a-U1",
+              "evidence_id": "DV04a-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "DV04a-U2",
+              "evidence_id": "DV04a-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D07": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D08": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV04a-U3",
+              "evidence_id": "DV04a-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "DV04a-U3"
+      ],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV04b",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 3,
+      "record_only_or_duplicate": 0,
+      "final_states": {
+        "D03": {
+          "policy_version": "v1",
+          "mastery": "NEEDS_SUPPORT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "N",
+              "opportunity_id": "DV04b-U1",
+              "evidence_id": "DV04b-U1"
+            },
+            {
+              "type": "N",
+              "opportunity_id": "DV04b-U2",
+              "evidence_id": "DV04b-U2"
+            }
+          ],
+          "misconceptions": {
+            "M_D03": {
+              "status": "ACTIVE",
+              "endorsement_streak": 2,
+              "correction_streak": 0
+            }
+          }
+        },
+        "D09": {
+          "policy_version": "v1",
+          "mastery": "DEVELOPING",
+          "evidence_sufficiency": "LIMITED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV04b-U3",
+              "evidence_id": "DV04b-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "DV04b-U3"
+      ],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV05a",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D03": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        },
+        "D10": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV05b",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D15": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        },
+        "D16": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV06a",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D12": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV06b",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 0,
+      "record_only_or_duplicate": 3,
+      "final_states": {
+        "D15": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [],
+      "strategy": "GUIDED_PRACTICE",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV07a",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D09": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV07a-U2",
+              "evidence_id": "DV07a-U2"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "DV07a-U3",
+              "evidence_id": "DV07a-U3"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "DV07a-U3",
+        "DV07a-U2"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV07b",
+      "split": "dev_variant",
+      "turns": 4,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 2,
+      "final_states": {
+        "D09": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV07b-U3",
+              "evidence_id": "DV07b-U3"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "DV07b-U4",
+              "evidence_id": "DV07b-U4"
+            }
+          ],
+          "misconceptions": {}
+        },
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "UNKNOWN",
+          "evidence_sufficiency": "NONE",
+          "conflict": false,
+          "recent_decisive": [],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "DV07b-U4",
+        "DV07b-U3"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV08a",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D04": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV08a-U1",
+              "evidence_id": "DV08a-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "DV08a-U2",
+              "evidence_id": "DV08a-U2"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "DV08a-U2",
+        "DV08a-U1"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    },
+    {
+      "scenario": "DV08b",
+      "split": "dev_variant",
+      "turns": 3,
+      "decisive_counted": 2,
+      "record_only_or_duplicate": 1,
+      "final_states": {
+        "D16": {
+          "policy_version": "v1",
+          "mastery": "CONFIDENT",
+          "evidence_sufficiency": "REPEATED",
+          "conflict": false,
+          "recent_decisive": [
+            {
+              "type": "P",
+              "opportunity_id": "DV08b-U1",
+              "evidence_id": "DV08b-U1"
+            },
+            {
+              "type": "P",
+              "opportunity_id": "DV08b-U2",
+              "evidence_id": "DV08b-U2"
+            }
+          ],
+          "misconceptions": {}
+        }
+      },
+      "selected_evidence": [
+        "DV08b-U2",
+        "DV08b-U1"
+      ],
+      "strategy": "FADE_SUPPORT",
+      "status": "PASS (scripted policy/prompt regression)"
+    }
+  ]
+}

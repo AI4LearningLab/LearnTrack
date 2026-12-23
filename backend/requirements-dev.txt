@@ -1,0 +1,7 @@
+# Test-only dependencies (pyproject [dev] extra). numpy/scipy/scikit-learn are independent
+# cross-checks for app/analysis/stats.py in tests/test_analysis_stats.py; the app never imports them.
+-r requirements.lock
+pytest==9.2.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
